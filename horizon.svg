@@ -1,4 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="58" viewBox="0 0 1280 58">
-<defs><linearGradient id="strip"><stop stop-color="#ed8a46" stop-opacity="0"/><stop offset=".45" stop-color="#fd8d53"/><stop offset=".55" stop-color="#fd8d53"/><stop offset="1" stop-color="#ed8a46" stop-opacity="0"/></linearGradient></defs>
+<defs><linearGradient id="strip" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1280" y2="0"><stop stop-color="#ed8a46" stop-opacity="0"/><stop offset=".45" stop-color="#fd8d53"/><stop offset=".55" stop-color="#fd8d53"/><stop offset="1" stop-color="#ed8a46" stop-opacity="0"/></linearGradient></defs>
 <path d="M0 30H601m78 0h601" stroke="url(#strip)" stroke-width="1.6"/>
 <g fill="#ed8548"><path d="M620 27a20 20 0 0 1 40 0z"/><path d="M611 31h58m-49 8h40m-30 8h20" stroke="#ed8548" stroke-width="3.7" stroke-linecap="round"/></g></svg>
