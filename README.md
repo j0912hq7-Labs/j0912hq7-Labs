@@ -20,7 +20,7 @@
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no2-dark.svg"><img height="22" src="readme/no2-light.svg" alt="02 · Dove"></picture><br><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/dove-zh-dark.svg"><img width="846" src="readme/dove-zh-light.svg" alt="镜头换了，画面没停"></picture></a></h3>
 
-<p align="center">给 After Effects 2022–2027 用的转场和运镜插件，121 个效果，计算核心用 Rust 写成。在浏览器里就能拖着试。</p>
+<p align="center">给 After Effects 用的转场和运镜插件，121 个效果，计算核心用 Rust 重写。在浏览器里就能拖着试。</p>
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-dove-zh-dark.svg"><img height="40" src="readme/go-dove-zh-light.svg" alt="在浏览器里试"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/repo-zh-dark.svg"><img height="40" src="readme/repo-zh-light.svg" alt="打开仓库"></picture></a></p>
 
