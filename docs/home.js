@@ -14,13 +14,14 @@ const plain = (H) => {
   let off = H ? H.paused : false; const get = (v) => { if (!v.dataset.ready) { v.dataset.ready = 1; $$('source', v).forEach((s) => { s.src = s.dataset.src; }); v.load(); } };
   const sync = () => vids.forEach((v) => { if (v.dataset.seen === '1' && !off && !document.hidden && !still.matches) { get(v); v.play().catch(() => 0); } else v.pause(); });
   const seen = new IntersectionObserver((es) => { es.forEach((e) => { e.target.dataset.seen = e.isIntersecting ? '1' : '0'; }); sync(); }, {threshold: .12}); vids.forEach((v) => seen.observe(v));
+  const tint = () => { const r = $('#dove').getBoundingClientRect(); root.classList.remove('half'); tone(r.top < 40 && r.bottom > 40); }; addEventListener('scroll', tint, {passive: true}); tint();      // the bar on top takes the colour of the chapter under it
   document.addEventListener('visibilitychange', sync); still.addEventListener('change', sync); pause.onclick = () => { off = !off; press(off); sync(); };
 };
 
 /* ---- the scenes */
 const BOX = [240, 460, 2320, 960], FEET = [[355, 906], [600, 858], [880, 858], [1141, 850], [1359, 852], [1561, 850], [1689, 850], [1956, 906], [2126, 852]];
 const LATE = [.03, .06, .00, .075, .02, .055, .01, .04, .07], GROUP = [0, 0, 0, 1, 1, 1, 2, 2, 2], PART = [.50, .66, .56, .48, .68, .55, .50, .68, .54], SHARE = [.17, .53, .30], HANG = [.98, 1.42, 1.10], KR = [.388, .345, .415], KE = [.540, .475, .585];   // three drops that are not alike: size, how low they hang, when they let go
-const SCREEN = [1280, 588, 734], NEST = [[1280, 534, 756, 462], [1278, 602, 656, 392], [1280, 652, 582, 342], [1280, 692, 524, 302]], DISC = [1280, 676, 578, 470];   // where things sit inside their 2560 x 1340 films
+const NEST = [[1280, 534, 756, 462], [1278, 602, 656, 392], [1280, 652, 582, 342], [1280, 692, 524, 302]], DISC = [1280, 676, 578, 470];   // where things sit inside their 2560 x 1340 films
 const LABEL = [DISC[2] / 2560, DISC[3] / 1340, 1.2], NAME = 0, WIN = 1, PAN = 2, GATES = 3, REC = 4;
 let TUNNEL, N, R1, R2, R3, D, G, PK, A, m, tops = [], hs = [], pool, ends = [], begins = [], spans = [], seeds = null; const grown = [], peek = {k: 0, want: 0, now: 0, old: 0, mix: 1}; 
 const film = (k) => ({v: vids.find((v) => v.dataset.film === k), poster: vids.find((v) => v.dataset.film === k).getAttribute('poster')});
@@ -91,7 +92,7 @@ const stand = (s, R, H) => { s.floor = {y: R.floor, k: H.wide ? 1 : .55, fade: H
 function pull(o, k, H) {
   const {C, L, S, io, VW, wide} = H, s = o.s; s.k = 42 * m; stand(s, R1, H); s.floor.k = L(s.floor.k, 1, S(.1, .3, k) * (1 - S(.75, .95, k)));
   if (k < .345) { const lit = H.rise(o, R1, C(1 - k / .345), A); if (lit > 0) s.b = H.pane(R1, WIN, lit); return; }
-  if (k > .645) { const lit = H.rise(o, R2, C((k - .645) / .33), A); if (lit > 0) s.b = H.pane(R2, PAN, lit, SCREEN); return; }
+  if (k > .645) { const lit = H.rise(o, R2, C((k - .645) / .33), A); if (lit > 0) s.b = H.pane(R2, PAN, lit); return; }
   const far = VW * (wide ? .305 : .43), xs = (k) => { const a = S(0, 1, C((k - .355) / .185) ** .7), b = io((k - .51) / .125), d = VW * .25 * S(.355, .505, k) * (1 - S(.530, .625, k)); if (!wide) return [VW / 2 + d, VW / 2 - d, 0, 0]; return [L(R1.cx, R2.cx, a), L(R1.cx, R2.cx, b), 1 - Math.abs(2 * a - 1), 1 - Math.abs(2 * b - 1)]; };
   if (!snap.pull) { let z = .36; while (z < .52 && Math.abs(xs(z)[0] - xs(z)[1]) < far) z += .001; snap.pull = z; } const kb = snap.pull, F = L(R1.floor, R2.floor, S(.4, .6, k)), part = S(.355, .43, k), whole = S(.60, .645, k), [xa, xb, va, vb] = xs(k), side = xa < xb ? -1 : 1, sy = .66;
   const rb = A * Math.sqrt(.40 * part * (1 - whole)), ra = A * Math.sqrt(1 - .40 * part * (1 - whole)), T = Goo.knots([[kb - .034, 0], [kb, .18], [kb + .012, .25], [kb + .042, .47], [kb + .135, 1.40]])(k); o.ink = S(.365, .425, k) * (1 - S(.535, .635, k));
@@ -128,7 +129,7 @@ function peel(o, k, H) {
   }
   if (T > 0 && T < Goo.END + .30) s.spikes += Goo.spray(o, WAVE.filter((q) => wide || q.main).map((q) => { const f = E[0], w = f.hw - f.corner, h = f.hh - f.corner, c = q.at % 4, i = Math.floor(c), v = (c - i) * 2 - 1, [X, Y, nx, ny] = [[v * w, -f.hh, 0, -1], [f.hw, v * h, 1, 0], [-v * w, f.hh, 0, 1], [-f.hw, -v * h, -1, 0]][i], n = Math.hypot(nx - ny * q.lean, ny + nx * q.lean), all = 2 * (w + h), z = [(1 - v) * w, (1 + v) * h, 2 * h + (1 + v) * w, 2 * w + (1 - v) * h][i], room = nx ? (nx > 0 ? H.VW - f.cx : f.cx) - f.hw - f.tube : 1e3, len = Math.min(q.len * m * (ny > 0 ? .55 : 1), Math.max(10, room * .9));
     return {...q, late: C(Math.min(z, 2 * all - z) / all), x: f.cx + X + nx * f.tube * .8, y: f.cy + Y + ny * f.tube * .8, nx: (nx - ny * q.lean) / n, ny: (ny + nx * q.lean) / n, len, r: q.r * m}; }), T, H, {gap: .30, stir: H.stir});
-  s.floor.y = L(R2.floor, R3.floor, E[0].u); if (dim > 0) s.b = H.pane(R2, PAN, dim, SCREEN); else if (lit > 0) s.b = H.pane(R3, GATES, lit, TUNNEL);
+  s.floor.y = L(R2.floor, R3.floor, E[0].u); if (dim > 0) s.b = H.pane(R2, PAN, dim); else if (lit > 0) s.b = H.pane(R3, GATES, lit, TUNNEL);
 }
 
 const label = (x, y, w, h) => { const a = w / DISC[2], b = h / DISC[3]; return [x - DISC[0] * a, y - DISC[1] * b, 2560 * a, 1340 * b]; };   // the record's film, stretched over the drop it comes out of
@@ -164,7 +165,7 @@ function pour(o, k, H) {
 }
 
 /* pointing at a project: the letters drain to the floor, run together, and stand up again as a frame with that project in it */
-const PEEK = [null, [WIN, null], [PAN, SCREEN], [GATES, [1280, 520, 850]], [REC, [1280, 676, 860]]];
+const PEEK = [null, [WIN, null], [PAN, null], [GATES, [1280, 520, 850]], [REC, [1280, 676, 860]]];
 function turn(o, H) {
   const {C, L, S, VW} = H, s = o.s, k = peek.k, F = N.floor; s.k = 34 * m; const a = 1 - S(0, .10, k); s.floor = {y: F, k: 1, fade: H.VH * (H.wide ? .042 : .055)};
   if (k < .44) glyph(s, H, k > .06 ? 990 - 1060 * S(.05, .42, k) : 1600, .35 * S(.05, .4, k), 0, 10 * S(.06, .4, k), a > 0 ? S(.35, 1, a) : 0); if (a > 0 && H.got[NAME] >= 0) s.a = {i: NAME, alpha: a, rect: [N.x, N.y, N.w, N.w * 1340 / 2560]};
@@ -181,13 +182,21 @@ const bye = {t: 0, a: 0, full: 1}, leave = (o, H) => {
   if (bye.a > 0) Goo.burst(o, seeds, bye.t, H, {N, m, warp: (X, Y) => [N.x + X * N.u, N.y + Y * N.u], power: .74, pick: (q) => FEW.has(q.n) && (q.main !== undefined ? true : q.f < .5), sweep: .05, reach: 58, stir: 0, fade: bye.a});
   Goo.reach(o, seeds, N, H, H.dt * 2.5, false);
 };
+/* the second chapter is chocolate. Metal turns brown and gold as it crosses the middle of the screen, and silver again on its way back */
+const cocoa = (s, i, k, H) => {
+  const {L, S, VW, wide} = H, far = wide ? -VW * .4 : -VW * 1.3, mid = VW * .52; let a = 0, x = far;
+  if (i === 1 && k > 0) { a = wide ? S(.330, .430, k) : S(.345, .460, k); x = wide ? L(mid, far, S(.600, .880, k)) : far; }
+  else if (i === PAN) { a = 1 - (wide ? S(.400, .700, k) : S(.200, .560, k)); x = wide ? L(far, mid, S(0, .180, k)) : far; }
+  else if (i === 0 && peek.k > 0) { const w = (peek.now === PAN ? peek.mix : 0) + (peek.old === PAN ? 1 - peek.mix : 0); a = S(.06, .42, peek.k) * w; }
+  if (a > 0) s.coc = [a, x, wide ? VW * .085 : VW * .2, wide ? 1 : 0]; const on = a > .5 && x < VW * .1; if (on !== brown) { brown = on; tone(on); } if ((a > .04 && !on) !== half) { half = !half; root.classList.toggle('half', half); }
+}; let brown = false, half = false; const bar = $('meta[name=theme-color]'), tone = (on) => { root.classList.toggle('cocoa', on); bar.content = on ? '#1b110b' : '#000'; };
 let calm = 0;
 function build(o, H) {
   const {S, C, L} = H, y = H.y, s = o.s; let i = 0; s.soft = !!H.soft; seeds = H.sdf && (grown[+H.wide] || (grown[+H.wide] = Goo.seeds(H.sdf, BOX, H.wide ? 1 : 1.25))); while (i < 5 && y >= ends[i]) i++; const k = i < 5 ? C((y - begins[i]) / spans[i]) : 0;
   calm = k > 0 ? 0 : H.paused ? calm : H.dt > 0 ? Math.min(1, calm + H.dt / .7) : 1; const still = H.calm = calm * calm * (3 - 2 * calm) * (i < 5 ? 1 - S(begins[i] - .06, begins[i] - .006, y) : 1);      // 0 while something changes, 1 when a screen is at rest
   says.forEach((e, j) => fade(e, (j ? S(ends[j - 1] - .38, ends[j - 1] - .05, y) : 1) * (j === 0 ? 1 - S(begins[0] - .15, begins[0] + .02, y) : j < 5 ? 1 - S(begins[j] - .05, begins[j] + .19, y) : 1)));
   const on = Math.round(i + (k > .5 ? 1 : 0)) - 1; if (on !== mark) { mark = on; links.forEach((l, j) => { if (j === on) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current'); }); }
-  s.warm = [i + 1].filter((j) => j < 5 && H.got[j] <= 1e-9 || (j < 5 && k > .4)).filter((j) => j < 5);
+  cocoa(s, i, k, H); s.warm = [i + 1].filter((j) => j < 5 && H.got[j] <= 1e-9 || (j < 5 && k > .4)).filter((j) => j < 5);
   if (i === 0 && k === 0) {                                                 // the name
     if (peek.want && peek.k >= .97 && peek.mix >= 1 && peek.want !== peek.now) { peek.old = peek.now; peek.now = peek.want; peek.mix = 0; } if (peek.want && peek.k < .5) peek.now = peek.want; peek.mix = Math.min(1, peek.mix + H.dt / .7); const t = H.clock; peek.raw = t > 3.7 ? C((peek.raw || 0) + (peek.want ? 1 : -1) * H.dt / (peek.want ? 1.15 : .95)) : 0; peek.k = Math.min(peek.raw, 1 - S(0, begins[0] * .92, y)); if (peek.k <= 0) { peek.old = 0; peek.mix = 1; }
     if (peek.k > 0) { if (t < BURST + Goo.END + .1) H.clock = BURST + Goo.END + .1; leave(o, H); turn(o, H); if (peek.now) s.warm = [PEEK[peek.now][0]]; return peek.k > .97 ? H.nearFrame(PK, H.P.x, H.P.y) : null; }
@@ -205,7 +214,7 @@ function build(o, H) {
   }
   if (i === 5) { const d = Math.max(0, H.top - tops[5] * H.VH); H.lake(o, pool, H.top - tops[5] * H.VH); if (d) H.shift(s, -d); return null; }
   if (i === REC) { s.b = {i: REC, alpha: 1, rect: D.rect.slice()}; const dx = (H.P.x - D.cx) / D.hw, dy = (H.P.y - D.cy) / D.hh, l = Math.hypot(dx, dy) || 1, gx = D.cx + dx / l * D.hw, gy = D.cy + dy / l * D.hh; return {x: gx, y: gy, d: Math.hypot(H.P.x - gx, H.P.y - gy), in: l < 1, lens: l < 1}; }
-  const R = [null, R1, R2, R3][i]; s.k = 42 * m; stand(s, R, H); o.ring(H.ringAt(R, 1)); s.b = i === WIN ? H.pane(R, WIN, 1) : i === PAN ? H.pane(R, PAN, 1, SCREEN) : H.pane(R, GATES, 1, TUNNEL);
+  const R = [null, R1, R2, R3][i]; s.k = 42 * m; stand(s, R, H); o.ring(H.ringAt(R, 1)); s.b = i === WIN ? H.pane(R, WIN, 1) : i === PAN ? H.pane(R, PAN, 1) : H.pane(R, GATES, 1, TUNNEL);
   if (still > .08) H.drip(o, R.cx + R.hw * [.38, -.52, .7, -.2][Math.floor(H.clock / 7.4) % 4], R.cy + R.hh + R.tube * .6, R.floor, 12 * m * still, (H.clock % 7.4) - 1); return H.nearFrame(R, H.P.x, H.P.y);
 }
 const H = Liquid({canvas: $('#metal'), films: ['name', 'window', 'pan', 'gates', 'record'].map(film), shape: {src: 'media/name-shape.png', box: BOX, d: 60, T: 1600}, layout, build, plain, start: (H) => { window.SEEDS = seeds = grown[+H.wide] = Goo.seeds(H.sdf, BOX, H.wide ? 1 : 1.25); pause.onclick = () => { H.pause(!H.paused); press(H.paused); }; }});

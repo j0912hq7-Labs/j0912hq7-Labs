@@ -18,13 +18,13 @@
 
 <br>
 
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no2-dark.svg"><img height="22" src="readme/no2-light.svg" alt="02 · Dove"></picture><br><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/dove-en-dark.svg"><img width="846" src="readme/dove-en-light.svg" alt="The shot changes. The motion doesn’t stop"></picture></a></h3>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no2-dark.svg"><img height="34" src="readme/no2-light.svg" alt="02 · Dove"></picture><br><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/dove-en-dark.svg"><img width="846" src="readme/dove-en-light.svg" alt="Cuts that melt"></picture></a></h3>
 
-<p align="center">Transitions and camera moves for After Effects: 121 effects on a core rewritten in Rust. Try dragging it in your browser.</p>
+<p align="center">Transitions and camera moves for After Effects: 121 effects on a core written in Rust. Click a card and the effect lands on the cut. Both shots keep moving through it.</p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-dove-en-dark.svg"><img height="40" src="readme/go-dove-en-light.svg" alt="Try it in the browser"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/repo-en-dark.svg"><img height="40" src="readme/repo-en-light.svg" alt="Open the repo"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-dove-en-dark.svg"><img height="40" src="readme/go-dove-en-light.svg" alt="Break off a piece"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><img height="40" src="readme/repo-dove-en.svg" alt="Open the repo"></a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/pan-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/pan-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/pan-light.avif"><img width="86%" src="readme/pan-light.webp" alt="Liquid metal sweeps across a car shot on a screen and leaves a different shot behind, then opens from the middle and brings the first one back"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/pan-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/pan-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/pan-light.avif"><img width="86%" src="readme/pan-light.webp" alt="A champagne silk ribbon sweeps across a bar of chocolate, and the pieces behind it light up with the plugin’s effects"></picture></a></p>
 
 <br>
 
@@ -54,4 +54,4 @@
 
 <p align="center"><img width="168" src="readme/qr.png" alt="WeChat QR code"></p>
 
-<p align="center"><sub>The metal, the gates and the record are 3D animations made for this page, not plugin effects or workflow footage. The desktop in the window is real footage. “Seconds” is the Suno generation step; local work takes longer.</sub></p>
+<p align="center"><sub>The metal, the chocolate, the gates and the record are 3D animations made for this page, not plugin effects or workflow footage. The small pictures on the chocolate were rendered with the plugin in AE 2027. The desktop in the window is real footage. “Seconds” is the Suno generation step; local work takes longer.</sub></p>
