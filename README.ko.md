@@ -20,7 +20,7 @@
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no2-dark.svg"><img height="22" src="readme/no2-light.svg" alt="02 · Dove"></picture><br><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/dove-ko-dark.svg"><img width="846" src="readme/dove-ko-light.svg" alt="장면은 바뀌고, 움직임은 이어집니다"></picture></a></h3>
 
-<p align="center">After Effects 2022–2027용 전환·카메라 플러그인. 효과 121가지, 연산 코어는 Rust입니다. 브라우저에서 바로 끌어 보세요.</p>
+<p align="center">After Effects용 전환·카메라 플러그인. 효과 121가지, 연산 코어는 Rust로 다시 작성했습니다. 브라우저에서 바로 끌어 보세요.</p>
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-dove-ko-dark.svg"><img height="40" src="readme/go-dove-ko-light.svg" alt="브라우저에서 써 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/repo-ko-dark.svg"><img height="40" src="readme/repo-ko-light.svg" alt="저장소 열기"></picture></a></p>
 

@@ -20,7 +20,7 @@
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no2-dark.svg"><img height="22" src="readme/no2-light.svg" alt="02 · Dove"></picture><br><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/dove-en-dark.svg"><img width="846" src="readme/dove-en-light.svg" alt="The shot changes. The motion doesn’t stop"></picture></a></h3>
 
-<p align="center">Transitions and camera moves for After Effects 2022–2027: 121 effects on a Rust core. Drag it right in the browser.</p>
+<p align="center">Transitions and camera moves for After Effects: 121 effects on a core rewritten in Rust. Try dragging it in your browser.</p>
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-dove-en-dark.svg"><img height="40" src="readme/go-dove-en-light.svg" alt="Try it in the browser"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/repo-en-dark.svg"><img height="40" src="readme/repo-en-light.svg" alt="Open the repo"></picture></a></p>
 

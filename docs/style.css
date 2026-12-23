@@ -61,11 +61,11 @@ html:not(.fx) .hello .pin{padding-bottom:70px;gap:34px}
 /* with the engine: one canvas behind every word */
 .fx #metal{display:block;position:fixed;inset:0;width:100%;height:100svh;z-index:1;pointer-events:none;opacity:0;transition:opacity .6s}.fx #metal.on{opacity:1}
 .fx .scene{position:absolute;inset:0 auto auto 0;width:1px;height:1px;overflow:hidden;visibility:hidden;pointer-events:none}
-.fx .s{position:relative;height:190svh}.fx .hero{height:150svh}
+.fx .s{position:relative;height:190svh}.fx .hero{height:185svh}
 .fx .pin{position:sticky;top:0;height:100svh;overflow:clip;display:block;padding:0;text-align:left}
 .fx .say{position:absolute;display:block}.fx .hero .say{left:var(--gut);right:var(--gut);top:58.5svh;text-align:center}
 .fx .act .say{top:50%;transform:translateY(-50%);width:auto}.fx .act.l .say{left:63vw;right:var(--gut)}.fx .act.r .say{left:var(--gut);right:63vw}
-.fx .hello{height:auto}.fx .hello .pin{position:relative;height:auto;min-height:100svh}
+.fx .hello{height:auto;min-height:100lvh}.fx .hello .pin{position:relative;height:auto;min-height:100svh}
 .fx .hello .say{left:var(--gut);top:calc(35svh + 26px);transform:translateY(-50%);width:min(52vw,760px)}.fx .hello img{position:absolute;right:var(--gut);top:calc(35svh + 26px);transform:translateY(-50%)}
 .fx .hello .foot{margin-top:-13svh}
 @media (hover:hover) and (pointer:fine){.fx .hint{display:block}}
