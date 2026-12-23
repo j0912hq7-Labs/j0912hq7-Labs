@@ -72,7 +72,7 @@ window.Liquid = (cfg) => {
   const go = () => { if (!raf && alive && !document.hidden) raf = requestAnimationFrame(tick); }; let bad = 0;
   const tick = (now) => { try { frame(now); bad = 0; } catch (e) { console.error('liquid.js', e); if (++bad > 2) { dead = true; plain(); } } };                    // a scene that throws again and again gives way to the plain page
   function frame(now) {
-    raf = 0; if (!alive) return; if (M.failed) return plain(); go(); if (again) { again = false; layout(); drawn = NaN; } if (dead || !M.ready()) { if (!born && now - asked > 9000) plain(); return; }
+    raf = 0; if (!alive) return; if (M.failed || (H.VW < 820 && H.VH < 480)) return plain(); go(); if (again) { again = false; layout(); drawn = NaN; } if (dead || !M.ready()) { if (!born && now - asked > 9000) plain(); return; }
     const raw = (now - last) / 1000, dt = Math.min(.04, raw > 0 ? raw : .016); last = now; if (!born) { born = now; stat.start = Math.round(performance.now()); cv.classList.add('on'); }
     const y = scrollY / H.VH; if (sm === null) sm = y; sm += (y - sm) * (1 - Math.exp(-dt * 10)); if (Math.abs(y - sm) < .0004) sm = y; idle = Math.abs(y - sm) > .003 ? 0 : idle + dt; H.stir = hold ? (hold.still ? 0 : 1) : 1 - S(.02, .24, idle); if (!H.paused) H.clock += Math.min(.1, raw > 0 ? raw : .016);
     if (H.paused && !hold && frames > 2 && P.on < .01 && sm === y && sm === drawn) { cancelAnimationFrame(raf); raf = 0; return; } drawn = sm;      // paused and nothing moved: stop drawing

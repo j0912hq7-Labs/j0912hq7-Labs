@@ -18,13 +18,13 @@
 
 <br>
 
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no2-dark.svg"><img height="22" src="readme/no2-light.svg" alt="02 · Dove"></picture><br><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/dove-ko-dark.svg"><img width="846" src="readme/dove-ko-light.svg" alt="장면은 바뀌고, 움직임은 이어집니다"></picture></a></h3>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no2-dark.svg"><img height="34" src="readme/no2-light.svg" alt="02 · Dove"></picture><br><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/dove-ko-dark.svg"><img width="846" src="readme/dove-ko-light.svg" alt="컷이 녹는다"></picture></a></h3>
 
-<p align="center">After Effects용 전환·카메라 플러그인. 효과 121가지, 연산 코어는 Rust로 다시 작성했습니다. 브라우저에서 바로 끌어 보세요.</p>
+<p align="center">After Effects용 전환·카메라 무브 플러그인. 효과 121개, 계산 코어는 Rust로 만들었습니다.<br>카드를 누르면 컷 지점에 효과가 적용되고, 전환 중에도 앞뒤 장면은 멈추지 않습니다.</p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-dove-ko-dark.svg"><img height="40" src="readme/go-dove-ko-light.svg" alt="브라우저에서 써 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/repo-ko-dark.svg"><img height="40" src="readme/repo-ko-light.svg" alt="저장소 열기"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-dove-ko-dark.svg"><img height="40" src="readme/go-dove-ko-light.svg" alt="한 조각 떼어 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><img height="40" src="readme/repo-dove-ko.svg" alt="저장소 열기"></a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/pan-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/pan-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/pan-light.avif"><img width="86%" src="readme/pan-light.webp" alt="액체 금속이 화면 속 자동차 장면을 쓸고 지나가면 다른 장면이 나타나고, 다시 가운데에서 번져 나와 처음 장면으로 돌아옵니다"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/pan-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/pan-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/pan-light.avif"><img width="86%" src="readme/pan-light.webp" alt="샴페인색 실크가 초콜릿 판을 쓸고 지나가면 조각마다 플러그인 효과 화면이 나타납니다"></picture></a></p>
 
 <br>
 
@@ -54,4 +54,4 @@
 
 <p align="center"><img width="168" src="readme/qr.png" alt="WeChat QR 코드"></p>
 
-<p align="center"><sub>여기 보이는 금속, 문, 음반은 페이지를 위해 만든 3D 애니메이션이며, 플러그인의 효과도 워크플로로 찍은 화면도 아닙니다. 창 안의 데스크톱은 실제 화면입니다. ‘몇 초’는 Suno가 생성하는 단계를 말하며 로컬 후반 작업은 따로 걸립니다.</sub></p>
+<p align="center"><sub>여기 보이는 금속, 초콜릿, 문, 음반은 페이지를 위해 만든 3D 애니메이션이며, 플러그인의 효과도 워크플로로 찍은 화면도 아닙니다. 초콜릿 조각 위의 작은 그림은 AE 2027에서 플러그인으로 렌더링했습니다. 창 안의 데스크톱은 실제 화면입니다. ‘몇 초’는 Suno가 생성하는 단계를 말하며 로컬 후반 작업은 따로 걸립니다.</sub></p>

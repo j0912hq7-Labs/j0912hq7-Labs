@@ -18,13 +18,13 @@
 
 <br>
 
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no2-dark.svg"><img height="22" src="readme/no2-light.svg" alt="02 · Dove"></picture><br><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/dove-zh-dark.svg"><img width="846" src="readme/dove-zh-light.svg" alt="镜头换了，画面没停"></picture></a></h3>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no2-dark.svg"><img height="34" src="readme/no2-light.svg" alt="02 · Dove"></picture><br><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/dove-zh-dark.svg"><img width="846" src="readme/dove-zh-light.svg" alt="切点，化开了"></picture></a></h3>
 
-<p align="center">给 After Effects 用的转场和运镜插件，121 个效果，计算核心用 Rust 重写。在浏览器里就能拖着试。</p>
+<p align="center">给 After Effects 用的转场和运镜插件，121 个效果，计算核心用 Rust 写。<br>点一张卡，效果就落在切点上，转场时前后两个镜头都不停。</p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-dove-zh-dark.svg"><img height="40" src="readme/go-dove-zh-light.svg" alt="在浏览器里试"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/repo-zh-dark.svg"><img height="40" src="readme/repo-zh-light.svg" alt="打开仓库"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-dove-zh-dark.svg"><img height="40" src="readme/go-dove-zh-light.svg" alt="掰一块看看"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><img height="40" src="readme/repo-dove-zh.svg" alt="打开仓库"></a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/pan-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/pan-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/pan-light.avif"><img width="86%" src="readme/pan-light.webp" alt="屏幕上的汽车画面被液态金属扫过，换成另一个镜头，金属再从中间漫开，换回来"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/pan-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/pan-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/pan-light.avif"><img width="86%" src="readme/pan-light.webp" alt="香槟色丝带扫过一整板巧克力，小块上亮出插件的效果画面"></picture></a></p>
 
 <br>
 
@@ -54,4 +54,4 @@
 
 <p align="center"><img width="168" src="readme/qr.png" alt="微信二维码"></p>
 
-<p align="center"><sub>这里的金属、门和唱片是为页面做的三维动画，不是插件的效果，也不是工作流拍出的画面。窗口里的桌面是实拍。“几秒”指 Suno 生成那一步，本地后期另外计时。</sub></p>
+<p align="center"><sub>这里的金属、巧克力、门和唱片是为页面做的三维动画，不是插件的效果，也不是工作流拍出的画面。巧克力块上的小图是插件在 AE 2027 里渲染的。窗口里的桌面是实拍。“几秒”指 Suno 生成那一步，本地后期另外计时。</sub></p>

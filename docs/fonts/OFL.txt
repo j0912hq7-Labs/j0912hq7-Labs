@@ -5,6 +5,10 @@ Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.g
     display.woff2: subset of Noto Sans SC, weight 700
     display-ko.woff2: subset of Noto Sans KR, weight 700
 
+(c) 2017-2023 Adobe (http://www.adobe.com/).
+    dove.woff2: subset of Noto Serif SC, weight 600
+    dove-ko.woff2: subset of Noto Serif KR, weight 600
+
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 https://openfontlicense.org

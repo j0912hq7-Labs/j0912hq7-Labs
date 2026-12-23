@@ -79,13 +79,19 @@ const SHOW = `#version 300 es
 precision highp float;precision highp sampler2D;
 float ss(float a,float b,float x){float t=clamp((x-a)/(b-a),0.,1.);return t*t*(3.-2.*t);}vec2 ss(vec2 a,vec2 b,vec2 x){vec2 t=clamp((x-a)/(b-a),0.,1.);return t*t*(3.-2.*t);}
 uniform vec2 V;uniform float q,T0;${SHARED}uniform sampler2D fld,mat,f0,f1,mdr,ikt,ink;uniform vec4 S0,S1,C0,C1;uniform vec2 A;uniform vec4 clip;uniform vec4 pol;
-uniform vec3 flo;uniform int mq;uniform vec4 rip[8];uniform float lens,heat,glow;uniform vec4 mir;uniform vec3 hot;
+uniform vec3 flo;uniform int mq;uniform vec4 rip[8];uniform float lens,heat,glow;uniform vec4 mir;uniform vec3 hot;uniform vec4 coc;
 out vec4 o;
 vec4 F(vec2 p){return texture(fld,vec2(p.x/V.x,1.-p.y/V.y));}
 vec3 film(sampler2D t,vec4 r,vec2 p,bool soft){vec2 u=(p-r.xy)/r.zw;vec2 e=soft?ss(vec2(0.),vec2(.06,.05),u)*ss(vec2(0.),vec2(.06,.05),1.-u):step(vec2(0.),u)*step(u,vec2(1.));return texture(t,clamp(u,0.,1.)).rgb*e.x*e.y;}
 float box(vec2 p,vec4 C,float r){vec2 k=abs(p-C.xy-C.zw*.5)-C.zw*.5+r;return length(max(k,0.))+min(max(k.x,k.y),0.)-r;}
 vec3 cut(sampler2D t,vec3 c,vec4 S,vec4 C,float r,float a,vec2 p){float e=clamp(.5-box(p,C,r)*q,0.,1.);if(e<=0.)return c;vec2 u=(p-C.xy)/C.zw;float open=ss(0.,.35,a*1.5-distance(u,vec2(.5,1.))*.75);return mix(c,film(t,S,p,false),e*open);}
-vec3 scene(vec2 p){vec3 c=vec3(0);if(A.x>0.){if(clip.y>.5){float w=p.y-flo.x;c+=film(f0,S0,p,true)*A.x*(flo.y<=0.?1.:w>0.?.6*exp(-w/flo.z):1.-.4*ss(-8.,0.,w));}else c=cut(f0,c,S0,C0,clip.x,A.x,p);}
+/* coc: how much, the line it starts from, how soft that line is */
+float cocoa(vec2 p){return coc.x<=0.?0.:coc.x*ss(coc.y-coc.z,coc.y+coc.z,p.x+V.x*.012*sin(p.y*.011+T0*.5));}
+vec3 ground(vec2 p){if(coc.x<=0.)return vec3(0);vec2 z=(p-vec2(V.x*(coc.w>.5?.60:.5),V.y*(coc.w>.5?.44:.32)))/V.y;float k=coc.x*ss(coc.y-coc.z*4.,coc.y+coc.z*4.,p.x);
+ return k*(vec3(.106,.067,.043)+vec3(.120,.066,.036)*exp(-dot(z*vec2(.95,1.35),z*vec2(.95,1.35))*1.9)+(fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))-.5)/200.);}
+vec3 gold(vec3 c){float l=dot(c,vec3(.30,.50,.20));vec3 g=l<.42?mix(vec3(.075,.034,.016),vec3(.66,.42,.21),l/.42):mix(vec3(.66,.42,.21),vec3(1.,.92,.75),min(1.,(l-.42)/.55));return g+max(l-1.,0.)*.4;}
+vec3 choc(vec3 c,vec2 n){float l=dot(c,vec3(.30,.50,.20)),d=clamp(.42-n.y*.62-n.x*.26,0.,1.);return vec3(.30,.145,.075)*(.16+.92*d*d)+vec3(1.,.80,.58)*l*1.15;}
+vec3 scene(vec2 p){vec3 c=ground(p);if(A.x>0.){if(clip.y>.5){float w=p.y-flo.x;c+=film(f0,S0,p,true)*A.x*(flo.y<=0.?1.:w>0.?.6*exp(-w/flo.z):1.-.4*ss(-8.,0.,w));}else c=cut(f0,c,S0,C0,clip.x,A.x,p);}
  if(A.y>0.){if(clip.w>.5)c+=film(f1,S1,p,true)*A.y;else c=cut(f1,c,S1,C1,clip.z,A.y,p);}return c;}
 /* a still pool under a long soft light. Seen from low down: far away it is a mirror of the light, close by it is dark. Rings travel on it. */
 vec3 lake(vec2 p,out vec2 off){float t=(p.y-pol.x)/(V.y*.62),z=1./(max(t,0.)+.085),x=(p.x-V.x*.5)/V.y*z;vec2 n=vec2(.010*sin(x*1.7+T0*.31)+.006*sin(x*3.1-z*1.3-T0*.23),.012*sin(z*1.9-T0*.35+x*.6)+.006*sin(z*3.7+T0*.27));float far=ss(11.8,6.,z);n*=far;
@@ -101,12 +107,12 @@ vec3 goo(vec2 n,vec2 p){float l=length(n);n*=min(1.,.999/max(l,1e-3));l=min(l,.9
 void join(inout vec4 f,inout float ik,float e,vec2 m,float k,float s){k=max(k,.01);float h=max(k-abs(f.x-e),0.)/k,w=e<f.x?1.-.5*h:.5*h;f.x=min(f.x,e)-h*h*k*.25;f.yz=mix(f.yz,m,w);ik=mix(ik,s,w);}
 vec4 look(vec2 p,float px){float lift=0.;vec2 uv=vec2(p.x/V.x,1.-p.y/V.y);vec4 f=texture(fld,uv);float ik=(texture(ikt,uv).r-.5)*32.;ivec2 ts=textureSize(ikt,0);ivec3 id=ivec3(texelFetch(ikt,clamp(ivec2(uv*vec2(ts)),ivec2(0),ts-1),0).gba*255.+.5)-1;
  if(id.x>=0){float e,k,s;vec2 m;barb(p,id.x,e,m,k,s);join(f,ik,e,m,k,s);if(id.y>=0){barb(p,id.y,e,m,k,s);join(f,ik,e,m,k,s);}}if(id.z>=0&&f.x<0.){vec2 n=f.yz;bump(p,id.z,f.x,n);lift=ss(.04,.45,length(n-f.yz))*ss(24.,40.,T(id.z,6).x*(V.x<820.?2.2:1.));f.yz=n;}
- float bk=clamp(.5-ik*px*.8,0.,1.),a=clamp(.5-f.x*px,0.,1.)*max(ss(-1.,-.45,f.w),bk);vec3 c=vec3(0);if(a>0.){if(bk<1.)c=metal(f.yz,p,ss(-.28,-.03,f.w))*(1.-.6*exp(-max(ik,0.)*.24)*step(ik,15.));
+ float bk=clamp(.5-ik*px*.8,0.,1.),a=clamp(.5-f.x*px,0.,1.)*max(ss(-1.,-.45,f.w),bk);vec3 c=vec3(0);if(a>0.){if(bk<1.)c=metal(f.yz,p,ss(-.28,-.03,f.w))*(1.-.6*exp(-max(ik,0.)*.24)*step(ik,15.));float kc=cocoa(p);if(kc>0.)c=mix(c,gold(c),kc);
   if(f.w>.02){float k=ss(.05,.95,f.w),l=dot(f.yz,f.yz);vec2 b=f.yz*lens*(.42+.30*l);vec3 s=vec3(scene(p-b*.965).r,scene(p-b).g,scene(p-b*1.035).b)*1.06;float e=ss(.55,1.,l);c=mix(c,s*(1.-.55*e)+c*(.035+.80*e),k);}
-  if(bk>0.){float l=length(f.yz);c=mix(c,goo(f.yz*min(1.,mix(1.-clamp(-f.x/62.,0.,.6),1.,lift)/max(l,1e-3)),p),bk);}}
+  if(bk>0.){float l=length(f.yz);vec3 g=goo(f.yz*min(1.,mix(1.-clamp(-f.x/62.,0.,.6),1.,lift)/max(l,1e-3)),p);if(kc>0.)g=mix(g,choc(g,f.yz),kc);c=mix(c,g,bk);}}
  return vec4(c,a);}
 void main(){vec2 p=vec2(gl_FragCoord.x,V.y*q-gl_FragCoord.y)/q;vec3 c=scene(p);
- vec4 f=F(p);float gl=max(exp(-max(f.x,0.)/glow)-.05,0.)*.10*ss(-1.,-.2,f.w)*ss(-8.,8.,(texture(ikt,vec2(p.x/V.x,1.-p.y/V.y)).r-.5)*32.);c+=vec3(.80,.87,1.)*gl*(1.-A.y*step(box(p,C1,clip.z),0.)*(1.-clip.w))*(1.-A.x*step(box(p,C0,clip.x),0.)*(1.-clip.y));
+ vec4 f=F(p);float gl=max(exp(-max(f.x,0.)/glow)-.05,0.)*.10*ss(-1.,-.2,f.w)*ss(-8.,8.,(texture(ikt,vec2(p.x/V.x,1.-p.y/V.y)).r-.5)*32.);c+=mix(vec3(.80,.87,1.),vec3(1.,.70,.38),cocoa(p))*gl*(1.-A.y*step(box(p,C1,clip.z),0.)*(1.-clip.w))*(1.-A.x*step(box(p,C0,clip.x),0.)*(1.-clip.y));
  vec2 po=vec2(0);if(pol.w>0.&&p.y>pol.x-2.){vec3 l=lake(p,po);float t=(p.y-pol.x)/(V.y*.62),z=1./(max(t,0.)+.085),d=length(vec2((p.x-pol.y)/V.y*z,(z-3.2)*.5)),in_=ss(pol.z,pol.z*.93-.02,d)*ss(-1.,1.,p.y-pol.x);l+=vec3(.8,.87,1.)*exp(-abs(d-pol.z*.96)*26.)*.5*ss(9.,3.,pol.z);c=mix(c,l,in_*pol.w);}
  if(flo.y>0.&&p.y>flo.x-30.){float dep=p.y-flo.x,wv=0.;vec2 off=vec2(0);
   for(int i=0;i<8;i++){if(rip[i].w<=0.||pol.w>0.)continue;vec2 e=(p-vec2(rip[i].x,flo.x))*vec2(1.,3.4);float l=length(e),g=rip[i].z*260.,w=sin((l-g)*.11)*exp(-abs(l-g)*.026)*exp(-rip[i].z*2.3)*rip[i].w*ss(0.,.10,rip[i].z);wv+=w;off+=e/max(l,1.)*w*9.;}
@@ -162,7 +168,7 @@ window.Metal = (canvas) => {
       gl.activeTexture(gl.TEXTURE3); if (s.mirror > 0) { if (tb.stale || !tb.mip) gl.generateMipmap(gl.TEXTURE_2D); if (!tb.mip) gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); tb.mip = true; tb.stale = false; } else if (tb.mip) { gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); tb.mip = false; }
       gl.uniform2f(U(c, 'V'), W, canvas.height / q); gl.uniform1f(U(c, 'q'), q); gl.uniform1f(U(c, 'T0'), s.t); gl.uniform1i(U(c, 'mq'), W < 820 ? 0 : 1); gl.uniform1f(U(c, 'tm'), .55 / q); gl.uniform4fv(U(c, 'S0'), A ? A.rect : none); gl.uniform4fv(U(c, 'S1'), B ? B.rect : none); gl.uniform4fv(U(c, 'C0'), A && A.clip || none); gl.uniform4fv(U(c, 'C1'), B && B.clip || none); gl.uniform2f(U(c, 'A'), A ? A.alpha : 0, B ? B.alpha : 0);
       gl.uniform4f(U(c, 'clip'), A ? A.corner || 0 : 0, A && A.clip ? 0 : 1, B ? B.corner || 0 : 0, B && B.clip ? 0 : 1); gl.uniform4fv(U(c, 'pol'), s.pool || [0, 0, 0, 0]); gl.uniform3f(U(c, 'flo'), s.floor ? s.floor.y : 0, s.floor ? s.floor.k : 0, s.floor ? s.floor.fade : 1);
-      const R4 = new Float32Array(32); (s.ripples || []).slice(-8).forEach((x, i) => { R4[i * 4] = x.x; R4[i * 4 + 1] = x.y || 0; R4[i * 4 + 2] = x.age; R4[i * 4 + 3] = x.amp; }); gl.uniform4fv(U(c, 'rip'), R4); gl.uniform1f(U(c, 'lens'), s.lens || 0); gl.uniform1f(U(c, 'glow'), s.glow || 14); gl.uniform4f(U(c, 'mir'), s.mirror || 0, ...(s.look || [.50, .52, 3.6])); gl.uniform1f(U(c, 'heat'), s.heat ? s.heat[3] : 0); gl.uniform3f(U(c, 'hot'), s.heat ? s.heat[0] : 0, s.heat ? s.heat[1] : 0, s.heat ? s.heat[2] : 1);
+      const R4 = new Float32Array(32); (s.ripples || []).slice(-8).forEach((x, i) => { R4[i * 4] = x.x; R4[i * 4 + 1] = x.y || 0; R4[i * 4 + 2] = x.age; R4[i * 4 + 3] = x.amp; }); gl.uniform4fv(U(c, 'rip'), R4); gl.uniform1f(U(c, 'lens'), s.lens || 0); gl.uniform1f(U(c, 'glow'), s.glow || 14); gl.uniform4f(U(c, 'mir'), s.mirror || 0, ...(s.look || [.50, .52, 3.6])); gl.uniform4f(U(c, 'coc'), ...(s.coc || [0, 0, 1, 0])); gl.uniform1f(U(c, 'heat'), s.heat ? s.heat[3] : 0); gl.uniform3f(U(c, 'hot'), s.heat ? s.heat[0] : 0, s.heat ? s.heat[1] : 0, s.heat ? s.heat[2] : 1);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     },
   };
