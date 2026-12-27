@@ -5,6 +5,7 @@
 'use strict';
 const {$, $$, root, still, arrive} = PAGE;
 const vids = $$('video[data-film]'), secs = $$('.s'), says = secs.map((s) => $('.say', s)), pause = $('.nav button'), links = $$('.nav .far');
+const signature = $('.signature-frame');
 const press = (on) => { pause.setAttribute('aria-label', on ? pause.dataset.play : pause.dataset.pause); root.classList.toggle('paused', on); };
 
 /* ---- without the engine: a plain column of films, or stills when motion is unwelcome */
@@ -27,15 +28,23 @@ let TUNNEL, N, R1, R2, R3, D, G, PK, A, m, tops = [], hs = [], pool, ends = [], 
 const film = (k) => ({v: vids.find((v) => v.dataset.film === k), poster: vids.find((v) => v.dataset.film === k).getAttribute('poster')});
 
 function layout(H) {
-  const {VW, VH, wide, C, frameOf} = H, ow = wide ? Math.min(VW * .78, VH * 1.42) : VW * .92, u = ow / 1934, cy = VH * (wide ? .335 : .285); m = H.m = C(u / .66, .5, 1.2);
-  N = {u, w: 2560 * u, x: VW / 2 - 1281 * u, y: cy - 742 * u}; N.floor = N.y + 930 * u;
+  const {VW, VH, wide, C, frameOf} = H;
+  const artWidth = signature.offsetWidth;
+  const artHeight = signature.offsetHeight;
+  const cx = signature.offsetLeft + artWidth * .5;
+  const cy = signature.offsetTop + artHeight * .46;
+  const u = Math.max(.1, Math.min(artWidth * .92, artHeight * 2.05) / 1934);
+  m = H.m = C(u / .48, .5, 1.2);
+  N = {u, cx, w: 2560 * u, x: cx - 1281 * u, y: cy - 742 * u};
+  N.floor = N.y + 930 * u;
   const hw = wide ? Math.min(VW * .275, VH * .68) : VW * .435, tb = Math.max(6.5, hw * .032), hh = hw * .5625, top = 66, midY = wide ? VH * .485 : Math.max(hh + tb + top, VH * .30);
   R1 = frameOf(wide ? VW * .335 : VW / 2, midY, hw, hh, tb, m); R2 = frameOf(wide ? VW * .665 : VW / 2, midY, hw, hh, tb, m);
   const gw = wide ? hw * .97 : hw, gh = gw * .611; R3 = frameOf(wide ? VW * .335 : VW / 2, wide ? midY : Math.max(gh + tb + top, VH * .30), gw, gh, tb, m);
   const k = gw / NEST[0][2]; TUNNEL = [NEST[0][0], NEST[0][1], (gw - tb * .9) / k]; G = NEST.map(([x, y, w, h], j) => ({cx: R3.cx + (x - 1280) * k, cy: R3.cy + (y - NEST[0][1]) * k, hw: w * k, hh: h * k, tube: j ? Math.max(2.2, 7.5 * k) : tb, corner: j ? 84 * k : R3.corner}));
   const dw = wide ? Math.min(VW * .245, VH * .47) : Math.min(VW * .40, VH * .235), dk = dw / DISC[2]; D = {cx: wide ? VW * .665 : VW / 2, cy: wide ? VH * .49 : DISC[3] * dk + top + 14, hw: dw, hh: DISC[3] * dk, k: dk}; D.rect = [D.cx - DISC[0] * dk, D.cy - DISC[1] * dk, 2560 * dk, 1340 * dk];
   A = Math.min(152 * m * (wide ? 1 : .86), hw * .40);
-  const ph = Math.min(VH * .205, (N.floor - 26 * m - 84) / 2) * (wide ? 1 : .8); PK = frameOf(VW / 2, N.floor - 26 * m - Math.max(6, ph * .055) - ph, ph / .5625, ph, Math.max(6, ph * .055), m); PK.floor = N.floor;
+  const ph = Math.max(18, Math.min(artHeight * .34, artWidth * .245));
+  PK = frameOf(cx, cy, ph / .5625, ph, Math.max(6, ph * .055), m);
   snap.pull = 0; snap.peel = null; tops = secs.map((s) => s.offsetTop / VH); hs = secs.map((s) => s.offsetHeight / VH); ends = tops.slice(1); spans = ends.map((e, i) => i ? 1.38 : Math.min(1.70, e - .06)); begins = ends.map((e, i) => e - spans[i]);
   pool = {h: VH * (wide ? .70 : .715), x: wide ? VW * .665 : VW * .5}; pool.y = pool.h + VH * .141;
   root.style.setProperty('--u1', Math.round(R1.floor + 22 * m + 8) + 'px'); root.style.setProperty('--u3', Math.round(R3.floor + 22 * m + 8) + 'px'); root.style.setProperty('--u4', Math.round(D.cy + D.hh + 26) + 'px');
@@ -43,7 +52,7 @@ function layout(H) {
 
 /* the first drop, the ring on the water, the letters */
 function intro(o, t, H) {
-  const {VW, C, L, S, out} = H, cx = VW / 2, F = N.floor, r = 30 * m; if (t < .85) { const v = C((t - .1) / .75), y = L(-80, F - r, v * v); if (v > 0) o.link(cx, y - r * (.9 + 2.6 * v), cx, y, r * .04, r * .42, r); return; }
+  const {C, L, S, out} = H, cx = N.cx, F = N.floor, r = 30 * m; if (t < .85) { const v = C((t - .1) / .75), y = L(-80, F - r, v * v); if (v > 0) o.link(cx, y - r * (.9 + 2.6 * v), cx, y, r * .04, r * .42, r); return; }
   const e = out((t - .85) / 1.25), half = e * 975 * N.u, w = L(r * .95, 5.5 * m, Math.sqrt(e)) * (1 - S(1.75, 2.5, t)); if (w > .1) o.link(cx - half, F, cx + half, F, w * .16, w, w * .16); o.ripple(cx, t - .85, 1.5); if (t < 1.5) { const a = (t - .85) / .5; o.link(cx, F, cx, F - r * 2.6 * Math.sin(Math.PI * C(a)), r * 1.1 * (1 - C(a)), r * .16 * (1 - 2.4 * C(a)), r * .42 * (1 - C(a) ** 2)); }
   FEET.forEach(([X, Y], i) => { const z = .72 + PART[i] * .6 + (i % 3) * .1, d = 1.18 + Math.abs(X - 1281) * .55 / 620, a = S(d - .22, d + .1, t), c = S(d + .26, d + .78, t); const x = N.x + X * N.u, e0 = S(d - .34, d, t) * (1 - S(d + .5, d + 1.05, t)); if (e0 > .01) o.drop(x, F, 13 * m * z * e0, 0, 2.3, .55); if (a > 0 && c < 1) o.link(x, F, x, L(F, N.y + (Y - 6) * N.u, a), 19 * m * z * (1 - c), L(11 * m * z, -8 * m, c), 10 * m * z * (1 - c)); });
 }
@@ -167,10 +176,13 @@ function pour(o, k, H) {
 /* pointing at a project: the letters drain to the floor, run together, and stand up again as a frame with that project in it */
 const PEEK = [null, [WIN, null], [PAN, null], [GATES, [1280, 520, 850]], [REC, [1280, 676, 860]]];
 function turn(o, H) {
-  const {C, L, S, VW} = H, s = o.s, k = peek.k, F = N.floor; s.k = 34 * m; const a = 1 - S(0, .10, k); s.floor = {y: F, k: 1, fade: H.VH * (H.wide ? .042 : .055)};
+  const {C, L, S} = H, s = o.s, k = peek.k, F = L(N.floor, PK.floor, S(.22, .76, k));
+  s.k = 34 * m;
+  const a = 1 - S(0, .10, k);
+  s.floor = {y: F, k: 1, fade: H.VH * (H.wide ? .042 : .055)};
   if (k < .44) glyph(s, H, k > .06 ? 990 - 1060 * S(.05, .42, k) : 1600, .35 * S(.05, .4, k), 0, 10 * S(.06, .4, k), a > 0 ? S(.35, 1, a) : 0); if (a > 0 && H.got[NAME] >= 0) s.a = {i: NAME, alpha: a, rect: [N.x, N.y, N.w, N.w * 1340 / 2560]};
-  const near = S(.30, .54, k), half = L(960, 40, near) * N.u, w = L(7 * m, 40 * m, near) * S(.10, .30, k) * (1 - S(.52, .60, k)); if (w > .3) o.link(VW / 2 - half, F, VW / 2 + half, F, w * .3, w, w * .3);
-  FEET.forEach(([X, Y], i) => { const t = S(.06 + i % 3 * .03, .22 + i % 3 * .03, k), kb = .335 + (i * 5 % 9) * .012, after = C((k - kb) / .10), x0 = N.x + X * N.u, y0 = N.y + (Y - 6) * N.u; if (t > .02 && after < 1) Goo.thread(o, x0, y0, L(x0, VW / 2, near * .6), L(y0 + 4, F, t), 12 * m * t, 13 * m * t, S(.20, kb, k), after, {ink: 1, rest: 20 * m, neck: [.36, .62, .42, .58, .34, .66, .45, .6, .38][i], beads: 1, home: 1}); });
+  const near = S(.30, .54, k), half = L(960, 40, near) * N.u, w = L(7 * m, 40 * m, near) * S(.10, .30, k) * (1 - S(.52, .60, k)); if (w > .3) o.link(N.cx - half, F, N.cx + half, F, w * .3, w, w * .3);
+  FEET.forEach(([X, Y], i) => { const t = S(.06 + i % 3 * .03, .22 + i % 3 * .03, k), kb = .335 + (i * 5 % 9) * .012, after = C((k - kb) / .10), x0 = N.x + X * N.u, y0 = N.y + (Y - 6) * N.u; if (t > .02 && after < 1) Goo.thread(o, x0, y0, L(x0, N.cx, near * .6), L(y0 + 4, F, t), 12 * m * t, 13 * m * t, S(.20, kb, k), after, {ink: 1, rest: 20 * m, neck: [.36, .62, .42, .58, .34, .66, .45, .6, .38][i], beads: 1, home: 1}); });
   if (k > .48) { const lit = H.rise(o, PK, C((k - .48) / .52), Math.min(A * .62, PK.hh * .5) * S(.48, .56, k)), now = PEEK[peek.now], old = PEEK[peek.old]; if (lit > 0 && now) { if (old && peek.mix < 1) { s.a = H.pane(PK, old[0], lit, old[1]); s.b = H.pane(PK, now[0], peek.mix * lit, now[1]); } else s.b = H.pane(PK, now[0], lit, now[1]); } }
 }
 $$('.idx a').forEach((a, i) => { const on = () => { peek.want = i + 1; }, off = () => { if (peek.want === i + 1) peek.want = 0; }; a.addEventListener('pointerenter', (e) => { if (e.pointerType !== 'touch') on(); }); a.addEventListener('pointerleave', off); a.addEventListener('focus', () => { if (a.matches(':focus-visible')) on(); }); a.addEventListener('blur', off); });
@@ -217,5 +229,15 @@ function build(o, H) {
   const R = [null, R1, R2, R3][i]; s.k = 42 * m; stand(s, R, H); o.ring(H.ringAt(R, 1)); s.b = i === WIN ? H.pane(R, WIN, 1) : i === PAN ? H.pane(R, PAN, 1) : H.pane(R, GATES, 1, TUNNEL);
   if (still > .08) H.drip(o, R.cx + R.hw * [.38, -.52, .7, -.2][Math.floor(H.clock / 7.4) % 4], R.cy + R.hh + R.tube * .6, R.floor, 12 * m * still, (H.clock % 7.4) - 1); return H.nearFrame(R, H.P.x, H.P.y);
 }
-const H = Liquid({canvas: $('#metal'), films: ['name', 'window', 'pan', 'gates', 'record'].map(film), shape: {src: 'media/name-shape.png', box: BOX, d: 60, T: 1600}, layout, build, plain, start: (H) => { window.SEEDS = seeds = grown[+H.wide] = Goo.seeds(H.sdf, BOX, H.wide ? 1 : 1.25); pause.onclick = () => { H.pause(!H.paused); press(H.paused); }; }});
+const H = Liquid({
+  canvas: $('#metal'),
+  films: ['name', 'window', 'pan', 'gates', 'record'].map(film),
+  shape: {src: 'media/name-shape.png', box: BOX, d: 60, T: 1600},
+  words: '.manifest,.idx,.act .say,.hello .say,a,button',
+  layout, build, plain,
+  start: (stage) => {
+    window.SEEDS = seeds = grown[+stage.wide] = Goo.seeds(stage.sdf, BOX, stage.wide ? 1 : 1.25);
+    pause.onclick = () => { stage.pause(!stage.paused); press(stage.paused); };
+  }
+});
 })();

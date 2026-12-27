@@ -1,57 +1,72 @@
-<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/name-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/name-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/name-light.avif"><img width="100%" src="readme/name-light.webp" alt="A drop of liquid metal falls, grows into the name j0912hq7, and melts back into one drop"></picture></a></p>
+<p align="center"><a href="README.md">中文</a> &nbsp;·&nbsp; <b>English</b> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a> &nbsp;·&nbsp; <a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html">Personal site</a></p>
 
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/title-en-dark.svg"><img width="846" src="readme/title-en-light.svg" alt="Everyday tools, recast"></picture></h3>
+<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/labs-cover-dark.svg"><img src="readme/labs-cover-light.svg" width="100%" alt="j0912hq7 Labs"></picture></a></p>
 
-<p align="center">A Chinese developer living in Korea. I built a Rust Windows desktop on top of Arke and Argus and an AE plugin on a Rust core, and I make a live-action MV workflow and a songwriting skill.</p>
+<p align="center">I’m a Chinese developer living in Korea. I make Rust desktop software and system tools, as well as an After Effects plugin, a live-action music video workflow and a songwriting skill.</p>
 
-<p align="center"><a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/lang-zh-off-dark.svg"><img height="30" src="readme/lang-zh-off-light.svg" alt="中文"></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="readme/lang-en-on-dark.svg"><img height="30" src="readme/lang-en-on-light.svg" alt="English"></picture>&nbsp;<a href="README.ko.md"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/lang-ko-off-dark.svg"><img height="30" src="readme/lang-ko-off-light.svg" alt="한국어"></picture></a>&nbsp;<a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/web-en-dark.svg"><img height="30" src="readme/web-en-light.svg" alt="Website"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/?lang=en"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/open-desktop-en-dark.svg"><img src="readme/open-desktop-en-light.svg" width="232" alt="Launch the SV09 desktop"></picture></a></p>
 
+<p align="center"><a href="#rustwindows11">RustWindows11</a> &nbsp;·&nbsp; <a href="#dove">Dove</a> &nbsp;·&nbsp; <a href="#ninegates">NineGates</a> &nbsp;·&nbsp; <a href="#suno-producer">suno-producer</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></p>
+
+<a id="rustwindows11"></a>
+
+<h2><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/plate-desktop-dark.svg"><img src="readme/plate-desktop-light.svg" width="100%" alt="RustWindows11 · SV09"></picture></a></h2>
+
+RustWindows11 turns a Windows Server preview into a desktop system. Its Rust-powered Arke and Argus handle Start, the taskbar, file management and Task Manager. It uses the Windows kernel, drivers and Settings.
+
+Drag a window to pull strands of liquid metal from its edges and watch them flow back. Use the desktop context menu and box selection, then drag several files into a folder. File operations stay inside the browser demo.
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html">Project site</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11">Source</a></p>
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/?lang=en"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-desk.webp" width="100%" alt="SV09 browser desktop with Arke File Manager open"></a><br><sub>Click the screenshot to open the SV09 desktop in your browser.</sub></p>
+
+<details>
+<summary>Watch the original SV09 virtual machine footage</summary>
 <br>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/window-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/window-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/window-light.avif"><img src="readme/window-light.webp" width="90%" alt="Original SV09 desktop playing inside a metal frame with Start open in the lower left"></picture></a></p>
+</details>
 
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no1-dark.svg"><img height="22" src="readme/no1-light.svg" alt="01 · S2C"></picture><br><a href="https://j0912hq7-labs.github.io/Rewriting-Windows-11-in-Rust/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/win-en-dark.svg"><img width="846" src="readme/win-en-light.svg" alt="It used to just boot. Now it works."></picture></a></h3>
+<a id="dove"></a>
 
-<p align="center">A Windows 11 desktop rewritten in Rust. The Start menu, taskbar, file manager and Task Manager are now Rust programs. The kernel, drivers and Settings are still Microsoft’s.</p>
+<h2><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/plate-dove-dark.svg"><img src="readme/plate-dove-light.svg" width="100%" alt="Dove"></picture></a></h2>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Rewriting-Windows-11-in-Rust/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-win-en-dark.svg"><img height="40" src="readme/go-win-en-light.svg" alt="See the desktop"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Rewriting-Windows-11-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/repo-en-dark.svg"><img height="40" src="readme/repo-en-light.svg" alt="Open the repo"></picture></a></p>
+An After Effects plugin for transitions and camera moves, with 121 effects on a Rust core. Select a preset to place it at the cut. Both shots keep playing through the transition.
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Rewriting-Windows-11-in-Rust/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/window-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/window-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/window-light.avif"><img width="86%" src="readme/window-light.webp" alt="A drop of liquid metal grows into a window frame, the real S2C desktop lights up inside, the Start menu opens, and the frame melts back into a drop"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html">Browse the effects</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust">Source</a></p>
 
+<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/pan-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/pan-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/pan-light.avif"><img src="readme/pan-light.webp" width="90%" alt="A champagne-colored ribbon sweeps past effect previews rendered in After Effects"></picture></a></p>
+
+<a id="ninegates"></a>
+
+<h2><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/plate-nine-dark.svg"><img src="readme/plate-nine-light.svg" width="100%" alt="NineGates"></picture></a></h2>
+
+A live-action music video workflow on Tela. Each of the nine stages requires approval and covers the production handoffs. A 4.46-second shot reached the master in 202 seconds on an RTX 5080.
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/en.html">Explore the workflow</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela">Source</a></p>
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/gates-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/gates-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/gates-light.avif"><img src="readme/gates-light.webp" width="90%" alt="Nine nested chrome gates with a vertical screen at the far end"></picture></a></p>
+
+<a id="suno-producer"></a>
+
+<h2><a href="https://j0912hq7-labs.github.io/suno-producer/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/plate-suno-dark.svg"><img src="readme/plate-suno-light.svg" width="100%" alt="suno-producer"></picture></a></h2>
+
+A songwriting skill for Claude Code. Plan a song, write lyrics and prompts, send them to Suno, then mix and master locally. The local post-production tools are new and open to feedback.
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/suno-producer/en.html">Follow the song-making process</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/suno-producer">Source</a></p>
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/suno-producer/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/record-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/record-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/record-light.avif"><img src="readme/record-light.webp" width="90%" alt="A metal record turns, melts and takes shape again"></picture></a></p>
+
+<a id="contact"></a>
+
+## Contact
+
+I’m happy to talk about systems, editing, interfaces and music. My WeChat is <b>IXX7oqIZ</b>. Please mention GitHub when you add me. Chinese, English and Korean are all welcome.
+
+<p align="center"><img src="readme/qr.png" width="150" alt="WeChat QR code"></p>
+
+<details>
+<summary>About the animations and recordings</summary>
 <br>
-
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no2-dark.svg"><img height="34" src="readme/no2-light.svg" alt="02 · Dove"></picture><br><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/dove-en-dark.svg"><img width="846" src="readme/dove-en-light.svg" alt="Cuts that melt"></picture></a></h3>
-
-<p align="center">Transitions and camera moves for After Effects: 121 effects on a core written in Rust. Click a card and the effect lands on the cut. Both shots keep moving through it.</p>
-
-<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-dove-en-dark.svg"><img height="40" src="readme/go-dove-en-light.svg" alt="Break off a piece"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><img height="40" src="readme/repo-dove-en.svg" alt="Open the repo"></a></p>
-
-<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/pan-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/pan-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/pan-light.avif"><img width="86%" src="readme/pan-light.webp" alt="A champagne silk ribbon sweeps across a bar of chocolate, and the pieces behind it light up with the plugin’s effects"></picture></a></p>
-
-<br>
-
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no3-dark.svg"><img height="22" src="readme/no3-light.svg" alt="03 · NineGates"></picture><br><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/gates-en-dark.svg"><img width="846" src="readme/gates-en-light.svg" alt="Nine gates, one live-action MV"></picture></a></h3>
-
-<p align="center">A live-action MV workflow on Tela. Every gate waits for your yes, and a 4.46-second shot is mastered in 202 seconds on an RTX 5080.</p>
-
-<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-mv-en-dark.svg"><img height="40" src="readme/go-mv-en-light.svg" alt="See the workflow"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/repo-en-dark.svg"><img height="40" src="readme/repo-en-light.svg" alt="Open the repo"></picture></a></p>
-
-<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/gates-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/gates-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/gates-light.avif"><img width="86%" src="readme/gates-light.webp" alt="Nine mirror chrome gates nested one inside another, light running along their edges, with a vertical screen lit behind the last one"></picture></a></p>
-
-<br>
-
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/no4-dark.svg"><img height="22" src="readme/no4-light.svg" alt="04 · suno-producer"></picture><br><a href="https://j0912hq7-labs.github.io/suno-producer/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/suno-en-dark.svg"><img width="846" src="readme/suno-en-light.svg" alt="A song in seconds. Then the master."></picture></a></h3>
-
-<p align="center">A song-making skill for Claude Code. It plans, writes the lyrics and the prompt, hands them to Suno, then mixes and masters on your own computer. <br>Local post-production is new, and I’d like us to finish it together.</p>
-
-<p align="center"><a href="https://j0912hq7-labs.github.io/suno-producer/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/go-suno-en-dark.svg"><img height="40" src="readme/go-suno-en-light.svg" alt="See how it makes a song"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/suno-producer"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/repo-en-dark.svg"><img height="40" src="readme/repo-en-light.svg" alt="Open the repo"></picture></a></p>
-
-<p align="center"><a href="https://j0912hq7-labs.github.io/suno-producer/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/record-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/record-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/record-light.avif"><img width="86%" src="readme/record-light.webp" alt="A metal record turns slowly, melts into a pool of mercury, and becomes a record again"></picture></a></p>
-
-<br>
-
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/chat-en-dark.svg"><img width="846" src="readme/chat-en-light.svg" alt="Say hello"></picture></h3>
-
-<p align="center">Systems, editing, interfaces, music: all welcome. WeChat <b>IXX7oqIZ</b>. Mention GitHub when you add me. Chinese, English and Korean are all fine.</p>
-
-<p align="center"><img width="168" src="readme/qr.png" alt="WeChat QR code"></p>
-
-<p align="center"><sub>The metal, the chocolate, the gates and the record are 3D animations made for this page, not plugin effects or workflow footage. The small pictures on the chocolate were rendered with the plugin in AE 2027. The desktop in the window is real footage. “Seconds” is the Suno generation step; local work takes longer.</sub></p>
+<p>The wordmark, chocolate, gates and record are 3D animations made for this page. The effect previews on the chocolate were rendered with the plugin in AE 2027. The metal frame contains original SV09 virtual machine footage. Suno generation and local post-production have separate timings.</p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/name-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/name-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/name-light.avif"><img src="readme/name-light.webp" width="90%" alt="Original animation of liquid metal forming the j0912hq7 wordmark"></picture></a></p>
+</details>

@@ -37,13 +37,23 @@ function lake(o, pool, y0) {
 
 window.Liquid = (cfg) => {
   const cv = cfg.canvas, films = cfg.films, H = {cv, VW: 0, VH: 0, wide: true, m: 1, clock: 0, paused: false, y: 0, top: 0, got: films.map(() => -1), sdf: null, C, L, S, io, out, drip, rise, ringAt, frameOf, pane, lake, Q};
-  const reduced = matchMedia('(prefers-reduced-motion:reduce)'); let M = null, alive = false, dead = false, qual = 1, q = 1, sm = null, last = 0, born = 0, raf = 0, slow = 0, frames = 0, was = null, settled = false, drawn = NaN, asked = 0, lost = 0, hold = null, idle = 9, again = false, stuck = 0, pics = null, tq = null, pend = [];
+  const reduced = matchMedia('(prefers-reduced-motion:reduce)');
+  const compact = matchMedia('(max-aspect-ratio: 95/100), (max-width: 819px)');
+  let M = null, alive = false, dead = false, qual = 1, q = 1, sm = null, last = 0, born = 0, raf = 0, slow = 0, frames = 0, was = null, settled = false, drawn = NaN, asked = 0, lost = 0, hold = null, idle = 9, again = false, stuck = 0, pics = null, tq = null, pend = [];
   const stat = {ms: 0, gpu: 0, max: 0};
   const plain = () => { const at = alive && scrollY > innerHeight * .5 ? [...document.querySelectorAll('.s')].filter((e) => e.offsetTop <= scrollY + innerHeight * .4).pop() : null; alive = false; root.classList.remove('fx'); films.forEach((f, i) => load(i, false)); cfg.plain(H); if (at) at.scrollIntoView({behavior: 'instant'}); };   // the plain page is shorter: stay at the same part
   if (reduced.matches || Q.has('plain') || !window.Metal || !(M = Metal(cv))) { cfg.plain(H); return H; }
   const ready = (f) => { if (f.v.dataset.ready) return; f.v.dataset.ready = 1; for (const s of f.v.querySelectorAll('source')) s.src = s.dataset.src; f.v.preload = 'auto'; f.v.load(); };
   function load(i, on) { const f = films[i], v = f && f.v; if (!v || !M) return; if (on) ready(f); if (on && !H.paused && !document.hidden) { if (v.paused) v.play().catch(() => 0); } else if (!v.paused && alive) v.pause(); if (on && v.readyState >= 2 && v.currentTime !== H.got[i] && !v.seeking && M.film(i, v)) H.got[i] = v.currentTime || 1e-9; }
-  function layout() { H.VW = root.clientWidth; H.VH = cv.clientHeight || innerHeight; H.wide = H.VW >= 820 && H.VW > H.VH * .95; cfg.layout(H); q = Math.min(devicePixelRatio || 1, Math.sqrt((H.wide ? 3.7e6 : 1.05e6) / (H.VW * H.VH)), 2) * qual; q = Math.max(.5, q); M.size(H.VW, H.VH, q); }
+  function layout() {
+    H.VW = root.clientWidth;
+    H.VH = cv.clientHeight || innerHeight;
+    H.wide = !compact.matches;
+    cfg.layout(H);
+    const pixelBudget = H.wide ? 3.7e6 : 1.05e6;
+    q = Math.max(.5, Math.min(devicePixelRatio || 1, Math.sqrt(pixelBudget / (H.VW * H.VH)), 2) * qual);
+    M.size(H.VW, H.VH, q);
+  }
 
   /* the drop under the mouse: the only thing here with inertia */
   const P = H.P = {x: 0, y: 0, tx: 0, ty: 0, vx: 0, vy: 0, on: 0, seen: false, small: 0, lens: 0, tie: null};
@@ -72,7 +82,19 @@ window.Liquid = (cfg) => {
   const go = () => { if (!raf && alive && !document.hidden) raf = requestAnimationFrame(tick); }; let bad = 0;
   const tick = (now) => { try { frame(now); bad = 0; } catch (e) { console.error('liquid.js', e); if (++bad > 2) { dead = true; plain(); } } };                    // a scene that throws again and again gives way to the plain page
   function frame(now) {
-    raf = 0; if (!alive) return; if (M.failed || (H.VW < 820 && H.VH < 480)) return plain(); go(); if (again) { again = false; layout(); drawn = NaN; } if (dead || !M.ready()) { if (!born && now - asked > 9000) plain(); return; }
+    raf = 0;
+    if (!alive) return;
+    if (again) {
+      again = false;
+      layout();
+      drawn = NaN;
+    }
+    if (M.failed || (!H.wide && H.VH < 620)) return plain();
+    go();
+    if (dead || !M.ready()) {
+      if (!born && now - asked > 9000) plain();
+      return;
+    }
     const raw = (now - last) / 1000, dt = Math.min(.04, raw > 0 ? raw : .016); last = now; if (!born) { born = now; stat.start = Math.round(performance.now()); cv.classList.add('on'); }
     const y = scrollY / H.VH; if (sm === null) sm = y; sm += (y - sm) * (1 - Math.exp(-dt * 10)); if (Math.abs(y - sm) < .0004) sm = y; idle = Math.abs(y - sm) > .003 ? 0 : idle + dt; H.stir = hold ? (hold.still ? 0 : 1) : 1 - S(.02, .24, idle); if (!H.paused) H.clock += Math.min(.1, raw > 0 ? raw : .016);
     if (H.paused && !hold && frames > 2 && P.on < .01 && sm === y && sm === drawn) { cancelAnimationFrame(raf); raf = 0; return; } drawn = sm;      // paused and nothing moved: stop drawing
@@ -91,7 +113,18 @@ window.Liquid = (cfg) => {
   const feed = () => { M.matcap(pics[0]); M.matcap(pics[1], 1); M.matcap(pics[3], 2); if (pics[2]) M.shape(pics[2], cfg.shape); films.forEach((f, i) => { const put = () => { if (H.got[i] < 0 && M.film(i, f.still)) H.got[i] = 1e-9; }; if (!f.still) { f.still = new Image(); f.still.src = f.poster; } if (f.still.complete && f.still.naturalWidth) put(); else f.still.addEventListener('load', put, {once: true}); }); };
   Promise.all([img('media/matcap.png'), img('media/matcap-drop.png'), cfg.shape ? img(cfg.shape.src) : null, img('media/matcap-ink.png')]).then((p) => {
     if (reduced.matches) return plain(); pics = p; feed(); if (p[2]) { const b = p[2], c = document.createElement('canvas'), h = b.naturalHeight / 2; c.width = b.naturalWidth; c.height = h; const x = c.getContext('2d', {willReadFrequently: true}); x.drawImage(b, 0, 0); const full = document.createElement('canvas'); full.width = c.width; full.height = h * 2; const fx = full.getContext('2d', {willReadFrequently: true}); fx.drawImage(b, 0, 0); H.sdf = {w: c.width, h, d: fx.getImageData(0, 0, c.width, h * 2).data}; }
-    root.classList.add('fx'); alive = true; layout(); if (cfg.start) cfg.start(H); let rz = 0; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (alive) { layout(); drawn = NaN; go(); } }, 60); }); addEventListener('scroll', go, {passive: true}); document.fonts.ready.then(() => { if (alive) layout(); });
+    root.classList.add('fx');
+    alive = true;
+    layout();
+    if (cfg.start) cfg.start(H);
+    const requestLayout = () => {
+      if (!alive) return;
+      again = true;
+      go();
+    };
+    addEventListener('resize', requestLayout, {passive: true});
+    addEventListener('scroll', go, {passive: true});
+    document.fonts.ready.then(requestLayout);
     tq = M.gl.getExtension('EXT_disjoint_timer_query_webgl2'); if (Q.has('t')) H.clock = +Q.get('t'); document.addEventListener('visibilitychange', () => { last = performance.now(); if (!born) asked = last; films.forEach((f, i) => { if (document.hidden) load(i, false); }); go(); }); last = asked = performance.now(); go();
   }).catch((e) => { console.warn('liquid.js', e); plain(); });
   cv.addEventListener('webglcontextlost', (e) => { e.preventDefault(); dead = true; tq = null; pend = []; clearTimeout(lost); const wait = () => { if (dead && alive) { if (document.hidden) lost = setTimeout(wait, 1500); else plain(); } }; lost = setTimeout(wait, 2500); });
