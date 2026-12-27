@@ -41,12 +41,21 @@ window.Liquid = (cfg) => {
   const compact = matchMedia('(max-aspect-ratio: 95/100), (max-width: 819px)');
   let M = null, alive = false, dead = false, qual = 1, q = 1, sm = null, last = 0, born = 0, raf = 0, slow = 0, frames = 0, was = null, settled = false, drawn = NaN, asked = 0, lost = 0, hold = null, idle = 9, again = false, stuck = 0, pics = null, tq = null, pend = [];
   const stat = {ms: 0, gpu: 0, max: 0};
-  const plain = () => { const at = alive && scrollY > innerHeight * .5 ? [...document.querySelectorAll('.s')].filter((e) => e.offsetTop <= scrollY + innerHeight * .4).pop() : null; alive = false; root.classList.remove('fx'); films.forEach((f, i) => load(i, false)); cfg.plain(H); if (at) at.scrollIntoView({behavior: 'instant'}); };   // the plain page is shorter: stay at the same part
+  const surface = cfg.surface;
+  let visible = true;
+  const canDraw = () => alive && visible && !document.hidden && (!cfg.active || cfg.active());
+  const plain = () => {
+    alive = false;
+    cv.classList.remove('on');
+    root.classList.remove('fx');
+    films.forEach((_, i) => load(i, false));
+    cfg.plain(H);
+  };
   if (reduced.matches || Q.has('plain') || !window.Metal || !(M = Metal(cv))) { cfg.plain(H); return H; }
   const ready = (f) => { if (f.v.dataset.ready) return; f.v.dataset.ready = 1; for (const s of f.v.querySelectorAll('source')) s.src = s.dataset.src; f.v.preload = 'auto'; f.v.load(); };
-  function load(i, on) { const f = films[i], v = f && f.v; if (!v || !M) return; if (on) ready(f); if (on && !H.paused && !document.hidden) { if (v.paused) v.play().catch(() => 0); } else if (!v.paused && alive) v.pause(); if (on && v.readyState >= 2 && v.currentTime !== H.got[i] && !v.seeking && M.film(i, v)) H.got[i] = v.currentTime || 1e-9; }
+  function load(i, on) { const f = films[i], v = f && f.v; if (!v || !M) return; if (on) ready(f); if (on && !H.paused && !document.hidden) { if (v.paused) v.play().catch(() => 0); } else if (!v.paused) v.pause(); if (on && v.readyState >= 2 && v.currentTime !== H.got[i] && !v.seeking && M.film(i, v)) H.got[i] = v.currentTime || 1e-9; }
   function layout() {
-    H.VW = root.clientWidth;
+    H.VW = cv.clientWidth || root.clientWidth;
     H.VH = cv.clientHeight || innerHeight;
     H.wide = !compact.matches;
     cfg.layout(H);
@@ -57,7 +66,23 @@ window.Liquid = (cfg) => {
 
   /* the drop under the mouse: the only thing here with inertia */
   const P = H.P = {x: 0, y: 0, tx: 0, ty: 0, vx: 0, vy: 0, on: 0, seen: false, small: 0, lens: 0, tie: null};
-  if (matchMedia('(hover:hover) and (pointer:fine)').matches || Q.has('mouse')) { addEventListener('pointermove', (e) => { if (e.pointerType === 'touch') return; P.tx = e.clientX; P.ty = e.clientY; if (!P.seen) { P.seen = true; P.x = P.tx; P.y = P.ty; } P.over = !!(e.target.closest && e.target.closest(cfg.words || '.say,a,button')); P.away = false; }, {passive: true}); root.addEventListener('pointerleave', () => { P.away = true; }); }
+  if (matchMedia('(hover:hover) and (pointer:fine)').matches || Q.has('mouse')) {
+    const target = surface || root;
+    target.addEventListener('pointermove', (event) => {
+      if (event.pointerType === 'touch') return;
+      const bounds = cv.getBoundingClientRect();
+      P.tx = event.clientX - bounds.left;
+      P.ty = event.clientY - bounds.top;
+      if (!P.seen) {
+        P.seen = true;
+        P.x = P.tx;
+        P.y = P.ty;
+      }
+      P.over = !!event.target.closest?.(cfg.words || 'a,button');
+      P.away = false;
+    }, {passive: true});
+    target.addEventListener('pointerleave', () => { P.away = true; });
+  }
   H.nearFrame = (R, x, y) => { const px = x - R.cx, py = y - R.cy, bx = R.hw - R.corner, by = R.hh - R.corner, ax = Math.abs(px), ay = Math.abs(py); let gx, gy; if (ax > bx && ay > by) { const l = Math.hypot(ax - bx, ay - by) || 1; gx = bx + (ax - bx) / l * R.corner; gy = by + (ay - by) / l * R.corner; } else if (ax - bx > ay - by) { gx = R.hw; gy = ay; } else { gx = ax; gy = R.hh; } gx = R.cx + Math.sign(px || 1) * gx; gy = R.cy + Math.sign(py || 1) * gy; return {x: gx, y: gy, d: Math.hypot(x - gx, y - gy) - R.tube, in: ax < R.hw && ay < R.hh, lens: ax < R.hw && ay < R.hh}; };
   H.nearName = (N, B, x, y) => { const s = H.sdf; if (!s) return null; const at = (X, Y) => { const i = Math.round((X - B[0]) / 2), j = Math.round((Y - B[1]) / 2); if (i < 0 || j < 0 || i >= s.w || j >= s.h) return 60; const o = (j * s.w + i) * 4; return (s.d[o] * 256 + s.d[o + 1]) / 65535 * 120 - 60; }, X = (x - N.x) / N.u, Y = (y - N.y) / N.u, d = at(X, Y); if (d > 58) return null; const gx = at(X + 8, Y) - at(X - 8, Y), gy = at(X, Y + 8) - at(X, Y - 8), l = Math.hypot(gx, gy) || 1; return {x: x - gx / l * (d + 14) * N.u, y: y - gy / l * (d + 14) * N.u, d: d * N.u, in: d < 6, tiny: d < 6}; };
   function mouse(o, n, dt) {
@@ -79,17 +104,17 @@ window.Liquid = (cfg) => {
   }
   const shift = (s, d) => { for (let i = 1; i < s.drops.length; i += 4) s.drops[i] += d; for (let i = 1; i < s.links.length; i += 8) { s.links[i] += d; s.links[i + 2] += d; } for (const r of s.rings) r.y += d; for (let i = 1; i < s.barbs.length; i += 16) s.barbs[i] += d; for (const f of [s.a, s.b]) if (f) { const own = f.rect !== f.clip; f.rect[1] += d; if (f.clip && own) f.clip[1] += d; } if (s.floor) s.floor.y += d; if (s.pool) s.pool[0] += d; for (const r of s.ripples) if (r.y) r.y += d; };
   H.shift = shift;
-  const go = () => { if (!raf && alive && !document.hidden) raf = requestAnimationFrame(tick); }; let bad = 0;
+  const go = () => { if (!raf && canDraw()) raf = requestAnimationFrame(tick); }; let bad = 0;
   const tick = (now) => { try { frame(now); bad = 0; } catch (e) { console.error('liquid.js', e); if (++bad > 2) { dead = true; plain(); } } };                    // a scene that throws again and again gives way to the plain page
   function frame(now) {
     raf = 0;
-    if (!alive) return;
+    if (!canDraw()) return;
     if (again) {
       again = false;
       layout();
       drawn = NaN;
     }
-    if (M.failed || (!H.wide && H.VH < 620) || (cfg.fits && !cfg.fits())) return plain();
+    if (M.failed) return plain();
     go();
     if (dead || !M.ready()) {
       if (!born && now - asked > 9000) plain();
@@ -123,13 +148,35 @@ window.Liquid = (cfg) => {
       go();
     };
     addEventListener('resize', requestLayout, {passive: true});
-    addEventListener('scroll', go, {passive: true});
+    if (surface) {
+      new ResizeObserver(requestLayout).observe(surface);
+      new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting;
+        H.wake();
+      }).observe(surface);
+    } else {
+      addEventListener('scroll', go, {passive: true});
+    }
     document.fonts.ready.then(requestLayout);
-    tq = M.gl.getExtension('EXT_disjoint_timer_query_webgl2'); if (Q.has('t')) H.clock = +Q.get('t'); document.addEventListener('visibilitychange', () => { last = performance.now(); if (!born) asked = last; films.forEach((f, i) => { if (document.hidden) load(i, false); }); go(); }); last = asked = performance.now(); go();
+    tq = M.gl.getExtension('EXT_disjoint_timer_query_webgl2');
+    if (Q.has('t')) H.clock = +Q.get('t');
+    document.addEventListener('visibilitychange', H.wake);
+    last = asked = performance.now();
+    go();
   }).catch((e) => { console.warn('liquid.js', e); plain(); });
   cv.addEventListener('webglcontextlost', (e) => { e.preventDefault(); dead = true; tq = null; pend = []; clearTimeout(lost); const wait = () => { if (dead && alive) { if (document.hidden) lost = setTimeout(wait, 1500); else plain(); } }; lost = setTimeout(wait, 2500); });
   cv.addEventListener('webglcontextrestored', () => { clearTimeout(lost); const n = Metal(cv); if (!n) return plain(); M = n; tq = M.gl.getExtension('EXT_disjoint_timer_query_webgl2'); stat.gpu = 0; dead = false; if (!pics || !alive) return; H.got.fill(-1); feed(); root.classList.add('fx'); layout(); dead = false; drawn = NaN; last = performance.now(); go(); });
   reduced.addEventListener('change', () => { if (reduced.matches && alive) { dead = true; plain(); } });
+  H.wake = () => {
+    last = performance.now();
+    if (!born) asked = last;
+    drawn = NaN;
+    if (canDraw()) {
+      go();
+    } else {
+      films.forEach((_, i) => load(i, false));
+    }
+  };
   H.pause = (on) => { H.paused = on; if (on) P.tie = P.snap = null; root.classList.toggle('paused', on); drawn = NaN; go(); };
   window.STAGE = {stat, H, hold: (h) => { hold = h; if (h) { root.style.scrollBehavior = 'auto'; scrollTo(0, h.y * H.VH); sm = h.y; } }, get frames() { return frames; }, get M() { return M; }, quality: (v) => { qual = v; settled = true; layout(); }};
   return H;

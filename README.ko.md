@@ -1,14 +1,12 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-ko-dark.svg"><img src="readme/intro-ko-light.svg" width="740" alt="데스크톱 시스템과 창작 도구를 만듭니다"></picture></p>
+# j0912hq7
 
-<p align="center">한국에 사는 중국인 개발자입니다. Rust로 데스크톱과 시스템 도구를 만들고, After Effects 플러그인과 실사 뮤직비디오 워크플로, 작곡 스킬도 개발합니다.</p>
+[![은색 금속으로 쓴 j0912hq7 서명](docs/media/name.webp)](https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html)
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/?lang=ko"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-launch-ko-dark.svg"><img src="readme/intro-launch-ko-light.svg" width="146" alt="웹 데스크톱 열기"></picture></a> &nbsp; <a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-secondary-ko-dark.svg"><img src="readme/intro-secondary-ko-light.svg" width="146" alt="개인 웹사이트"></picture></a></p>
+저는 한국에 사는 중국인 개발자입니다. Rust로 데스크톱과 시스템 도구를 만들고, After Effects 플러그인과 실사 뮤직비디오 워크플로, 작곡 스킬도 개발합니다.
 
-<p align="center"><a href="README.md">中文</a> &nbsp;·&nbsp; <a href="README.en.md">English</a> &nbsp;·&nbsp; <b>한국어</b></p>
+[개인 웹사이트](https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html) · **[웹 데스크톱 체험](https://j0912hq7-labs.github.io/RustWindows11/a/?lang=ko)** · [연락](#contact)　|　[中文](README.md) · [English](README.en.md) · **한국어**
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><img src="docs/media/name.webp" width="704" alt="은색 액체 금속으로 쓴 j0912hq7 서명"></a></p>
-
-<p align="center"><a href="#rustwindows11">RustWindows11</a> &nbsp;·&nbsp; <a href="#dove">Dove</a> &nbsp;·&nbsp; <a href="#ninegates">NineGates</a> &nbsp;·&nbsp; <a href="#suno-producer">suno-producer</a> &nbsp;·&nbsp; <a href="#contact">연락</a></p>
+[RustWindows11](#rustwindows11) · [Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer)
 
 <a id="rustwindows11"></a>
 
@@ -17,6 +15,8 @@
 RustWindows11은 Windows Server 프리뷰를 데스크톱 시스템으로 전환합니다. Rust로 만든 Arke와 Argus가 시작 메뉴, 작업 표시줄, 파일 관리자, 작업 관리자를 담당합니다. 커널, 드라이버, 설정은 Windows를 그대로 사용합니다.
 
 브라우저에서 시작 메뉴와 작업 표시줄을 써 보세요. 넓은 화면에서 창 두 개를 열고 <kbd>Alt</kbd>를 누른 채 <kbd>Q</kbd>를 누르세요. <kbd>Alt</kbd>에서 손을 떼어 창을 전환하거나, 창을 화면 끝으로 끌어 분할할 수 있습니다. 창을 끄는 속도와 방향을 바꾸면 금속이 제자리로 돌아오는 모습도 달라집니다. 파일 조작은 웹 데모 안에서만 적용됩니다.
+
+시작 메뉴에 자주 쓰는 프로그램 8개를 넣었습니다. Arke나 Argus를 열어 보고, 메모장, Windows PowerShell, 명령 프롬프트, 이벤트 뷰어, 그림판, 캡처 도구도 써 보세요. 시작 메뉴의 앱을 마우스 오른쪽 버튼으로 클릭하면 작업 표시줄에 고정할 수 있고, 바탕 화면 빈 곳을 우클릭하면 폴더를 만들 수 있습니다.
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html">프로젝트 웹사이트</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11">소스 코드</a></p>
 

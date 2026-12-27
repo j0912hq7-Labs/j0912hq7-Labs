@@ -7,7 +7,11 @@
   const buttons = Array.from(controls.querySelectorAll('[data-view-btn]'));
   const preview = stage.querySelector('.scope-desktop');
   const image = preview.querySelector('img');
-  let displayed = '';
+  const base = 'https://j0912hq7-labs.github.io/RustWindows11/readme/';
+  const previews = {
+    arke: base+'sv09-arke.webp?v=sv4',
+    switch: base+'sv09-motion.webp?v=sv4'
+  };
 
   function select(view) {
     stage.dataset.view = view;
@@ -15,10 +19,11 @@
       button.setAttribute('aria-pressed', String(button.dataset.viewBtn === view));
     }
     preview.hidden = view === 'signature';
-    if (preview.hidden || view === displayed) return;
-    displayed = view;
-    image.alt = image.dataset[view + 'Alt'];
-    image.src = image.dataset[view];
+    if (!preview.hidden && image.getAttribute('src') !== previews[view]) {
+      image.alt = image.dataset[view + 'Alt'];
+      image.src = previews[view];
+    }
+    stage.dispatchEvent(new Event('scopechange'));
   }
 
   image.addEventListener('error', () => {

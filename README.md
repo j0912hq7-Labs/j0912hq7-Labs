@@ -1,14 +1,12 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-zh-dark.svg"><img src="readme/intro-zh-light.svg" width="740" alt="做桌面系统，也做创作工具"></picture></p>
+# j0912hq7
 
-<p align="center">在韩国生活的中国开发者。做 Rust 桌面、After Effects 插件、真人 MV 工作流和写歌工具。</p>
+[![j0912hq7 的银色金属签名](docs/media/name.webp)](https://j0912hq7-labs.github.io/j0912hq7-Labs/)
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-launch-zh-dark.svg"><img src="readme/intro-launch-zh-light.svg" width="146" alt="打开网页桌面"></picture></a> &nbsp; <a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-secondary-zh-dark.svg"><img src="readme/intro-secondary-zh-light.svg" width="146" alt="个人网站"></picture></a></p>
+我是在韩国生活的中国开发者。我用 Rust 做桌面和系统工具，也做 After Effects 插件、真人 MV 工作流和写歌工具。
 
-<p align="center"><b>中文</b> &nbsp;·&nbsp; <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
+[个人网站](https://j0912hq7-labs.github.io/j0912hq7-Labs/) · **[体验网页桌面](https://j0912hq7-labs.github.io/RustWindows11/a/)** · [联系](#contact)　|　**中文** · [English](README.en.md) · [한국어](README.ko.md)
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><img src="docs/media/name.webp" width="704" alt="银色液态金属写出 j0912hq7 的签名"></a></p>
-
-<p align="center"><a href="#rustwindows11">RustWindows11</a> &nbsp;·&nbsp; <a href="#dove">Dove</a> &nbsp;·&nbsp; <a href="#ninegates">NineGates</a> &nbsp;·&nbsp; <a href="#suno-producer">suno-producer</a> &nbsp;·&nbsp; <a href="#contact">联系</a></p>
+[RustWindows11](#rustwindows11) · [Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer)
 
 <a id="rustwindows11"></a>
 
@@ -17,6 +15,8 @@
 RustWindows11 将 Windows Server 预览版转为桌面系统，使用 Rust 实现的 Arke 和 Argus 接管开始菜单、任务栏、文件管理器和任务管理器。内核、驱动和系统设置仍沿用 Windows。
 
 在浏览器里打开开始菜单和任务栏。先在宽屏上打开两个窗口，再按住 <kbd>Alt</kbd> 按 <kbd>Q</kbd>，松开 <kbd>Alt</kbd> 切过去，或把窗口拖到屏幕边缘分屏。快拉、慢拉和转向会改变金属回流的样子。文件操作只影响网页里的演示文件。
+
+我把八个常用程序放进了开始菜单。可以先打开 Arke 和 Argus，再试记事本、Windows PowerShell、命令提示符、事件查看器、画图和截图工具。右键点击开始菜单里的应用可以固定到任务栏，右键点击桌面空白处可以新建文件夹。
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/">项目官网</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11">源码</a></p>
 

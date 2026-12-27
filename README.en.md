@@ -1,14 +1,12 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-en-dark.svg"><img src="readme/intro-en-light.svg" width="740" alt="Desktop systems and creative tools"></picture></p>
+# j0912hq7
 
-<p align="center">I’m a Chinese developer living in Korea. I make Rust desktop software and system tools, as well as an After Effects plugin, a live-action music video workflow and a songwriting skill.</p>
+[![j0912hq7’s signature in silver metal](docs/media/name.webp)](https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html)
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/?lang=en"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-launch-en-dark.svg"><img src="readme/intro-launch-en-light.svg" width="164" alt="Open web desktop"></picture></a> &nbsp; <a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-secondary-en-dark.svg"><img src="readme/intro-secondary-en-light.svg" width="164" alt="Personal website"></picture></a></p>
+I’m a Chinese developer living in Korea. I build desktop and system tools in Rust, and I make tools for After Effects, live-action music videos and songwriting.
 
-<p align="center"><a href="README.md">中文</a> &nbsp;·&nbsp; <b>English</b> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
+[Personal website](https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html) · **[Try the web desktop](https://j0912hq7-labs.github.io/RustWindows11/a/?lang=en)** · [Contact](#contact)　|　[中文](README.md) · **English** · [한국어](README.ko.md)
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><img src="docs/media/name.webp" width="704" alt="The j0912hq7 signature in silver liquid metal"></a></p>
-
-<p align="center"><a href="#rustwindows11">RustWindows11</a> &nbsp;·&nbsp; <a href="#dove">Dove</a> &nbsp;·&nbsp; <a href="#ninegates">NineGates</a> &nbsp;·&nbsp; <a href="#suno-producer">suno-producer</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></p>
+[RustWindows11](#rustwindows11) · [Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer)
 
 <a id="rustwindows11"></a>
 
@@ -17,6 +15,8 @@
 RustWindows11 turns a Windows Server preview into a desktop system. Its Rust-powered Arke and Argus handle Start, the taskbar, file management and Task Manager. It uses the Windows kernel, drivers and Settings.
 
 Try Start and the taskbar in your browser. Open two windows on a wide screen, then hold <kbd>Alt</kbd> and press <kbd>Q</kbd>. Release <kbd>Alt</kbd> to switch, or drag a window to the screen edge to snap it. Try different drag speeds and directions to see how the metal flows back. File operations stay inside the web demo.
+
+I put eight frequently used apps in Start. Open Arke or Argus, or try Notepad, Windows PowerShell, Command Prompt, Event Viewer, Paint and Snipping Tool. Right-click an app in Start to pin it to the taskbar, or right-click an empty spot on the desktop to make a folder.
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html">Project site</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11">Source</a></p>
 
