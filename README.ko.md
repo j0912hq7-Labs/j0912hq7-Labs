@@ -4,7 +4,7 @@
 
 저는 한국에 사는 중국인 개발자입니다. Rust로 데스크톱과 시스템 도구를 만들고, After Effects 플러그인과 실사 뮤직비디오 워크플로, 작곡 스킬도 개발합니다.
 
-[개인 웹사이트](https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html) · **[웹 데스크톱 체험](https://j0912hq7-labs.github.io/RustWindows11/a/?lang=ko)** · [연락](#contact)　|　[中文](README.md) · [English](README.en.md) · **한국어**
+[개인 웹사이트](https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html) · **[웹 데스크톱 체험](https://j0912hq7-labs.github.io/RustWindows11/?lang=ko)** · [연락](#contact)　|　[中文](README.md) · [English](README.en.md) · **한국어**
 
 [RustWindows11](#rustwindows11) · [Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer)
 
@@ -20,7 +20,7 @@ RustWindows11은 Windows Server 프리뷰를 데스크톱 시스템으로 전환
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html">프로젝트 웹사이트</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11">소스 코드</a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/?lang=ko"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-motion.webp" width="846" alt="열린 창과 액체 금속 배경 위에 창 전환 화면이 떠 있는 SV09 웹 데스크톱"></a><br><sub><a href="https://j0912hq7-labs.github.io/RustWindows11/a/?lang=ko">SV09 웹 데스크톱 캡처 · 클릭하여 열기</a></sub></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/?lang=ko"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-motion.webp" width="846" alt="열린 창과 액체 금속 배경 위에 창 전환 화면이 떠 있는 SV09 웹 데스크톱"></a><br><sub><a href="https://j0912hq7-labs.github.io/RustWindows11/?lang=ko">SV09 웹 데스크톱 캡처 · 클릭하여 열기</a></sub></p>
 
 <details>
 <summary>SV09 가상 머신 실제 화면 보기</summary>
