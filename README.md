@@ -4,13 +4,13 @@
 
 我是在韩国生活的中国开发者。我用 Rust 做桌面和系统工具，也做 After Effects 插件、真人 MV 工作流和写歌工具。
 
-[个人网站](https://j0912hq7-labs.github.io/j0912hq7-Labs/) · **[体验网页桌面](https://j0912hq7-labs.github.io/RustWindows11/)** · [联系](#contact)　|　**中文** · [English](README.en.md) · [한국어](README.ko.md)
+[个人网站](https://j0912hq7-labs.github.io/j0912hq7-Labs/) · **[体验网页桌面](https://j0912hq7-labs.github.io/RustWindows11/#desktop)** · [联系](#contact)　|　**中文** · [English](README.en.md) · [한국어](README.ko.md)
 
 [RustWindows11](#rustwindows11) · [Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer)
 
 <a id="rustwindows11"></a>
 
-<h2><a href="https://j0912hq7-labs.github.io/RustWindows11/zh.html">RustWindows11</a></h2>
+<h2><a href="https://j0912hq7-labs.github.io/RustWindows11/">RustWindows11</a></h2>
 
 RustWindows11 将 Windows Server 预览版转为桌面系统，使用 Rust 实现的 Arke 和 Argus 接管开始菜单、任务栏、文件管理器和任务管理器。内核、驱动和系统设置仍沿用 Windows。
 
@@ -18,14 +18,14 @@ RustWindows11 将 Windows Server 预览版转为桌面系统，使用 Rust 实�
 
 我把八个常用程序放进了开始菜单。可以先打开 Arke 和 Argus，再试记事本、Windows PowerShell、命令提示符、事件查看器、画图和截图工具。右键点击开始菜单里的应用可以固定到任务栏，右键点击桌面空白处可以新建文件夹。
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/zh.html">项目官网</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11">源码</a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/">项目官网</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11">源码</a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-motion.webp" width="846" alt="SV09 网页桌面中打开了任务切换界面，叠在窗口和液态金属壁纸上"></a><br><sub><a href="https://j0912hq7-labs.github.io/RustWindows11/">SV09 网页桌面实录 · 点击进入体验</a></sub></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-motion.webp" width="846" alt="SV09 网页桌面中打开了任务切换界面，叠在窗口和液态金属壁纸上"></a><br><sub><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop">SV09 网页桌面实录 · 点击进入体验</a></sub></p>
 
 <details>
 <summary>展开查看 SV09 虚拟机实录</summary>
 <br>
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/zh.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/window-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/window-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/window-light.avif"><img src="readme/window-light.webp" width="90%" alt="金属窗框内播放原版 SV09 桌面实录，开始菜单在屏幕左下方展开"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/window-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/window-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/window-light.avif"><img src="readme/window-light.webp" width="90%" alt="金属窗框内播放原版 SV09 桌面实录，开始菜单在屏幕左下方展开"></picture></a></p>
 </details>
 
 <a id="dove"></a>

@@ -4,7 +4,7 @@
 
 I’m a Chinese developer living in Korea. I build desktop and system tools in Rust, and I make tools for After Effects, live-action music videos and songwriting.
 
-[Personal website](https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html) · **[Try the web desktop](https://j0912hq7-labs.github.io/RustWindows11/?lang=en)** · [Contact](#contact)　|　[中文](README.md) · **English** · [한국어](README.ko.md)
+[Personal website](https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html) · **[Try the web desktop](https://j0912hq7-labs.github.io/RustWindows11/en.html#desktop)** · [Contact](#contact)　|　[中文](README.md) · **English** · [한국어](README.ko.md)
 
 [RustWindows11](#rustwindows11) · [Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer)
 
@@ -20,7 +20,7 @@ I put eight frequently used apps in Start. Open Arke or Argus, or try Notepad, W
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html">Project site</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11">Source</a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/?lang=en"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-motion.webp" width="846" alt="The SV09 web desktop with the task switcher over open windows and liquid-metal wallpaper"></a><br><sub><a href="https://j0912hq7-labs.github.io/RustWindows11/?lang=en">Captured in the SV09 web desktop · Click to try it</a></sub></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html#desktop"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-motion.webp" width="846" alt="The SV09 web desktop with the task switcher over open windows and liquid-metal wallpaper"></a><br><sub><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html#desktop">Captured in the SV09 web desktop · Click to try it</a></sub></p>
 
 <details>
 <summary>Watch the original SV09 virtual machine footage</summary>
