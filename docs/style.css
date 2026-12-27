@@ -4,7 +4,7 @@
 @font-face{font-family:"DK";src:url(fonts/display-ko.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"DV";src:url(fonts/dove.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"DVK";src:url(fonts/dove-ko.woff2) format("woff2");font-weight:600;font-display:swap}
-@property --hot{syntax:'<color>';inherits:true;initial-value:#c2acff}
+@property --hot{syntax:'<color>';inherits:true;initial-value:#c38d64}
 @property --m1{syntax:'<color>';inherits:true;initial-value:#fff}
 @property --m2{syntax:'<color>';inherits:true;initial-value:#dfe4ea}
 @property --m3{syntax:'<color>';inherits:true;initial-value:#98a1ae}
@@ -113,378 +113,200 @@ html:not(.fx) .hello .pin{padding-bottom:70px;gap:34px}
 @media (min-width:820px) and (max-height:660px){.fx .act .btn{padding:0 17px;font-size:16px}#dove h2,:lang(en) #dove h2,:lang(ko) #dove h2{font-size:min(7vw,12.5svh)}#dove .brow{margin-bottom:12px}}
 @media (min-width:820px) and (max-height:480px){.fx .act .say{top:calc(50% + 18px)}.fx .act .brow,#dove .brow{margin-bottom:4px;font-size:14px}#dove .brow span img:first-child{width:26px;height:26px}#dove .brow span img:last-child{width:58px;height:24px}.fx .act .cap{font-size:14px;line-height:1.42;margin-top:6px}.fx .act .go{margin-top:10px;gap:8px}.fx .act .btn{min-height:40px;padding:0 13px;font-size:14px}.fx .act h2,:lang(en).fx .act h2,:lang(ko).fx .act h2{font-size:25px}.fx #dove h2,:lang(en).fx #dove h2,:lang(ko).fx #dove h2{font-size:38px}}
 
-/* Portfolio layout. The signature and project previews share the same stage. */
-:root {
-  --hot: #c2acff;
-  --m1: #fcfaff;
-  --m2: #dad8e4;
-  --m3: #a8a5ba;
-  --folio-edge: clamp(24px, 5.4vw, 116px);
-  --folio-rule: #c1b0ed35;
-}
-.nav {
-  inset: 16px var(--folio-edge) auto;
-  gap: clamp(12px, 1.55vw, 30px);
-  min-height: 56px;
-  padding: 6px 12px 6px 14px;
-  border: 1px solid var(--folio-rule);
-  border-radius: 13px;
-  background: linear-gradient(150deg, #211e2ae8, #101115e0 62%);
-  box-shadow: inset 0 1px #ffffff13, 0 12px 40px #0005;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  font-size: 13px;
-}
-.nav::before { content: none }
-.cocoa .nav {
-  background: linear-gradient(150deg, #3a241ae8, #1e1511e8);
-  border-color: #e8cca540;
-}
-.nav .me {
-  display: flex;
-  align-items: center;
-  flex: none;
-  gap: 10px;
-  font-size: 16px;
-  letter-spacing: -.05em;
-}
-.nav-glyph {
-  display: inline-block;
-  flex: none;
-  width: 18px;
-  height: 23px;
-  border-radius: 55% 45% 57% 43% / 66% 61% 39% 34%;
-  transform: rotate(21deg) skewX(-9deg);
-  background: linear-gradient(113deg, #252537 8%, #c8c3e2 23%, #3f3a4d 41%, #fff 48%, #aba0ce 56%, #17171e 73%, #e0d8f8 91%);
-  box-shadow: inset 0 0 0 1px #f1e9ff70;
-}
+/* Intro, liquid signature, and optional SV09 previews. */
+:root { --hot: #c38d64; --mute: #9c9da2 }
+.nav .me { font-size: 15px }
+.nav a[lang] { white-space: nowrap }
 .nav .far { white-space: nowrap }
-.nav :is([lang], .far)[aria-current] { color: #e5dbff }
-.nav [lang][aria-current] { box-shadow: inset 0 -1px var(--hot) }
-.nav button {
-  align-self: center;
-  flex: none;
-  width: 34px;
-  height: 34px;
-  margin: 0;
-  border: 1px solid #e4dbff35;
-  border-radius: 7px;
-  color: #dfdaeb;
-  background: #24212e;
-}
-.nav button:hover { background: #393246 }
-.hero { --fr-top: 20svh; --fr-bottom: 20svh; --fr-left: 48%; --fr-right: var(--folio-edge) }
-.hero .pin { position: relative; min-height: 100svh }
 .hero .say,
 .fx .hero .say,
 html:not(.fx) .hero .say {
-  position: absolute;
-  display: block;
-  inset: 0;
-  width: auto;
-  margin: 0;
-  text-align: left;
-}
-.fx .hero .pin { position: sticky }
-html:not(.fx) .hero .pin { display: block; padding: 0 }
-.hero .manifest {
-  position: absolute;
-  z-index: 2;
-  left: var(--folio-edge);
-  top: 45%;
-  max-width: min(43vw, 760px);
-  transform: translateY(-44%);
-}
-.byline {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 12px;
-  margin-bottom: clamp(12px, 2.4vh, 26px);
-  color: #d2bcfb;
-  font: 600 clamp(11px, 1.04vw, 15px)/1.35 "G", "Microsoft YaHei UI", "Malgun Gothic", sans-serif;
-  letter-spacing: .13em;
-  text-transform: uppercase;
+  width: 100%;
+  min-height: 100svh;
+  margin: 0;
+  padding: clamp(92px, 12.4svh, 146px) var(--gut) clamp(17px, 4.2svh, 46px);
+  text-align: center;
 }
-.byline-mark {
-  width: 32px;
-  height: 10px;
-  background: repeating-linear-gradient(117deg, transparent 0 4px, #bba6ed 4px 6px, transparent 6px 9px);
-}
+.fx .hero .say { position: absolute; inset: 0 }
+html:not(.fx) .hero .pin { display: block; padding: 0 }
 .hero h1 {
-  font-size: clamp(35px, min(5.15vw, 10.1svh), 118px);
-  line-height: 1.08;
-  letter-spacing: -.055em;
-  font-weight: 700;
-  padding-bottom: .19em;
+  font-size: clamp(38px, min(6.9vw, 11.8svh), 110px);
+  line-height: 1.04;
+  letter-spacing: -.052em;
 }
-.hero .ln { display: block }
-:lang(en) .hero .ln+.ln::before,
-:lang(ko) .hero .ln+.ln::before { content: none }
-.hero .recast {
-  width: fit-content;
-  padding-right: .18em;
-  margin-top: .07em;
-  background: linear-gradient(176deg, #f0eaff 12%, #c6b5fa 42%, #9c83e1 44%, #d5c9fa 95%);
-  color: transparent;
-  background-clip: text;
-  transform: skewX(-5deg);
-  transform-origin: left bottom;
-}
+.hero .ln { display: inline }
+.hero .recast { background: none; transform: none; padding: 0; margin: 0 }
+.hero .ln+.ln::before { content: " "; margin: 0 }
+:lang(zh) .hero .ln+.ln::before { content: none }
 .hero .lede {
-  margin: clamp(15px, 2.8vh, 29px) 0 0;
-  max-width: 31em;
-  color: #bab9c7;
-  font-size: clamp(14px, 1.18vw, 19px);
-  line-height: 1.58;
-  text-wrap: pretty;
+  max-width: 40em;
+  margin: clamp(19px, 3.6svh, 32px) auto 0;
+  color: #c8cacf;
+  font-size: clamp(16px, 1.45vw, 21px);
+  line-height: 1.55;
 }
 .hero .go {
+  justify-content: center;
   align-items: center;
-  gap: 8px 16px;
-  margin-top: clamp(17px, 3.5vh, 34px);
+  gap: 14px 21px;
+  margin-top: clamp(21px, 3.8svh, 34px);
 }
-.btn.terminal-btn {
-  gap: 10px;
-  padding: 0 clamp(12px, 1.35vw, 22px);
-  min-height: 49px;
-  border: 1px solid #eee2ff94;
-  border-radius: 8px;
-  color: #16101e;
-  background: linear-gradient(174deg, #eee8ff 1%, #d7c6fe 49%, #ae97e6 51%, #c8b4f3 100%);
-  box-shadow: inset 0 1px 0 #fff9, inset 0 -1px 0 #55467368;
-  line-height: 1.35;
+.hero .btn.terminal-btn {
+  padding-inline: clamp(19px, 2vw, 30px);
   white-space: nowrap;
-  font-size: clamp(13px, 1.2vw, 17px);
+  box-shadow: inset 0 1px #fff9, 0 1px 6px #fff1;
 }
-.terminal-screen {
-  display: inline-flex;
-  flex: 0 0 16px;
-  position: relative;
-  width: 16px;
-  height: 11px;
-  border: 1.3px solid currentColor;
-  border-radius: 2px;
-}
-.terminal-screen::after {
-  content: "";
-  position: absolute;
-  left: 4px;
-  right: 4px;
-  bottom: -4px;
-  height: 2px;
-  border-bottom: 1px solid currentColor;
-}
-.terminal-arrow { line-height: 1; font-weight: 400 }
-.hero .line { min-height: 44px; font-size: 14px; padding: 0 2px }
-.hero .line::after { left: 2px; right: 2px; bottom: 7px; background: #a88ce3 }
+.hero .btn.line { padding-inline: 0 }
+.hero .btn.line::after { inset-inline: 0; background: #b97e55 }
 
-.signature-frame {
-  position: absolute;
-  inset: var(--fr-top) var(--fr-right) var(--fr-bottom) var(--fr-left);
-  pointer-events: none;
-  border: 1px solid #ae9bd636;
-  border-radius: 2px;
-  box-shadow: inset 0 1px #d6bfff0b;
-  background:
-    radial-gradient(ellipse 50% 14% at 51% 62%,#af98ff0e,transparent),
-    radial-gradient(ellipse 65% 73% at 49% 33%,#6e72f018,transparent 85%),
-    linear-gradient(142deg,#a7a4ff0d,transparent 25% 70%,#50378012),
-    radial-gradient(ellipse at center, transparent 9%, #12111d10 46%, #15122245 100%),
-    linear-gradient(90deg, transparent 49.86%, #bba6ed1c 49.95%, #bba6ed1c 50.05%, transparent 50.14%),
-    linear-gradient(0deg, transparent 49.79%, #bba6ed1a 49.93%, #bba6ed1a 50.06%, transparent 50.2%);
+.viewfinder {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  width: min(100%, 1290px);
+  min-height: 220px;
+  margin-top: clamp(15px, 3svh, 29px);
 }
-.signature-frame::before,
-.signature-frame::after {
-  content: "";
-  position: absolute;
-  inset: -1px -1px auto;
-  height: 11px;
-  background:
-    linear-gradient(#d8c6ffa8, #d8c6ffa8) left top/13px 1px no-repeat,
-    linear-gradient(#d8c6ffa8, #d8c6ffa8) right top/13px 1px no-repeat,
-    linear-gradient(#d8c6ffa8, #d8c6ffa8) left top/1px 11px no-repeat,
-    linear-gradient(#d8c6ffa8, #d8c6ffa8) right top/1px 11px no-repeat;
+.scope-switch {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(13px, 2.5vw, 35px);
+  color: #a6a9b0;
 }
-.signature-frame::after { inset: auto -1px -1px; transform: scaleY(-1) }
-.signature-frame > i {
-  position: absolute;
-  inset: 35px 15px;
-  background:
-    radial-gradient(ellipse closest-side, transparent 87%, #c4bcff27 87.25%, transparent 87.7%, transparent 93%, #b3a2ef14 93.25%, transparent 93.65%) center / min(32vw, 36svh) min(32vw, 36svh) no-repeat,
-    repeating-linear-gradient(180deg, #cfbdff24 0 1px, transparent 1px 9px) left center/7px 100% no-repeat,
-    repeating-linear-gradient(180deg, #cfbdff24 0 1px, transparent 1px 9px) right center/7px 100% no-repeat;
+.scope-switch[hidden], .scope-desktop[hidden] { display: none }
+.scope-switch button {
+  appearance: none;
+  border: 0;
+  padding: 9px 3px;
+  min-height: 44px;
+  color: inherit;
+  font: 400 clamp(12px, 1.1vw, 15px)/1.25 "G","Microsoft YaHei UI","Malgun Gothic",sans-serif;
+  cursor: pointer;
+  background: none;
+  white-space: nowrap;
 }
-.signature-top,
-.signature-bottom {
-  position: absolute;
-  color: #ada0c4;
-  font: 500 11px/1.2 "G", "Microsoft YaHei UI", "Malgun Gothic", sans-serif;
+.scope-switch button:hover,
+.scope-switch button[aria-pressed=true] { color: #fff }
+.scope-switch button[aria-pressed=true] {
+  text-decoration: underline;
+  text-decoration-color: #b97e55;
+  text-underline-offset: .52em;
 }
-.signature-top { top: 15px; left: 17px; letter-spacing: .27em }
-.signature-bottom { bottom: 15px; right: 17px; letter-spacing: .035em; display: none }
-@media (hover:hover) and (pointer:fine) { .fx .signature-bottom { display: block } }
-html:not(.fx) .hero .scene {
-  position: absolute;
-  inset: var(--fr-top) var(--fr-right) var(--fr-bottom) var(--fr-left);
+.scope-chamber {
+  position: relative;
+  flex: 1 1 auto;
   display: grid;
   place-items: center;
-  width: auto;
+  min-height: 166px;
 }
-html:not(.fx) .hero .scene video {
+.signature-frame { position: absolute; inset: 0; pointer-events: none }
+html:not(.fx) .hero .scope-chamber > .scene {
   position: absolute;
-  width: 112%;
-  max-width: none;
-  transform: translateY(-7%);
-  mask-image: linear-gradient(transparent 14%, #000 38%, #000 78%, transparent 93%);
-  -webkit-mask-image: linear-gradient(transparent 14%, #000 38%, #000 78%, transparent 93%);
-}
-
-.hero .idx,
-.fx .hero .idx {
-  position: absolute;
-  z-index: 3;
-  bottom: clamp(18px, 5svh, 59px);
-  inset-inline: var(--folio-edge);
+  inset: 0;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0,1fr));
-  gap: 0;
-  margin-top: 0;
-  text-align: left;
-  border-block: 1px solid var(--folio-rule);
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}
+html:not(.fx) .hero .scope-chamber video {
+  position: absolute;
+  width: min(114%, 1470px);
+  max-height: 140%;
+  object-fit: contain;
+  transform: translateY(-7%);
+  mask-image: linear-gradient(transparent 14%, #000 39%, #000 79%, transparent 96%);
+  -webkit-mask-image: linear-gradient(transparent 14%, #000 39%, #000 79%, transparent 96%);
+}
+html:not(.fx) .viewfinder:not([data-view=signature]) .scope-chamber > .scene { visibility: hidden }
+.scope-desktop {
+  z-index: 1;
+  position: absolute;
+  inset: 4px 6px 8px;
+  display: grid;
+  place-items: center;
+}
+.scope-desktop img {
+  display: block;
+  width: min(100%, 850px);
+  height: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+.scope-desktop:focus-visible { outline-offset: -3px }
+
+.hero .idx, .fx .hero .idx {
+  flex: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 clamp(19px, 4vw, 63px);
+  margin-top: 7px;
+  font-size: clamp(15px, 1.6vw, 23px);
+  letter-spacing: -.038em;
+  text-align: center;
 }
 .hero .idx a {
-  gap: clamp(7px, 1vw, 16px);
-  align-items: flex-start;
-  padding: 14px clamp(9px, 1.45vw, 26px);
-  border-right: 1px solid var(--folio-rule);
-  min-width: 0;
-  min-height: 72px;
-  transition: background .3s var(--ease), color .3s var(--ease);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 6px 2px;
 }
-.hero .idx a:first-child { border-left: 1px solid var(--folio-rule) }
-.hero .idx a:hover,
-.hero .idx a:focus-visible { background: #aea2e01a }
-.hero .idx a::after { bottom: -1px; background: #bfa8f5 }
-.hero .idx i {
-  color: #b69ce9;
-  font: 400 10px/1.7 "G", sans-serif;
-  letter-spacing: .12em;
-  margin-top: 3px;
-}
-.hero .idx b,
-.hero .idx small { display: block }
-.hero .idx b { font-size: clamp(14px, 1.32vw, 21px); line-height: 1.2; letter-spacing: -.035em }
-.hero .idx small {
-  font-size: clamp(10px, .88vw, 14px);
-  font-weight: 400;
-  line-height: 1.4;
-  margin-top: 5px;
-  color: #a6a0b4;
-  letter-spacing: 0;
-}
-.hero .idx .terminal-arrow {
-  margin-left: auto;
-  margin-top: 4px;
-  color: #a191bf;
-  font-size: 13px;
-}
+.hero .idx a::after { height: 1px; bottom: 3px }
 #main section[id] { scroll-margin-top: 0 }
-#main .act { --chapter-accent: var(--hot) }
-#main .act .brow {
-  font: 600 13px/1.3 "G", sans-serif;
-  letter-spacing: .08em;
-}
-#main .act .brow::before {
-  width: 27px;
-  height: 8px;
-  background: repeating-linear-gradient(120deg, transparent 0 3px, var(--chapter-accent) 3px 5px, transparent 5px 8px);
-}
+#main .act .brow { color: #b0acaa }
+#main .act .brow::before { width: 18px; height: 1px; background: var(--hot) }
 #main .act .brow b {
   order: 3;
-  font-size: 11px;
-  color: var(--hot);
-  border-left: 1px solid var(--folio-rule);
-  padding-left: 10px;
+  color: #c39b82;
+  font-size: .78em;
+  font-weight: 400;
 }
-#main .act .go { gap: 12px 18px }
-#windows h2 { font-size: clamp(26px, min(3.2vw, 7.4svh), 67px); letter-spacing: -.055em }
 #windows .svgo { display: block }
-.svlinks { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 14px; font-size: 13px; line-height: 1.3 }
-.svlinks a { display: inline-flex; gap: 4px; align-items: center; padding: 5px 0; color: #d7c8f5; border-bottom: 1px solid #b3a2db50 }
+#windows h2 { font-size: clamp(26px, min(3.2vw, 7.4svh), 67px); letter-spacing: -.05em }
+.svlinks { display: flex; flex-wrap: wrap; gap: 8px 17px; margin-top: 13px; font-size: 14px }
+.svlinks a { display: inline-flex; gap: 5px; align-items: center; color: #dfe2e8; border-bottom: 1px solid #9b684a }
 .svlinks a:hover { color: #fff; border-color: var(--hot) }
-
-@media (max-width: 1000px) {
-  .nav .far { display: none }
-}
+html:not(.fx) #windows .svlinks { justify-content: center }
+@media (max-width: 1000px) { .nav .far { display: none } }
 @media (max-aspect-ratio: 95/100), (max-width: 819px) {
-  :root { --folio-edge: clamp(14px, 5vw, 46px) }
-  .nav { inset-block-start: 10px; min-height: 44px; font-size: 12px; gap: 12px; padding: 5px 8px 5px 10px }
-  .nav .far { display: none }
-  .nav .me { font-size: 15px; gap: 7px }
-  .nav-glyph { width: 13px; height: 18px }
-  .nav button { width: 28px; height: 28px }
-  .nav svg { width: 11px; height: 11px }
-  .hero { --fr-left: var(--folio-edge); --fr-top: 76px; --fr-bottom: 63.2svh }
-  .hero .manifest {
-    top: 40svh;
-    max-width: none;
-    right: var(--folio-edge);
-    transform: none;
-  }
-  .hero h1 { font-size: clamp(38px, min(11vw, 8.8svh), 78px); line-height: 1 }
-  .hero .byline { margin-bottom: 10px; gap: 8px; font-size: 11px }
-  .hero .lede { max-width: 36em; margin-top: 14px; font-size: clamp(14px, 3.7vw, 18px); line-height: 1.5 }
-  .hero .go { margin-top: 14px; gap: 4px 14px }
-  .hero .btn.terminal-btn { min-height: 44px }
-  .signature-top { left: 10px; top: 9px; font-size: 9px }
-  .signature-bottom { display: none !important }
-  .hero .idx,
-  .fx .hero .idx { bottom: 16px; grid-template-columns: repeat(2, minmax(0,1fr)); }
-  .hero .idx a { min-height: 49px; padding: 7px 7px 8px; gap: 6px }
-  .hero .idx a:nth-child(3) { border-left: 1px solid var(--folio-rule) }
-  .hero .idx a:nth-child(-n+2) { border-bottom: 1px solid var(--folio-rule) }
-  .hero .idx small { margin-top: 2px }
-  .hero .idx .terminal-arrow { font-size: 11px }
-  html:not(.fx) .hero .pin { min-height: 0 }
-  html:not(.fx) .hero .say { position: relative; padding: 40svh var(--folio-edge) 20px }
-  html:not(.fx) .hero .manifest,
-  html:not(.fx) .hero .idx { position: relative; inset: auto }
-  html:not(.fx) .hero .idx { margin-top: 24px }
-  html:not(.fx) .hero .signature-frame,
-  html:not(.fx) .hero .scene { bottom: auto; height: calc(36.8svh - var(--fr-top)) }
-  html:not(.fx) .hero .scene video { width: min(110%, 68svh); transform: translateY(-4%) }
+  :root { --gut: clamp(16px, 5vw, 45px) }
+  .hero .say, .fx .hero .say, html:not(.fx) .hero .say { padding-top: clamp(78px, 11.4svh, 116px); padding-bottom: 17px }
+  .hero h1 { font-size: clamp(41px, min(11.6vw, 8.3svh), 82px) }
+  .hero .ln { display: block }
+  .hero .ln+.ln::before { content: none }
+  .hero .lede { margin-top: 16px; line-height: 1.5 }
+  .hero .go { gap: 7px 14px; margin-top: 18px }
+  .hero .go .btn { min-height: 44px; font-size: 14px }
+  .viewfinder { min-height: 177px; margin-top: 12px }
+  .scope-chamber { min-height: 126px }
+  .hero .idx, .fx .hero .idx { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px }
+  .hero .idx a { min-height: 38px }
   #windows h2 { font-size: clamp(25px, 6.5vw, 54px) }
-  #windows .btn.terminal-btn { min-height: 42px }
-  .svlinks { margin-top: 9px }
+  .svlinks { margin-top: 7px; font-size: 13px }
 }
-@media (max-aspect-ratio: 95/100) and (max-height: 740px), (max-width: 819px) and (max-height: 740px) {
-  .hero { --fr-top: 68px; --fr-bottom: 65.4svh }
-  .hero .manifest { top: 37svh }
-  .hero h1 { font-size: clamp(34px, min(10vw, 7.3svh), 55px) }
-  .hero .lede { margin-top: 10px; font-size: 14px; line-height: 1.44 }
-  .hero .go { margin-top: 11px }
-  .hero .idx, .fx .hero .idx { bottom: 12px }
-  .hero .idx a { min-height: 42px }
-  html:not(.fx) .hero .say { padding-top: 37svh }
-  html:not(.fx) .hero .signature-frame,
-  html:not(.fx) .hero .scene { height: calc(34.6svh - var(--fr-top)) }
+@media (max-width: 420px) { .nav { gap: 12px; font-size: 13px } }
+@media (max-width: 819px) and (max-height: 760px) {
+  .hero h1 { font-size: clamp(35px, min(10.7vw, 7.3svh), 61px) }
+  .hero .lede { margin-top: 13px; font-size: 14px }
+  .hero .go { margin-top: 13px }
+  .viewfinder { min-height: 151px }
+  .scope-chamber { min-height: 103px }
 }
-@media (min-width: 820px) and (max-height: 620px) and (min-aspect-ratio: 95/100) {
-  .hero .manifest { top: 47% }
-  .hero h1 { font-size: clamp(32px, min(4.8vw, 9.4svh), 72px) }
-  .hero .lede { margin-top: 13px }
+@media (min-width: 820px) and (max-height: 580px) and (min-aspect-ratio: 95/100) {
+  .hero .say, .fx .hero .say, html:not(.fx) .hero .say { padding-top: 72px; padding-bottom: 11px }
+  .hero h1 { font-size: min(7vw, 10vh) }
+  .hero .lede { margin-top: 11px; font-size: 15px }
   .hero .go { margin-top: 14px }
-  .hero .idx a { min-height: 52px; padding-block: 8px }
-  #windows .btn.terminal-btn { min-height: 38px }
-  .svlinks { margin-top: 5px }
-}
-@media (max-width: 350px) {
-  .nav { gap: 9px }
-  .nav .me { font-size: 14px }
-  .hero .idx a { gap: 4px }
-  .hero .idx a i { letter-spacing: 0 }
-  .hero .idx .terminal-arrow { display: none }
+  .viewfinder { min-height: 147px; margin-top: 8px }
+  .scope-chamber { min-height: 103px }
 }
 @media (prefers-reduced-motion: reduce) {
-  .nav, .nav a, .nav button, .btn, .hero .idx a { transition: none }
+  .btn, .idx a, .nav a { transition: none }
 }

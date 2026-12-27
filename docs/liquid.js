@@ -89,7 +89,7 @@ window.Liquid = (cfg) => {
       layout();
       drawn = NaN;
     }
-    if (M.failed || (!H.wide && H.VH < 620)) return plain();
+    if (M.failed || (!H.wide && H.VH < 620) || (cfg.fits && !cfg.fits())) return plain();
     go();
     if (dead || !M.ready()) {
       if (!born && now - asked > 9000) plain();

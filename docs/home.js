@@ -6,6 +6,8 @@
 const {$, $$, root, still, arrive} = PAGE;
 const vids = $$('video[data-film]'), secs = $$('.s'), says = secs.map((s) => $('.say', s)), pause = $('.nav button'), links = $$('.nav .far');
 const signature = $('.signature-frame');
+const viewfinder = $('.viewfinder');
+let heroFits = true;
 const press = (on) => { pause.setAttribute('aria-label', on ? pause.dataset.play : pause.dataset.pause); root.classList.toggle('paused', on); };
 
 /* ---- without the engine: a plain column of films, or stills when motion is unwelcome */
@@ -29,11 +31,14 @@ const film = (k) => ({v: vids.find((v) => v.dataset.film === k), poster: vids.fi
 
 function layout(H) {
   const {VW, VH, wide, C, frameOf} = H;
-  const artWidth = signature.offsetWidth;
-  const artHeight = signature.offsetHeight;
-  const cx = signature.offsetLeft + artWidth * .5;
-  const cy = signature.offsetTop + artHeight * .46;
-  const u = Math.max(.1, Math.min(artWidth * .92, artHeight * 2.05) / 1934);
+  const art = signature.getBoundingClientRect();
+  const stage = says[0].getBoundingClientRect();
+  heroFits = says[0].scrollHeight <= says[0].clientHeight + 1;
+  const artWidth = art.width;
+  const artHeight = art.height;
+  const cx = art.left - stage.left + artWidth * .5;
+  const cy = art.top - stage.top + artHeight * .44;
+  const u = Math.max(.1, Math.min(artWidth * .91, artHeight * 2.95) / 1934);
   m = H.m = C(u / .48, .5, 1.2);
   N = {u, cx, w: 2560 * u, x: cx - 1281 * u, y: cy - 742 * u};
   N.floor = N.y + 930 * u;
@@ -210,6 +215,10 @@ function build(o, H) {
   const on = Math.round(i + (k > .5 ? 1 : 0)) - 1; if (on !== mark) { mark = on; links.forEach((l, j) => { if (j === on) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current'); }); }
   cocoa(s, i, k, H); s.warm = [i + 1].filter((j) => j < 5 && H.got[j] <= 1e-9 || (j < 5 && k > .4)).filter((j) => j < 5);
   if (i === 0 && k === 0) {                                                 // the name
+    if (viewfinder.dataset.view !== 'signature') {
+      peek.raw = peek.k = 0;
+      return null;
+    }
     if (peek.want && peek.k >= .97 && peek.mix >= 1 && peek.want !== peek.now) { peek.old = peek.now; peek.now = peek.want; peek.mix = 0; } if (peek.want && peek.k < .5) peek.now = peek.want; peek.mix = Math.min(1, peek.mix + H.dt / .7); const t = H.clock; peek.raw = t > 3.7 ? C((peek.raw || 0) + (peek.want ? 1 : -1) * H.dt / (peek.want ? 1.15 : .95)) : 0; peek.k = Math.min(peek.raw, 1 - S(0, begins[0] * .92, y)); if (peek.k <= 0) { peek.old = 0; peek.mix = 1; }
     if (peek.k > 0) { if (t < BURST + Goo.END + .1) H.clock = BURST + Goo.END + .1; leave(o, H); turn(o, H); if (peek.now) s.warm = [PEEK[peek.now][0]]; return peek.k > .97 ? H.nearFrame(PK, H.P.x, H.P.y) : null; }
     const full = S(2.95, 3.7, t) * (H.got[NAME] >= 0 ? 1 : 0); s.k = 15 * m; s.glow = Math.min(15, 60 * N.u / 3); s.floor = {y: N.floor, k: 1, fade: H.VH * (H.wide ? .042 : .055)};
@@ -234,6 +243,7 @@ const H = Liquid({
   films: ['name', 'window', 'pan', 'gates', 'record'].map(film),
   shape: {src: 'media/name-shape.png', box: BOX, d: 60, T: 1600},
   words: '.manifest,.idx,.act .say,.hello .say,a,button',
+  fits: () => heroFits,
   layout, build, plain,
   start: (stage) => {
     window.SEEDS = seeds = grown[+stage.wide] = Goo.seeds(stage.sdf, BOX, stage.wide ? 1 : 1.25);

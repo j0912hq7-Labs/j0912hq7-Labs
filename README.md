@@ -1,24 +1,26 @@
-<p align="center"><b>中文</b> &nbsp;·&nbsp; <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a> &nbsp;·&nbsp; <a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/">个人网站</a></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-zh-dark.svg"><img src="readme/intro-zh-light.svg" width="740" alt="做桌面系统，也做创作工具"></picture></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/labs-cover-dark.svg"><img src="readme/labs-cover-light.svg" width="100%" alt="j0912hq7 Labs"></picture></a></p>
+<p align="center">在韩国生活的中国开发者。做 Rust 桌面、After Effects 插件、真人 MV 工作流和写歌工具。</p>
 
-<p align="center">在韩国生活的中国开发者。我做 Rust 桌面与系统工具，也做 After Effects 插件、真人 MV 工作流和写歌工具。</p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-launch-zh-dark.svg"><img src="readme/intro-launch-zh-light.svg" width="146" alt="打开网页桌面"></picture></a> &nbsp; <a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-secondary-zh-dark.svg"><img src="readme/intro-secondary-zh-light.svg" width="146" alt="个人网站"></picture></a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/open-desktop-zh-dark.svg"><img src="readme/open-desktop-zh-light.svg" width="194" alt="打开 SV09 网页桌面"></picture></a></p>
+<p align="center"><b>中文</b> &nbsp;·&nbsp; <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><img src="docs/media/name.webp" width="704" alt="银色液态金属写出 j0912hq7 的签名"></a></p>
 
 <p align="center"><a href="#rustwindows11">RustWindows11</a> &nbsp;·&nbsp; <a href="#dove">Dove</a> &nbsp;·&nbsp; <a href="#ninegates">NineGates</a> &nbsp;·&nbsp; <a href="#suno-producer">suno-producer</a> &nbsp;·&nbsp; <a href="#contact">联系</a></p>
 
 <a id="rustwindows11"></a>
 
-<h2><a href="https://j0912hq7-labs.github.io/RustWindows11/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/plate-desktop-dark.svg"><img src="readme/plate-desktop-light.svg" width="100%" alt="RustWindows11 · SV09"></picture></a></h2>
+<h2><a href="https://j0912hq7-labs.github.io/RustWindows11/">RustWindows11</a></h2>
 
 RustWindows11 将 Windows Server 预览版转为桌面系统，使用 Rust 实现的 Arke 和 Argus 接管开始菜单、任务栏、文件管理器和任务管理器。内核、驱动和系统设置仍沿用 Windows。
 
-在网页桌面里拖动窗口，看液态金属沿窗口边缘拉丝并回流。用右键菜单、框选和多选整理桌面，把文件拖入文件夹。浏览器中的文件操作只影响网页里的演示文件。
+在浏览器里打开开始菜单和任务栏。先在宽屏上打开两个窗口，再按住 <kbd>Alt</kbd> 按 <kbd>Q</kbd>，松开 <kbd>Alt</kbd> 切过去，或把窗口拖到屏幕边缘分屏。快拉、慢拉和转向会改变金属回流的样子。文件操作只影响网页里的演示文件。
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/">项目官网</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11">源码</a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-desk.webp" width="100%" alt="SV09 网页桌面实拍，显示桌面与 Arke 文件管理器"></a><br><sub>点击截图进入 SV09 网页桌面。</sub></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-motion.webp" width="846" alt="SV09 网页桌面中打开了任务切换界面，叠在窗口和液态金属壁纸上"></a><br><sub><a href="https://j0912hq7-labs.github.io/RustWindows11/a/">SV09 网页桌面实录 · 点击进入体验</a></sub></p>
 
 <details>
 <summary>展开查看 SV09 虚拟机实录</summary>
@@ -28,7 +30,7 @@ RustWindows11 将 Windows Server 预览版转为桌面系统，使用 Rust 实�
 
 <a id="dove"></a>
 
-<h2><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/plate-dove-dark.svg"><img src="readme/plate-dove-light.svg" width="100%" alt="Dove"></picture></a></h2>
+<h2><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/">Dove</a></h2>
 
 After Effects 的转场与运镜插件，内含 121 个效果，计算核心用 Rust 实现。点选预设即可将效果放在切点上，转场期间前后两个镜头继续播放。
 
@@ -38,7 +40,7 @@ After Effects 的转场与运镜插件，内含 121 个效果，计算核心用 
 
 <a id="ninegates"></a>
 
-<h2><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/plate-nine-dark.svg"><img src="readme/plate-nine-light.svg" width="100%" alt="NineGates"></picture></a></h2>
+<h2><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/">NineGates</a></h2>
 
 基于 Tela 的真人 MV 工作流。九个阶段逐步审批，包含拍摄、剪辑与制作交接。实测在 RTX 5080 上，4.46 秒镜头用 202 秒生成母版。
 
@@ -48,7 +50,7 @@ After Effects 的转场与运镜插件，内含 121 个效果，计算核心用 
 
 <a id="suno-producer"></a>
 
-<h2><a href="https://j0912hq7-labs.github.io/suno-producer/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/plate-suno-dark.svg"><img src="readme/plate-suno-light.svg" width="100%" alt="suno-producer"></picture></a></h2>
+<h2><a href="https://j0912hq7-labs.github.io/suno-producer/">suno-producer</a></h2>
 
 为 Claude Code 制作的歌曲创作技能。写制作方案、歌词和提示词，交给 Suno 生成，再在本机混音和做母带。本地后期刚加入，欢迎一起打磨。
 

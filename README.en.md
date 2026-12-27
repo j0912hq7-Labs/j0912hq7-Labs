@@ -1,24 +1,26 @@
-<p align="center"><a href="README.md">中文</a> &nbsp;·&nbsp; <b>English</b> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a> &nbsp;·&nbsp; <a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html">Personal site</a></p>
-
-<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/labs-cover-dark.svg"><img src="readme/labs-cover-light.svg" width="100%" alt="j0912hq7 Labs"></picture></a></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-en-dark.svg"><img src="readme/intro-en-light.svg" width="740" alt="Desktop systems and creative tools"></picture></p>
 
 <p align="center">I’m a Chinese developer living in Korea. I make Rust desktop software and system tools, as well as an After Effects plugin, a live-action music video workflow and a songwriting skill.</p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/?lang=en"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/open-desktop-en-dark.svg"><img src="readme/open-desktop-en-light.svg" width="232" alt="Launch the SV09 desktop"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/?lang=en"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-launch-en-dark.svg"><img src="readme/intro-launch-en-light.svg" width="164" alt="Open web desktop"></picture></a> &nbsp; <a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/intro-secondary-en-dark.svg"><img src="readme/intro-secondary-en-light.svg" width="164" alt="Personal website"></picture></a></p>
+
+<p align="center"><a href="README.md">中文</a> &nbsp;·&nbsp; <b>English</b> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><img src="docs/media/name.webp" width="704" alt="The j0912hq7 signature in silver liquid metal"></a></p>
 
 <p align="center"><a href="#rustwindows11">RustWindows11</a> &nbsp;·&nbsp; <a href="#dove">Dove</a> &nbsp;·&nbsp; <a href="#ninegates">NineGates</a> &nbsp;·&nbsp; <a href="#suno-producer">suno-producer</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></p>
 
 <a id="rustwindows11"></a>
 
-<h2><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/plate-desktop-dark.svg"><img src="readme/plate-desktop-light.svg" width="100%" alt="RustWindows11 · SV09"></picture></a></h2>
+<h2><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html">RustWindows11</a></h2>
 
 RustWindows11 turns a Windows Server preview into a desktop system. Its Rust-powered Arke and Argus handle Start, the taskbar, file management and Task Manager. It uses the Windows kernel, drivers and Settings.
 
-Drag a window to pull strands of liquid metal from its edges and watch them flow back. Use the desktop context menu and box selection, then drag several files into a folder. File operations stay inside the browser demo.
+Try Start and the taskbar in your browser. Open two windows on a wide screen, then hold <kbd>Alt</kbd> and press <kbd>Q</kbd>. Release <kbd>Alt</kbd> to switch, or drag a window to the screen edge to snap it. Try different drag speeds and directions to see how the metal flows back. File operations stay inside the web demo.
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html">Project site</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11">Source</a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/?lang=en"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-desk.webp" width="100%" alt="SV09 browser desktop with Arke File Manager open"></a><br><sub>Click the screenshot to open the SV09 desktop in your browser.</sub></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/a/?lang=en"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-motion.webp" width="846" alt="The SV09 web desktop with the task switcher over open windows and liquid-metal wallpaper"></a><br><sub><a href="https://j0912hq7-labs.github.io/RustWindows11/a/?lang=en">Captured in the SV09 web desktop · Click to try it</a></sub></p>
 
 <details>
 <summary>Watch the original SV09 virtual machine footage</summary>
@@ -28,7 +30,7 @@ Drag a window to pull strands of liquid metal from its edges and watch them flow
 
 <a id="dove"></a>
 
-<h2><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/plate-dove-dark.svg"><img src="readme/plate-dove-light.svg" width="100%" alt="Dove"></picture></a></h2>
+<h2><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/en.html">Dove</a></h2>
 
 An After Effects plugin for transitions and camera moves, with 121 effects on a Rust core. Select a preset to place it at the cut. Both shots keep playing through the transition.
 
@@ -38,7 +40,7 @@ An After Effects plugin for transitions and camera moves, with 121 effects on a 
 
 <a id="ninegates"></a>
 
-<h2><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/plate-nine-dark.svg"><img src="readme/plate-nine-light.svg" width="100%" alt="NineGates"></picture></a></h2>
+<h2><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/en.html">NineGates</a></h2>
 
 A live-action music video workflow on Tela. Each of the nine stages requires approval and covers the production handoffs. A 4.46-second shot reached the master in 202 seconds on an RTX 5080.
 
@@ -48,7 +50,7 @@ A live-action music video workflow on Tela. Each of the nine stages requires app
 
 <a id="suno-producer"></a>
 
-<h2><a href="https://j0912hq7-labs.github.io/suno-producer/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/plate-suno-dark.svg"><img src="readme/plate-suno-light.svg" width="100%" alt="suno-producer"></picture></a></h2>
+<h2><a href="https://j0912hq7-labs.github.io/suno-producer/en.html">suno-producer</a></h2>
 
 A songwriting skill for Claude Code. Plan a song, write lyrics and prompts, send them to Suno, then mix and master locally. The local post-production tools are new and open to feedback.
 
