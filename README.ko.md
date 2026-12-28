@@ -42,11 +42,11 @@ After Effects용 전환 및 카메라 무브 플러그인입니다. Rust 코어�
 
 <h2><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html">NineGates</a></h2>
 
-Tela에서 구동하는 실사 뮤직비디오 워크플로입니다. 아홉 단계마다 승인을 받고 다음 제작 단계로 넘어갑니다. RTX 5080에서 4.46초 분량의 장면을 202초 만에 마스터로 제작했습니다.
+Tela에서 구동하는 실사 뮤직비디오 워크플로로, 단계마다 당신의 승인을 기다립니다. 9.0부터는 평소처럼 말하면 되고, 기록할 때마다 다시 읽어 줍니다. RTX 5080에서 4.46초 분량의 장면을 202초 만에 마스터로 제작했습니다(7.1에서 측정, 9.0은 엔진과 모델이 같습니다).
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html">워크플로 살펴보기</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela">소스 코드</a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/gates-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/gates-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/gates-light.avif"><img src="readme/gates-light.webp" width="90%" alt="거울처럼 반사되는 아홉 개의 금속 문과 맨 뒤의 세로 화면"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html"><picture><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/gates.avif"><img src="readme/gates.webp" width="90%" alt="카메라가 불 켜진 방 아홉 개를 지나 짙은 파랑에서 따뜻한 흰색으로, 끝에 선 마이크를 향해 갑니다"></picture></a></p>
 
 <a id="suno-producer"></a>
 
@@ -69,6 +69,6 @@ Claude Code에서 사용하는 작곡 스킬입니다. 곡을 기획하고 가�
 <details>
 <summary>애니메이션 및 녹화 화면 설명</summary>
 <br>
-<p>워드마크, 초콜릿, 문, 음반은 이 페이지를 위한 3D 애니메이션입니다. 초콜릿 위의 효과 미리 보기는 AE 2027에서 플러그인으로 렌더링했습니다. 금속 창틀 안에서 재생되는 화면은 실제 SV09 가상 머신 녹화입니다. Suno 생성과 로컬 후반 작업 시간은 별도입니다.</p>
+<p>워드마크, 초콜릿, 아홉 개의 방, 음반은 이 페이지를 위한 3D 애니메이션입니다. 초콜릿 위의 효과 미리 보기는 AE 2027에서 플러그인으로 렌더링했습니다. 금속 창틀 안에서 재생되는 화면은 실제 SV09 가상 머신 녹화입니다. Suno 생성과 로컬 후반 작업 시간은 별도입니다.</p>
 <p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/name-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/name-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/name-light.avif"><img src="readme/name-light.webp" width="90%" alt="액체 금속이 j0912hq7 워드마크로 변하는 원본 애니메이션"></picture></a></p>
 </details>

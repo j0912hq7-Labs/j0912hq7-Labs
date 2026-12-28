@@ -42,11 +42,11 @@ After Effects 的转场与运镜插件，内含 121 个效果，计算核心用 
 
 <h2><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/">NineGates</a></h2>
 
-基于 Tela 的真人 MV 工作流。九个阶段逐步审批，包含拍摄、剪辑与制作交接。实测在 RTX 5080 上，4.46 秒镜头用 202 秒生成母版。
+基于 Tela 的真人 MV 工作流，每一步都等你点头。9.0 起，你可以照平常那样跟它说话，它每记一笔都念给你听。实测在 RTX 5080 上，4.46 秒镜头用 202 秒生成母版（7.1 时测的，9.0 没有换引擎和模型）。
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/">查看工作流</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela">源码</a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/gates-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/gates-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/gates-light.avif"><img src="readme/gates-light.webp" width="90%" alt="九道镜面金属门相套，最深处亮着一块竖屏"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/"><picture><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/gates.avif"><img src="readme/gates.webp" width="90%" alt="镜头穿过九间依次亮起的房间，从深蓝走到暖白，尽头立着一支麦克风"></picture></a></p>
 
 <a id="suno-producer"></a>
 
@@ -69,6 +69,6 @@ After Effects 的转场与运镜插件，内含 121 个效果，计算核心用 
 <details>
 <summary>动画与实录说明</summary>
 <br>
-<p>金属字标、巧克力、门和唱片是为页面制作的三维动画。巧克力块上的效果小图在 AE 2027 中用插件渲染。折叠区域中的金属窗框内是 SV09 虚拟机实录。Suno 生成和本地后期分别计时。</p>
+<p>金属字标、巧克力、九间房和唱片是为页面制作的三维动画。巧克力块上的效果小图在 AE 2027 中用插件渲染。折叠区域中的金属窗框内是 SV09 虚拟机实录。Suno 生成和本地后期分别计时。</p>
 <p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/name-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/name-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/name-light.avif"><img src="readme/name-light.webp" width="90%" alt="液态金属形成 j0912hq7 字标的原始动画"></picture></a></p>
 </details>

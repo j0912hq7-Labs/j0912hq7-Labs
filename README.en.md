@@ -42,11 +42,11 @@ An After Effects plugin for transitions and camera moves, with 121 effects on a 
 
 <h2><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/en.html">NineGates</a></h2>
 
-A live-action music video workflow on Tela. Each of the nine stages requires approval and covers the production handoffs. A 4.46-second shot reached the master in 202 seconds on an RTX 5080.
+A live-action music video workflow on Tela, and every step waits for your yes. Since 9.0 you can talk to it the way you normally talk, and it reads every entry back to you. A 4.46-second shot reached the master in 202 seconds on an RTX 5080 (measured on 7.1; 9.0 keeps the same engine and models).
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/en.html">Explore the workflow</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela">Source</a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/gates-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/gates-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/gates-light.avif"><img src="readme/gates-light.webp" width="90%" alt="Nine nested chrome gates with a vertical screen at the far end"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/en.html"><picture><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/gates.avif"><img src="readme/gates.webp" width="90%" alt="The camera walks through nine lit rooms, from deep blue to warm white, towards a microphone at the far end"></picture></a></p>
 
 <a id="suno-producer"></a>
 
@@ -69,6 +69,6 @@ I’m happy to talk about systems, editing, interfaces and music. My WeChat is <
 <details>
 <summary>About the animations and recordings</summary>
 <br>
-<p>The wordmark, chocolate, gates and record are 3D animations made for this page. The effect previews on the chocolate were rendered with the plugin in AE 2027. The metal frame contains original SV09 virtual machine footage. Suno generation and local post-production have separate timings.</p>
+<p>The wordmark, chocolate, nine rooms and record are 3D animations made for this page. The effect previews on the chocolate were rendered with the plugin in AE 2027. The metal frame contains original SV09 virtual machine footage. Suno generation and local post-production have separate timings.</p>
 <p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/name-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/name-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/name-light.avif"><img src="readme/name-light.webp" width="90%" alt="Original animation of liquid metal forming the j0912hq7 wordmark"></picture></a></p>
 </details>
