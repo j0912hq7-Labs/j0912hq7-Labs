@@ -11,6 +11,7 @@ const films = $$('video[data-film]').map((v) => ({v, poster: v.poster}));
 const engineFilms = films.map(({v, poster}, index) => ({v: index ? v.cloneNode(true) : v, poster}));
 const NAME = 0, WIN = 1, PAN = 2, GATES = 3, REC = 4;
 const seen = new Set();
+if (matchMedia('(max-width:820px)').matches) films[GATES].v.poster = 'media/gates-m.webp';
 let stage, paused = false, fallback = false;
 
 function syncMedia() {
@@ -30,14 +31,20 @@ function syncMedia() {
   }
 }
 
-const observer = new IntersectionObserver((entries) => {
-  for (const entry of entries) {
-    if (entry.isIntersecting) seen.add(entry.target);
-    else seen.delete(entry.target);
-  }
-  syncMedia();
-}, {threshold: .15});
-for (const {v} of films) observer.observe(v);
+// The rooms are stacked: a room that another one covers is still "on screen" for an observer, so go by the anchors.
+const nav = $('.nav'), hello = $('#contact'), rooms = $$('.room').map((el) => ({el, mark: document.getElementById(el.dataset.anchor), v: $('video', el)}));
+let was = '', due = 0;
+function locate() {
+  due = 0;
+  const h = innerHeight, on = new Set(scrollY < h * .9 ? [films[NAME].v] : []);
+  for (const {mark, v} of rooms) { const y = mark.getBoundingClientRect().top; if (y < h * .92 && y > -h * .96) on.add(v); }
+  nav.classList.toggle('dark', hello.getBoundingClientRect().top < 32);
+  const key = films.map(({v}) => +on.has(v)).join('');
+  if (key === was) return;
+  was = key; seen.clear(); on.forEach((v) => seen.add(v)); syncMedia();
+}
+const ask = () => { if (!due) due = requestAnimationFrame(locate); };
+addEventListener('scroll', ask, {passive: true}); addEventListener('resize', ask); locate();
 
 function stop(useFallback) {
   fallback = useFallback;
@@ -87,7 +94,7 @@ const BURST = 4.15, FEW = new Set([1, 4, 7]);                                 //
 const glyph = (s, H, front, melted, sag, thin, ghost) => { s.glyph = {x: N.x, y: N.y, w: N.w, front, melt: melted, thin, ghost, fall: sag}; };
 
 /* pointing at a project: the letters drain to the floor, run together, and stand up again as a frame with that project in it */
-const PEEK = [null, [WIN, null], [PAN, null], [GATES, [1280, 520, 850]], [REC, [1280, 676, 860]]];
+const PEEK = [null, [WIN, null], [PAN, null], [GATES, null], [REC, [1280, 676, 860]]];
 function turn(o, H) {
   const {C, L, S} = H, s = o.s, k = peek.k, F = L(N.floor, PK.floor, S(.22, .76, k));
   s.k = 34 * m;
