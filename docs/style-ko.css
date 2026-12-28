@@ -60,7 +60,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #ffb27a;outline-offset:4p
 .room .say{width:auto;justify-content:flex-end;padding:0 var(--gut) clamp(26px,5svh,56px)}.room h2,:lang(en) .room h2{font-size:clamp(42px,11.6vw,96px)}.cap{font-size:16px;line-height:1.62;margin-top:14px}.room .go{margin-top:20px}.brow{margin-bottom:12px}
 .win .scene{inset:auto;left:var(--gut);top:max(84px,13svh);translate:none;width:calc(130vw)}
 .dove .scene::after{background:linear-gradient(0deg,#1d0b04 34%,#1d0b04cc 52%,#1d0b0400 78%)}.dove .scene video{height:64%}
-.gates .scene video{transform:translateY(-16%) scale(1.34)}.gates .scene::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(#0000,#0006)}.link{margin-left:0}:lang(ko) .room h2{font-size:clamp(40px,10.6vw,90px)}
+.gates .scene video{transform:translateY(-16%) scale(1.34)}.gates .scene::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(#0000,#0006)}.link{margin-left:0}:lang(ko) .room h2{font-size:clamp(40px,10.6vw,90px)}:lang(en) .room h2{font-size:clamp(32px,10vw,90px)}
 .suno .scene video{transform:none;width:190vw;max-width:none;height:auto;position:absolute;left:50%;top:27%;translate:-50% -50%}
 .hello .pin{grid-template-columns:1fr}.foot{grid-template-columns:1fr}
 }
