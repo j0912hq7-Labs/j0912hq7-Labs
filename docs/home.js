@@ -1,184 +1,101 @@
-/* The name is rendered in its own surface. Catalog films play within their rows. */
+/* The page is one shot. The layout says where a window belongs on the screen; the camera flies there. */
 (() => {
 'use strict';
+const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)], root = document.documentElement, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), ss = (a, b, x) => { x = clamp((x - a) / (b - a)); return x * x * (3 - 2 * x); }, lerp = (a, b, t) => a + (b - a) * t, bump = (x) => 4 * x * (1 - x);
+const still = matchMedia('(prefers-reduced-motion:reduce)'), fine = matchMedia('(hover:hover) and (pointer:fine)');
 
-const {$, $$, root, still} = PAGE;
-const viewfinder = $('.viewfinder');
-const surface = $('.scope-chamber');
-const canvas = $('#metal');
-const pause = $('.nav button');
-const films = $$('video[data-film]').map((v) => ({v, poster: v.poster}));
-const engineFilms = films.map(({v, poster}, index) => ({v: index ? v.cloneNode(true) : v, poster}));
-const NAME = 0, WIN = 1, PAN = 2, GATES = 3, REC = 4;
-const seen = new Set();
-if (matchMedia('(max-width:820px)').matches) films[GATES].v.poster = 'media/gates-m.webp';
-let stage, paused = false, fallback = false;
+/* ---- small things: copy, pause, buttons that lean */
+const told = document.createElement('div'); told.className = 'sr'; told.setAttribute('role', 'status'); document.body.append(told);
+$$('[data-copy]').forEach((b) => { const label = b.textContent; let t; b.addEventListener('click', async () => {
+  clearTimeout(t); const src = document.getElementById(b.dataset.copy); let ok = true; try { await navigator.clipboard.writeText(src.textContent.trim()); } catch { const r = document.createRange(); r.selectNodeContents(src); const s = getSelection(); s.removeAllRanges(); s.addRange(r); ok = document.execCommand('copy'); }
+  if (ok) { b.textContent = told.textContent = b.dataset.done; hit(.9); t = setTimeout(() => { b.textContent = label; told.textContent = ''; }, 2200); } }); });
+if (fine.matches && !still.matches) $$('.btn').forEach((b) => { b.addEventListener('pointermove', (e) => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .16}px,${(e.clientY - r.top - r.height / 2) * .28}px)`; }); b.addEventListener('pointerleave', () => { b.style.transform = ''; }); });
 
-function syncMedia() {
-  for (const {v} of films) {
-    const active = !paused && !still.matches && !document.hidden && seen.has(v);
-    const useVideo = v !== films[NAME].v || (fallback && viewfinder.dataset.view === 'signature');
-    if (!active || !useVideo) {
-      if (useVideo || fallback) v.pause();
-      continue;
+/* ---- the lake */
+const canvas = $('#lake'), secs = $$('.s'), pins = secs.map((s) => $('.pin', s)), wins = $$('.row .w'), foot = $('.foot'), sig = $('.sig'), text = '#' in window ? '' : $('.sig span').textContent.trim(), phone = matchMedia('(max-width:820px)').matches;
+const E = window.Lake && Lake(canvas, {relief: phone ? [1280, 1280] : [3072, 1152]}); let hits = [], clock = 0, paused = false, dead = !E;
+function hit(k, x, z) { if (!E || paused || still.matches) return; const c = cam || {}; hits.push([x ?? (c.X ?? 0), z ?? .3, clock, .030 * k]); if (hits.length > 6) hits.shift(); }
+if (!E) return;
+const {GAP, CARD} = E, MID = 1.5 * GAP, HWD = .8; let VW = 0, VH = 0, S = [], tops = [], tall = 0, nameKey = '', cam = null, qual = 1, relief = '';
+const box = (e) => { const r = e.getBoundingClientRect(); return {x: r.left, y: r.top, w: r.width, h: r.height, r: r.right, b: r.bottom}; };
+
+function layout() {
+  VW = root.clientWidth; VH = canvas.clientHeight; const tr = pins.map((p) => p.style.transform); pins.forEach((p) => { p.style.transform = ''; }); tops = secs.map((s) => s.offsetTop); tall = root.scrollHeight; const port = VW / VH < .9;
+  S = secs.map((s, i) => {
+    if (!i) {
+      const a = box(wins[0]), b = box(wins[3]), n = box(sig), room = n.h > 46 && n.w > 120, k = a.w / (2 * HWD), foot = a.b, cz = port ? 20 : 14, two = port, asp = two ? 1.42 : 4.35, nh = Math.max(46, n.h), pw = Math.min(n.w * (two ? .98 : .86), nh * asp * (two ? 1 : 1.06)), D = (n.y + nh * .5 - foot) / k, rho = clamp(D / (two ? 4.3 : 2.05), .6, 1.15), z = D / rho, cy = rho * (cz - z), kz = k * cz / (cz - z), ww = pw / kz, wh = ww / (two ? 1.42 : 3.3);
+      const key = [two, z.toFixed(2), ww.toFixed(2)].join(); if (room && key !== nameKey) { nameKey = key; E.name(two ? [text.slice(0, 5), text.slice(5)] : [text], 'Sig', two ? MID - (n.w - pw) / 2 / kz : MID, z, [ww, wh], Math.min(380, 1500 / ww)); }
+      const o = box($('.open', s)); return {k, X: MID, sx: (a.x + b.r) / 2, foot, cz, cy, dof: 0, focus: 9, calm: null, near: o.y - 6, zmax: two ? z + wh / 2 + .4 : 4.1, wall: o.y - 10, haze: .12, z, gain: .10, horizon: 1.25, key: 1, nm: 1, room: +room};
     }
-    if (!v.dataset.ready) {
-      for (const source of $$('source', v)) source.src = source.dataset.src;
-      v.dataset.ready = '1';
-      v.load();
-    }
-    v.play().catch(() => {});
+    const w = box($('.w', s)), t = box($('.say', s)), card = i === 5, k = w.w / (2 * (card ? CARD : HWD)), left = t.x < w.x - 20, under = t.y > w.y + w.h * .55;
+    return {k, X: (i - 1) * GAP, sx: w.x + w.w / 2, foot: w.b, cz: 1.95, cy: port ? .52 : .50, dof: port ? .5 : .62, focus: 1.95, calm: under ? null : left ? [t.x + t.w * .72, w.x + w.w * .16] : [t.x - 4, w.r - w.w * .24], near: under ? t.y - 10 : null, zmax: 4.1, wall: under ? t.y - 6 : card ? VH : VH * 1.6, haze: under ? .82 : card ? .55 : .2, z: .5, gain: .17, horizon: .42, key: .88, nm: 0};
+  });
+  pins.forEach((p, i) => { p.style.transform = tr[i]; });
+  let q = Math.min(2, devicePixelRatio || 1); q = Math.min(q, Math.sqrt((VW < 900 ? 1.5e6 : 3.4e6) / (VW * VH))); q = Math.max(q, .7); const r = port ? (qual > .7 ? [1280, 1280] : [896, 896]) : qual > .7 ? [3072, 1152] : [2048, 768]; if (relief !== r + '') { relief = r + ''; E.relief(...r); } E.size(VW, VH, q, qual > 1 ? qual : Math.max(.5, qual)); dirty = true;
+}
+// between two stops: the next window travels in a straight line on the screen
+function between(a, b, e, u) {
+  const dk = Math.log(b.k / a.k), k = Math.exp(Math.log(a.k) + dk * e) * (1 - (Math.abs(dk) < .5 ? .16 : 0) * bump(e)), w = Math.abs(dk) > .5 ? (k - a.k) / (b.k - a.k) : e, ax = a.sx + (b.X - a.X) * a.k, sx = lerp(ax, b.sx, w), ft = lerp(a.foot, b.foot, w), L = (n) => lerp(a[n], b[n], e), cz = L('cz'), cy = L('cy') * (1 + .22 * bump(e) * (Math.abs(dk) < .5));
+  const mn = Math.min(VW, VH) / 2, rx = b.X - (sx - VW / 2) / k, q = (VH - ft) / (cy * k), zn = Math.min(cz * q / (1 + q), L('zmax')) + .02, zf = -.35, hx = VW / 2 / k * 1.04 + .05;
+  return {k, X: b.X, rx, cy, cz, foot: ft, f: k / mn * cz, sh: [0, (VH / 2 - ft) / mn + cy * k / mn], ro: [rx, cy, cz], dom: [rx, (zn + zf) / 2, hx, (zn - zf) / 2], zn, side: [hx * .92, hx * 1.3, rx], dof: L('dof') , focus: L('focus'), gain: L('gain'), horizon: L('horizon'), key: L('key'), z: L('z'), wall: L('wall'), haze: L('haze')};
+}
+const lakeAt = (c, px, py) => { const q = (py - c.foot) / (c.cy * c.k), z = clamp(q > -.9 ? c.cz * q / (1 + q) : .05, .06, c.zn - .05); return [c.rx + (px - VW / 2) * (c.cz - z) / (c.k * c.cz), z]; };
+
+/* ---- the films in the windows */
+const films = ['w1', 'w2', 'w3', 'w4'].map((n) => { const v = document.createElement('video'); v.muted = v.loop = v.playsInline = true; v.preload = 'none'; v.src = `film/${n}${phone ? '-m' : ''}.mp4`; return v; }), seen = [-1, -1, -1, -1], want = [0, 0, 0, 0];
+const poster = Promise.all([...wins.map((w, i) => { const im = $('img', w); return im.decode().then(() => { if (seen[i] < 0) E.picture(i, im); }).catch(() => 0); }), (() => { const im = $('.card img'); im.loading = 'eager'; return im.decode().then(() => E.picture(4, im, .05)).catch(() => 0); })()]);
+function roll(on) { films.forEach((v, i) => { const go = on && want[i]; if (go && v.paused) { v.preload = 'auto'; v.play().catch(() => 0); } else if (!go && !v.paused) v.pause(); }); }
+let turn = 0; function thread() { let n = 0; for (let k = 0; k < 4 && n < 2; k++) { const i = (turn + k) % 4, v = films[i]; if (want[i] && v.readyState > 1 && v.currentTime !== seen[i]) { seen[i] = v.currentTime; E.picture(i, v); n++; dirty = true; } } turn = (turn + 1) % 4; }
+
+/* ---- the hand */
+const P = {x: 0, y: 0, on: 0, t: -1e9}, mg = [0, 0, 0]; let over = -1; const lit = [1, 1, 1, 1, 1];
+addEventListener('pointermove', (e) => { if (e.pointerType === 'touch') return; P.x = e.clientX; P.y = e.clientY; P.on = 1; P.t = performance.now(); }, {passive: true}); document.addEventListener('pointerleave', () => { P.on = 0; });
+addEventListener('pointerdown', (e) => { if (!cam) return; const [x, z] = lakeAt(cam, e.clientX, e.clientY); hit(1, x, z); }, {passive: true});
+$$('.row a').forEach((a, i) => { for (const [on, off] of [['pointerenter', 'pointerleave'], ['focus', 'blur']]) { a.addEventListener(on, () => { over = i; hit(.5, i * GAP, .16); }); a.addEventListener(off, () => { if (over === i) over = -1; }); } });
+pins.forEach((p, i) => p.addEventListener('focusin', () => { if (Math.abs(scrollY - tops[i]) > VH * .45 && scrollY < tops[5] + 40) scrollTo({top: tops[i]}); }));
+
+/* ---- one frame */
+let raf = 0, last = 0, us = -1, born = 0, dirty = true, frames = 0, slow = 0, tried = false, fixed = false, was = null, wasIn = -1, open = false;   // open: nothing is drawn before the first layout, however early the visitor scrolls or switches tabs
+const place = () => { const y = scrollY; let i = 0; while (i < 4 && y >= tops[i + 1]) i++; return {u: Math.min(5, i + clamp((y - tops[i]) / (tops[i + 1] - tops[i]))), down: Math.max(0, y - tops[5])}; };
+function frame(now) {
+  raf = 0; if (dead) return; const dt = Math.min(.05, (now - last) / 1000 || .016); last = now; const calm = still.matches || paused, {u, down} = place(); if (us < 0) { us = u; born = u > .2 || calm ? now - 9000 : now; }
+  us = still.matches ? u : Math.abs(u - us) < .0004 ? u : us + (u - us) * (1 - Math.exp(-dt * 9)); if (!calm) clock += dt; const age = (now - born) / 1000;
+  let i = Math.min(4, Math.floor(us)), t = us - i, veil = 1; if (still.matches) { veil = ss(.02, .2, Math.abs(t - .5)); t = t < .5 ? 0 : 1; } const e = ss(.06, .94, t), a = S[i], b = S[i + 1], c = cam = between(a, b, e); c.foot -= down; c.sh[1] += down / (Math.min(VW, VH) / 2);
+  const zed = (py) => { const q = (py - down - c.foot) / (c.cy * c.k); return c.cz * q / (1 + q); }, near = (n) => clamp(1 - Math.abs(us - n)), at = still.matches ? Math.round(us) : us, nm = S[0].room * (1 - ss(.10, .62, at)) * (calm ? 1 : ss(.5, 2.3, age));   // no room for the name in a very short window: only the windows then
+  // which windows are on the screen, and how much metal still runs over them
+  const deep = Math.max(0, c.wall - down - c.foot), wall = [zed(c.wall + 24), zed(c.wall - deep * c.haze)].map((z) => -Math.max(.03, z)), rise = [0, 1, 2, 3].map((n) => { const d = Math.abs(at - n - 1); return ss(.10 + n * .16, 1.25 + n * .16, age) * (at < 1 ? (n ? 1 - ss(.42, .92, at) : 1) : 1 - ss(.40, .96, d)); }).concat(ss(4.36, 4.94, at)), film = [0, 1, 2, 3].map((n) => { const d = Math.abs(at - n - 1); return at < 1 ? (n ? ss(.30, .70, at) : 0) : ss(.12, .72, d); }).concat(0);
+  for (let n = 0; n < 4; n++) { const x = VW / 2 + (n * GAP - c.rx) * c.k, h = HWD * c.k; want[n] = +(x + h > -40 && x - h < VW + 40 && rise[n] > .02 && !document.hidden); }
+  for (let n = 0; n < 4; n++) lit[n] += ((over < 0 || at > .3 ? 1 : over === n ? 1.12 : .34) - lit[n]) * (1 - Math.exp(-dt * 7));
+  const step = Math.round(us); if (step !== wasIn) { if (wasIn >= 0 && step > 0) hit(1.1, (step - 1) * GAP, .12); wasIn = step; }
+  // the magnet: the hand when there is one, otherwise it wanders
+  const idle = now - P.t > 5000 || !P.on || !fine.matches, wander = () => { const s = clock; if (e < .5 ? a.nm : b.nm) return [MID + 3.1 * Math.sin(s * .31 + 1.2), c.z + .42 * Math.sin(s * .47), .72 + .2 * Math.sin(s * .8)]; const side = c.rx + (VW / 2 + (b.sx - VW / 2) * .5 - VW / 2) / c.k; return [(e < .5 ? a.X : b.X) + .62 * Math.sin(s * .43 + 1), .36 + .16 * Math.sin(s * .61), .8 + .18 * Math.sin(s * .9)]; }, to = idle ? wander() : [...lakeAt(c, P.x, P.y), 1], sp = 1 - Math.exp(-dt * (idle ? 1.6 : 11));
+  mg[0] += (to[0] - mg[0]) * sp; mg[1] += (to[1] - mg[1]) * sp; mg[2] += ((calm ? 0 : to[2]) - mg[2]) * (1 - Math.exp(-dt * 4));
+  const wx = (px) => c.rx + (px - VW / 2) * (c.cz - .45) / (c.k * c.cz), quiet = [], shore = []; for (const [q, w] of [[a, 1 - e], [b, e]]) { if (q.calm) quiet.push([wx(q.calm[0]), wx(q.calm[1]), w]); if (q.near) shore.push([zed(q.near) - (q.nm ? 1.5 : .22), zed(q.near) - (q.nm ? .25 : -.04), w]); }
+  const ft = [0, 1, 2, 3].map((n) => (at < 1 ? lerp(.055, n ? .02 : .13, ss(.2, 1, at)) : .13 * near(n + 1)) * rise[n] * (over === n && at < .3 ? 2 : 1)).concat(.035 * rise[4]);
+  if (!calm || dirty) { E.step(calm ? 1 / 60 : dt, {clock, dom: c.dom, gain: c.gain, name: nm, nameLow: .014 + .05 * bump(clamp(nm)), nameHigh: .14 + .12 * bump(clamp(nm)), foot: ft, mag: mg, reach: lerp(.10, .055, clamp(at)), hits, calm: quiet, near: shore}); }
+  if (!calm) thread(); roll(!calm);
+  if (!calm || dirty || u !== us || us !== frame.u || down !== frame.d) {
+    E.render({t: clock, ro: c.ro, f: c.f, sh: c.sh, pitch: 0, dom: c.dom, name: nm, nameH: .15, rise, lit, film, key: c.key, horizon: c.horizon, warm: .6, lamp: [mg[0], mg[1], lerp(.9, .34, clamp(at))], heat: 0, flow: lerp(.0030, .0024, clamp(at)), rough: .02, hits, fade: [-1.2, -.1, wall[0], wall[1]], side: c.side, dof: qual < .7 ? 0 : c.dof, focus: c.focus, alpha: veil}); dirty = false; frame.u = us; frame.d = down;
+    pins.forEach((p, n) => { const d = us - n, o = (1 - ss(.08, .34, Math.abs(d))) * (n ? 1 : calm ? 1 : ss(.9, 2.0, age)), x = still.matches ? 0 : -Math.sign(d) * ss(.06, .5, Math.abs(d)) * Math.min(140, VW * .09) * (n || d < 0 ? 1 : 0), y = n === 5 ? -down : n ? 0 : -ss(.04, .6, d) * VH * .12; p.style.opacity = o.toFixed(3); p.style.transform = o > 0 ? `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)` : ''; p.classList.toggle('here', o > .5); });
+    root.classList.toggle('landed', at > 4.985);
   }
+  // slow machines get fewer pixels, fast ones a few more. If fewer pixels do not help, something else is slow: give them back
+  if (!calm && age > 2.8) { frames++; slow += dt; if (frames >= (slow > 1.6 ? 12 : 50)) { const f = slow / frames; frames = slow = 0; if (was && f > was.f * .88) { qual = was.q; was = null; fixed = true; layout(); } else if (f > 1 / 40 && qual > .4 && !fixed) { was = {q: qual, f}; qual = Math.max(.4, f > 1 / 20 ? qual * .6 : qual - .2); tried = true; layout(); } else if (!tried && f < 1 / 54 && (devicePixelRatio || 1) < 1.6 && VW > 900) { tried = true; qual = 1.4; layout(); } } }
+  if (!calm || u !== us) go();
 }
+const go = () => { if (open && !raf && !document.hidden && !dead) raf = requestAnimationFrame((t) => safe(() => frame(t))); };
+addEventListener('scroll', go, {passive: true}); document.addEventListener('visibilitychange', () => { last = performance.now(); if (document.hidden) films.forEach((v) => v.pause()); go(); }); still.addEventListener('change', () => { dirty = true; go(); });
+let rt = 0; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (open && !dead) { safe(layout); go(); } }, 60); });
+const pb = $('.nav button'); pb.addEventListener('click', () => { paused = !paused; root.classList.toggle('paused', paused); pb.setAttribute('aria-label', paused ? pb.dataset.play : pb.dataset.pause); dirty = true; go(); });
+const off = () => { dead = true; root.classList.remove('live', 'landed'); pins.forEach((p) => { p.style.opacity = p.style.transform = ''; }); films.forEach((v) => v.pause()); };
+const safe = (f) => { try { f(); } catch (e) { console.error(e); off(); } };   // if anything goes wrong the plain page shows, never a black one
+canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); off(); });
 
-// The rooms are stacked: a room that another one covers is still "on screen" for an observer, so go by the anchors.
-const nav = $('.nav'), hello = $('#contact'), rooms = $$('.room').map((el) => ({el, mark: document.getElementById(el.dataset.anchor), v: $('video', el)}));
-let was = '', due = 0;
-function locate() {
-  due = 0;
-  const h = innerHeight, on = new Set(scrollY < h * .9 ? [films[NAME].v] : []);
-  for (const {mark, v} of rooms) { const y = mark.getBoundingClientRect().top; if (y < h * .92 && y > -h * .96) on.add(v); }
-  nav.classList.toggle('dark', hello.getBoundingClientRect().top < 32);
-  const key = films.map(({v}) => +on.has(v)).join('');
-  if (key === was) return;
-  was = key; seen.clear(); on.forEach((v) => seen.add(v)); syncMedia();
-}
-const ask = () => { if (!due) due = requestAnimationFrame(locate); };
-addEventListener('scroll', ask, {passive: true}); addEventListener('resize', ask); locate();
-
-function stop(useFallback) {
-  fallback = useFallback;
-  syncMedia();
-}
-
-viewfinder.addEventListener('scopechange', () => {
-  stage?.wake?.();
-  syncMedia();
-});
-document.addEventListener('visibilitychange', syncMedia);
-still.addEventListener('change', syncMedia);
-pause.addEventListener('click', () => {
-  paused = !paused;
-  stage?.pause?.(paused);
-  root.classList.toggle('paused', paused);
-  pause.setAttribute('aria-label', paused ? pause.dataset.play : pause.dataset.pause);
-  syncMedia();
-});
-
-const BOX = [240, 460, 2320, 960];
-const FEET = [[355, 906], [600, 858], [880, 858], [1141, 850], [1359, 852], [1561, 850], [1689, 850], [1956, 906], [2126, 852]];
-const PART = [.50, .66, .56, .48, .68, .55, .50, .68, .38];
-let N, m, PK, A, seeds;
-const peek = {k: 0, want: 0, now: 0, old: 0, mix: 1};
-
-function layout(H) {
-  const {VW, VH, C, frameOf} = H;
-  const cx = VW * .5;
-  const cy = VH * .46;
-  const u = Math.max(.06, Math.min(VW * .945, VH * 2.95) / 1934);
-  m = H.m = C(u / .48, .5, 1.2);
-  N = {u, cx, w: 2560 * u, x: cx - 1281 * u, y: cy - 742 * u};
-  N.floor = N.y + 930 * u;
-  const ph = Math.max(18, Math.min(VH * .34, VW * .245));
-  PK = frameOf(cx, cy, ph / .5625, ph, Math.max(6, ph * .055), m);
-  A = Math.min(152 * m, PK.hw * .55);
-}
-
-/* the first drop, the ring on the water, the letters */
-function intro(o, t, H) {
-  const {C, L, S, out} = H, cx = N.cx, F = N.floor, r = 30 * m; if (t < .85) { const v = C((t - .1) / .75), y = L(-80, F - r, v * v); if (v > 0) o.link(cx, y - r * (.9 + 2.6 * v), cx, y, r * .04, r * .42, r); return; }
-  const e = out((t - .85) / 1.25), half = e * 975 * N.u, w = L(r * .95, 5.5 * m, Math.sqrt(e)) * (1 - S(1.75, 2.5, t)); if (w > .1) o.link(cx - half, F, cx + half, F, w * .16, w, w * .16); o.ripple(cx, t - .85, 1.5); if (t < 1.5) { const a = (t - .85) / .5; o.link(cx, F, cx, F - r * 2.6 * Math.sin(Math.PI * C(a)), r * 1.1 * (1 - C(a)), r * .16 * (1 - 2.4 * C(a)), r * .42 * (1 - C(a) ** 2)); }
-  FEET.forEach(([X, Y], i) => { const z = .72 + PART[i] * .6 + (i % 3) * .1, d = 1.18 + Math.abs(X - 1281) * .55 / 620, a = S(d - .22, d + .1, t), c = S(d + .26, d + .78, t); const x = N.x + X * N.u, e0 = S(d - .34, d, t) * (1 - S(d + .5, d + 1.05, t)); if (e0 > .01) o.drop(x, F, 13 * m * z * e0, 0, 2.3, .55); if (a > 0 && c < 1) o.link(x, F, x, L(F, N.y + (Y - 6) * N.u, a), 19 * m * z * (1 - c), L(11 * m * z, -8 * m, c), 10 * m * z * (1 - c)); });
-}
-const BURST = 4.15, FEW = new Set([1, 4, 7]);                                 // when the first screen is disturbed, and which letters
-const glyph = (s, H, front, melted, sag, thin, ghost) => { s.glyph = {x: N.x, y: N.y, w: N.w, front, melt: melted, thin, ghost, fall: sag}; };
-
-/* pointing at a project: the letters drain to the floor, run together, and stand up again as a frame with that project in it */
-const PEEK = [null, [WIN, null], [PAN, null], [GATES, null], [REC, [1280, 676, 860]]];
-function turn(o, H) {
-  const {C, L, S} = H, s = o.s, k = peek.k, F = L(N.floor, PK.floor, S(.22, .76, k));
-  s.k = 34 * m;
-  const a = 1 - S(0, .10, k);
-  s.floor = {y: F, k: 1, fade: H.VH * (H.wide ? .042 : .055)};
-  if (k < .44) glyph(s, H, k > .06 ? 990 - 1060 * S(.05, .42, k) : 1600, .35 * S(.05, .4, k), 0, 10 * S(.06, .4, k), a > 0 ? S(.35, 1, a) : 0); if (a > 0 && H.got[NAME] >= 0) s.a = {i: NAME, alpha: a, rect: [N.x, N.y, N.w, N.w * 1340 / 2560]};
-  const near = S(.30, .54, k), half = L(960, 40, near) * N.u, w = L(7 * m, 40 * m, near) * S(.10, .30, k) * (1 - S(.52, .60, k)); if (w > .3) o.link(N.cx - half, F, N.cx + half, F, w * .3, w, w * .3);
-  FEET.forEach(([X, Y], i) => { const t = S(.06 + i % 3 * .03, .22 + i % 3 * .03, k), kb = .335 + (i * 5 % 9) * .012, after = C((k - kb) / .10), x0 = N.x + X * N.u, y0 = N.y + (Y - 6) * N.u; if (t > .02 && after < 1) Goo.thread(o, x0, y0, L(x0, N.cx, near * .6), L(y0 + 4, F, t), 12 * m * t, 13 * m * t, S(.20, kb, k), after, {ink: 1, rest: 20 * m, neck: [.36, .62, .42, .58, .34, .66, .45, .6, .38][i], beads: 1, home: 1}); });
-  if (k > .48) { const lit = H.rise(o, PK, C((k - .48) / .52), Math.min(A * .62, PK.hh * .5) * S(.48, .56, k)), now = PEEK[peek.now], old = PEEK[peek.old]; if (lit > 0 && now) { if (old && peek.mix < 1) { s.a = H.pane(PK, old[0], lit, old[1]); s.b = H.pane(PK, now[0], peek.mix * lit, now[1]); } else s.b = H.pane(PK, now[0], lit, now[1]); } }
-}
-
-for (const [i, anchor] of $$('.idx a').entries()) {
-  const on = () => { peek.want = i + 1; stage?.wake?.(); };
-  const off = () => { if (peek.want === i + 1) peek.want = 0; };
-  anchor.addEventListener('pointerenter', (event) => { if (event.pointerType !== 'touch') on(); });
-  anchor.addEventListener('pointerleave', off);
-  anchor.addEventListener('focus', () => { if (anchor.matches(':focus-visible')) on(); });
-  anchor.addEventListener('blur', off);
-}
-
-function build(o, H) {
-  const {C, S, clock: t, dt} = H, s = o.s;
-  if (peek.want && peek.k >= .97 && peek.mix >= 1 && peek.want !== peek.now) {
-    peek.old = peek.now;
-    peek.now = peek.want;
-    peek.mix = 0;
-  }
-  if (peek.want && peek.k < .5) peek.now = peek.want;
-  peek.mix = Math.min(1, peek.mix + dt / .7);
-  peek.k = t > 3.7 ? C(peek.k + (peek.want ? 1 : -1) * dt / (peek.want ? 1.15 : .95)) : 0;
-  if (peek.k > 0) {
-    turn(o, H);
-    if (peek.now) s.warm = [PEEK[peek.now][0]];
-    return peek.k > .97 ? H.nearFrame(PK, H.P.x, H.P.y) : null;
-  }
-
-  peek.old = 0;
-  peek.mix = 1;
-  const full = S(2.95, 3.7, t) * (H.got[NAME] >= 0 ? 1 : 0);
-  s.k = 15 * m;
-  s.glow = Math.min(15, 20 * N.u);
-  s.floor = {y: N.floor, k: .84, fade: H.VH * .15};
-  if (t > 1.1) {
-    const front = (t - 1.3) * 620;
-    glyph(s, H, front < 960 ? front : 1600, 0, 0, 0, S(.35, 1, full));
-  }
-  if (full > 0) s.a = {i: NAME, alpha: full, rect: [N.x, N.y, N.w, N.w * 1340 / 2560]};
-
-  const warp = (X, Y) => [N.x + X * N.u, N.y + Y * N.u];
-  const burst = t - BURST;
-  if (seeds && burst > 0 && burst < Goo.END + .1) {
-    s.spikes += Goo.burst(o, seeds, burst, H, {N, m, warp, power: .74, pick: (q) => FEW.has(q.n), sweep: .05, reach: 58});
-  }
-  if (seeds && t > BURST + Goo.END) s.spikes += Goo.reach(o, seeds, N, H, dt, full > .99);
-  if (t < 3.7) intro(o, t, H);
-  if (t > 6.4) {
-    const cycle = (t - 6.4) / 5.6;
-    const [X, Y] = FEET[[7, 0, 8, 5, 2][Math.floor(cycle) % 5]];
-    H.drip(o, N.x + X * N.u, N.y + (Y + 4) * N.u, N.floor, 13 * m, (cycle % 1) * 5.6 - .4);
-  }
-  s.warm = [NAME];
-  const near = H.nearName(N, BOX, H.P.x, H.P.y);
-  if (near) near.bare = true;
-  return near;
-}
-
-if (typeof Liquid !== 'function' || !window.Goo) {
-  stop(true);
-  return;
-}
-
-stage = Liquid({
-  canvas,
-  surface,
-  films: engineFilms,
-  shape: {src: 'media/name-shape.png', box: BOX, d: 60, T: 1600},
-  active: () => viewfinder.dataset.view === 'signature',
-  layout,
-  build,
-  plain: () => stop(true),
-  start: (H) => {
-    seeds = Goo.seeds(H.sdf, BOX, 1);
-    if (!H.Q.has('t')) H.clock = 3.7;
-    if (paused) H.pause(true);
-  }
-});
+(async () => {
+  try { await Promise.race([document.fonts.load('400 100px Sig', text), new Promise((r) => setTimeout(r, 2500))]); } catch {}
+  await Promise.race([poster, new Promise((r) => setTimeout(r, 1800))]); while (!E.ready()) { if (E.failed) { off(); return; } await new Promise((r) => setTimeout(r, 30)); }
+  const keep = location.hash && document.getElementById(location.hash.slice(1)); root.classList.add('live'); safe(layout); if (dead) return; open = true; if (keep) { root.style.scrollBehavior = 'auto'; keep.scrollIntoView(); root.style.scrollBehavior = ''; } last = performance.now(); go();
+})();
+document.fonts.ready.then(() => { if (open && !dead) { safe(layout); go(); } });
+window.__lake = {E, layout, frame, jump() { us = place().u; born = -1e5; dirty = true; for (let k = 0; k < 90; k++) frame(performance.now() + k * 16.7); },  get state() { return {us, cam, qual, S, tops, live: E.live, top: E.top, want, clock}; }};
 })();

@@ -1,74 +1,65 @@
-# j0912hq7
+<h3 align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/lake-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-light.avif"><source media="(max-width: 600px)" srcset="images/lake-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/lake-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/lake-light.avif"><img width="100%" src="images/lake-light.webp" alt="액체 금속 호수에서 j0912hq7이라는 이름이 솟아오르고, 건너편 물가에 RustWindows11, Dove, NineGates, suno-producer 네 개의 창이 켜져 있습니다"></picture></a></h3>
 
-[![은색 금속으로 쓴 j0912hq7 서명](docs/media/name.webp)](https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html)
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/hi-ko-dark.svg"><img width="846" src="images/hi-ko-light.svg" alt="안녕하세요 · 데스크톱 도구와 움직이는 영상"></picture></h3>
 
-저는 한국에 사는 중국인 개발자입니다. Rust로 데스크톱과 시스템 도구를 만들고, After Effects 플러그인과 실사 뮤직비디오 워크플로, 작곡 스킬도 개발합니다.
+한국에 사는 중국인 개발자입니다. Rust로 Windows 데스크톱과 편집 플러그인을 만들고, 실사 MV 워크플로와 작곡 스킬도 만들고 있습니다.
 
-[개인 웹사이트](https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html) · **[웹 데스크톱 체험](https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop)** · [연락](#contact)　|　[中文](README.md) · [English](README.en.md) · **한국어**
+<p><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-launch-ko-dark.svg"><img height="40" src="images/go-launch-ko-light.svg" alt="웹 데스크톱 열기"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-site-ko-dark.svg"><img height="40" src="images/go-site-ko-light.svg" alt="개인 사이트"></picture></a></p>
 
-[RustWindows11](#rustwindows11) · [Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer)
+<p><a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-zh-off-dark.svg"><img height="30" src="images/lang-zh-off-light.svg" alt="中文"></picture></a>&nbsp;<a href="README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-en-off-dark.svg"><img height="30" src="images/lang-en-off-light.svg" alt="English"></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-ko-on-dark.svg"><img height="30" src="images/lang-ko-on-light.svg" alt="한국어"></picture></p>
 
-<a id="rustwindows11"></a>
+<br><a id="rustwindows11"></a>
 
-<h2><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html">RustWindows11</a></h2>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/windows-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/windows-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/windows-s-light.avif"><source media="(max-width: 600px)" srcset="images/windows-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/windows-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/windows-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/windows-light.avif"><img width="100%" src="images/windows-light.webp" alt="금속 호숫가에 선 창. 안에는 시작 메뉴를 열고 그림판을 검색하는 SV09 데스크톱 실제 화면이 나옵니다"></picture></a></p>
 
-RustWindows11은 Windows Server 프리뷰를 데스크톱 시스템으로 전환합니다. Rust로 만든 Arke와 Argus가 시작 메뉴, 작업 표시줄, 파일 관리자, 작업 관리자를 담당합니다. 커널, 드라이버, 설정은 Windows를 그대로 사용합니다.
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/windows-ko-dark.svg"><img width="846" src="images/windows-ko-light.svg" alt="RustWindows11 · Rust로 다시 쓴 Windows 데스크톱"></picture></h3>
 
-브라우저에서 시작 메뉴와 작업 표시줄을 써 보세요. 넓은 화면에서 창 두 개를 열고 <kbd>Alt</kbd>를 누른 채 <kbd>Q</kbd>를 누르세요. <kbd>Alt</kbd>에서 손을 떼어 창을 전환하거나, 창을 화면 끝으로 끌어 분할할 수 있습니다. 창을 끄는 속도와 방향을 바꾸면 금속이 제자리로 돌아오는 모습도 달라집니다. 파일 조작은 웹 데모 안에서만 적용됩니다.
+Windows Server 프리뷰를 데스크톱 시스템으로 바꿉니다. Rust로 만든 Arke가 시작 메뉴, 작업 표시줄, 파일 관리를 맡고 Argus가 작업 관리자를 맡습니다. 커널, 드라이버, 설정은 Windows를 그대로 씁니다.
 
-시작 메뉴에 자주 쓰는 프로그램 8개를 넣었습니다. Arke나 Argus를 열어 보고, 메모장, Windows PowerShell, 명령 프롬프트, 이벤트 뷰어, 그림판, 캡처 도구도 써 보세요. 시작 메뉴의 앱을 마우스 오른쪽 버튼으로 클릭하면 작업 표시줄에 고정할 수 있고, 바탕 화면 빈 곳을 우클릭하면 폴더를 만들 수 있습니다.
+브라우저에서 바로 써 볼 수 있습니다. 창 두 개를 열고 <kbd>Alt</kbd>를 누른 채 <kbd>Q</kbd>를 눌러 전환하거나, 창을 화면 끝으로 끌어 분할해 보세요. 끄는 속도에 따라 금속 배경이 돌아오는 모습도 달라집니다. 파일 조작은 웹 데모 안에서만 적용됩니다.
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html">프로젝트 웹사이트</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11">소스 코드</a></p>
+<p><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-windows-ko-dark.svg"><img height="40" src="images/go-windows-ko-light.svg" alt="웹 데스크톱 열기"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-home-ko-dark.svg"><img height="40" src="images/go-home-ko-light.svg" alt="프로젝트 사이트"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/RustWindows11"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-motion.webp" width="846" alt="열린 창과 액체 금속 배경 위에 창 전환 화면이 떠 있는 SV09 웹 데스크톱"></a><br><sub><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop">SV09 웹 데스크톱 캡처 · 클릭하여 열기</a></sub></p>
+<br><a id="dove"></a>
 
-<details>
-<summary>SV09 가상 머신 실제 화면 보기</summary>
-<br>
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/window-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/window-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/window-light.avif"><img src="readme/window-light.webp" width="90%" alt="금속 창틀 안에 왼쪽 아래 시작 메뉴가 열린 실제 SV09 데스크톱"></picture></a></p>
-</details>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/dove-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/dove-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/dove-s-light.avif"><source media="(max-width: 600px)" srcset="images/dove-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/dove-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/dove-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/dove-light.avif"><img width="100%" src="images/dove-light.webp" alt="금속 호숫가에 선 창. 샴페인색 실크가 초콜릿 판을 쓸고 지나가면 조각마다 플러그인 효과 화면이 나타납니다"></picture></a></p>
 
-<a id="dove"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/dove-ko-dark.svg"><img width="846" src="images/dove-ko-light.svg" alt="Dove · 컷이 녹는다"></picture></h3>
 
-<h2><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html">Dove</a></h2>
+After Effects용 전환·카메라 무브 플러그인입니다. 효과는 121개, 계산 코어는 Rust로 만들었습니다. 프리셋을 누르면 컷 지점에 효과가 들어가고, 전환 중에도 앞뒤 장면이 계속 재생됩니다.
 
-After Effects용 전환 및 카메라 무브 플러그인입니다. Rust 코어로 121가지 효과를 처리합니다. 프리셋을 선택하면 컷 지점에 효과가 적용되고, 전환 중에도 두 장면이 계속 재생됩니다.
+<p><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-dove-ko-dark.svg"><img height="40" src="images/go-dove-ko-light.svg" alt="한 조각 떼어 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html">효과 살펴보기</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust">소스 코드</a></p>
+<br><a id="ninegates"></a>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/pan-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/pan-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/pan-light.avif"><img src="readme/pan-light.webp" width="90%" alt="샴페인색 리본 너머로 After Effects에서 렌더링한 효과 미리 보기가 나타납니다"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/gates-lake-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/gates-lake-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/gates-lake-s-light.avif"><source media="(max-width: 600px)" srcset="images/gates-lake-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/gates-lake-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/gates-lake-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/gates-lake-light.avif"><img width="100%" src="images/gates-lake-light.webp" alt="금속 호숫가에 선 창. 카메라가 불 켜진 방을 하나씩 지나며 짙은 파랑에서 주황으로, 끝의 흰빛으로 나아갑니다"></picture></a></p>
 
-<a id="ninegates"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/gates-ko-dark.svg"><img width="846" src="images/gates-ko-light.svg" alt="NineGates · 아홉 개의 문, 실사 MV 한 편"></picture></h3>
 
-<h2><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html">NineGates</a></h2>
+Tela에서 돌아가는 실사 MV 워크플로이고, 단계마다 당신의 승인을 기다립니다. 9.0부터는 평소처럼 말하면 되고, 기록할 때마다 다시 읽어 줍니다.
 
-Tela에서 구동하는 실사 뮤직비디오 워크플로로, 단계마다 당신의 승인을 기다립니다. 9.0부터는 평소처럼 말하면 되고, 기록할 때마다 다시 읽어 줍니다. RTX 5080에서 4.46초 분량의 장면을 202초 만에 마스터로 제작했습니다(7.1에서 측정, 9.0은 엔진과 모델이 같습니다).
+RTX 5080에서 4.46초 컷을 202초 만에 마스터로 뽑았습니다(7.1에서 측정, 9.0은 엔진과 모델이 같습니다).
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html">워크플로 살펴보기</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela">소스 코드</a></p>
+<p><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-gates-ko-dark.svg"><img height="40" src="images/go-gates-ko-light.svg" alt="아홉 개의 문 지나가기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html"><picture><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/gates.avif"><img src="readme/gates.webp" width="90%" alt="카메라가 불 켜진 방 아홉 개를 지나 짙은 파랑에서 따뜻한 흰색으로, 끝에 선 마이크를 향해 갑니다"></picture></a></p>
+<br><a id="suno-producer"></a>
 
-<a id="suno-producer"></a>
+<p align="center"><a href="https://j0912hq7-labs.github.io/suno-producer/ko.html"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/suno-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/suno-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/suno-s-light.avif"><source media="(max-width: 600px)" srcset="images/suno-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/suno-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/suno-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/suno-light.avif"><img width="100%" src="images/suno-light.webp" alt="금속 호숫가에 선 창. 프롬프트로 짠 음반이 낱말로 흩어지고, 선화가 되었다가 금속으로 바뀝니다"></picture></a></p>
 
-<h2><a href="https://j0912hq7-labs.github.io/suno-producer/ko.html">suno-producer</a></h2>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/suno-ko-dark.svg"><img width="846" src="images/suno-ko-light.svg" alt="suno-producer · 몇 초면 나오는 발매급 음악"></picture></h3>
 
-Claude Code에서 사용하는 작곡 스킬입니다. 곡을 기획하고 가사와 프롬프트를 작성해 Suno로 생성한 뒤, 내 컴퓨터에서 믹싱과 마스터링을 진행합니다. 최근에 추가한 로컬 후반 작업에 대한 의견을 환영합니다.
+노래를 만드는 Claude Code 스킬입니다. 기획, 가사, 프롬프트를 쓰고 Suno에 맡긴 뒤, 내 컴퓨터에서 스템 분리, 음정 보정, 믹싱, 마스터링까지 합니다.
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/suno-producer/ko.html">곡 제작 과정 보기</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/suno-producer">소스 코드</a></p>
+후반 작업을 통째로 바꿔 스템은 더 깨끗하고 채보는 더 정확해졌습니다. 아직 다듬는 중이니 함께 만들어 가면 좋겠습니다.
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/suno-producer/ko.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/record-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/record-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/record-light.avif"><img src="readme/record-light.webp" width="90%" alt="회전하는 금속 음반이 녹았다가 다시 음반으로 굳습니다"></picture></a></p>
+<p><a href="https://j0912hq7-labs.github.io/suno-producer/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-suno-ko-dark.svg"><img height="40" src="images/go-suno-ko-light.svg" alt="노래 만드는 과정 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/suno-producer"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a></p>
 
-<a id="contact"></a>
+<br><a id="contact"></a>
 
-## 연락
+<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html#contact"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/card-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/card-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/card-s-light.avif"><source media="(max-width: 600px)" srcset="images/card-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/card-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/card-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/card-light.avif"><img width="100%" src="images/card-light.webp" alt="금속 호숫가에 선 WeChat QR 코드"></picture></a></p>
 
-시스템, 편집, 인터페이스, 음악 이야기를 환영합니다. WeChat은 <b>IXX7oqIZ</b>입니다. 친구 추가 시 GitHub에서 왔다고 적어 주세요. 한국어, 중국어, 영어 모두 가능합니다.
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/hello-ko-dark.svg"><img width="846" src="images/hello-ko-light.svg" alt="WeChat · 편하게 말 걸어 주세요"></picture></h3>
 
-<p align="center"><img src="readme/qr.png" width="150" alt="WeChat QR 코드"></p>
+시스템, 편집, 인터페이스, 음악 모두 좋습니다. WeChat <b>IXX7oqIZ</b>를 추가할 때 GitHub에서 왔다고 적어 주세요. 한국어, 중국어, 영어 다 됩니다.
 
-<details>
-<summary>애니메이션 및 녹화 화면 설명</summary>
-<br>
-<p>워드마크, 초콜릿, 아홉 개의 방, 음반은 이 페이지를 위한 3D 애니메이션입니다. 초콜릿 위의 효과 미리 보기는 AE 2027에서 플러그인으로 렌더링했습니다. 금속 창틀 안에서 재생되는 화면은 실제 SV09 가상 머신 녹화입니다. Suno 생성과 로컬 후반 작업 시간은 별도입니다.</p>
-<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/name-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/name-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/name-light.avif"><img src="readme/name-light.webp" width="90%" alt="액체 금속이 j0912hq7 워드마크로 변하는 원본 애니메이션"></picture></a></p>
-</details>
+<br><p><sub>페이지의 금속, 초콜릿, 아홉 개의 방, 음반은 페이지를 위해 만든 3D 애니메이션이며, 플러그인의 효과도 워크플로로 찍은 화면도 아닙니다. 초콜릿 조각 위의 작은 그림은 AE 2027에서 플러그인으로 렌더링했습니다. 데스크톱 창 안은 SV09 데스크톱을 실제로 녹화한 화면입니다. ‘몇 초’는 Suno가 생성하는 단계를 말하며 로컬 후반 작업은 따로 걸립니다.</sub></p>

@@ -1,74 +1,65 @@
-# j0912hq7
+<h3 align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/lake-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-light.avif"><source media="(max-width: 600px)" srcset="images/lake-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/lake-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/lake-light.avif"><img width="100%" src="images/lake-light.webp" alt="j0912hq7 的名字从一片金属湖里立起来，对岸亮着四扇窗：RustWindows11、Dove、NineGates、suno-producer"></picture></a></h3>
 
-[![j0912hq7 的银色金属签名](docs/media/name.webp)](https://j0912hq7-labs.github.io/j0912hq7-Labs/)
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/hi-zh-dark.svg"><img width="846" src="images/hi-zh-light.svg" alt="你好 · 写桌面工具，也做影像"></picture></h3>
 
-我是在韩国生活的中国开发者。我用 Rust 做桌面和系统工具，也做 After Effects 插件、真人 MV 工作流和写歌工具。
+我是在韩国生活的中国开发者。我用 Rust 写 Windows 桌面和剪辑插件，也做真人 MV 工作流和写歌工具。
 
-[个人网站](https://j0912hq7-labs.github.io/j0912hq7-Labs/) · **[体验网页桌面](https://j0912hq7-labs.github.io/RustWindows11/#desktop)** · [联系](#contact)　|　**中文** · [English](README.en.md) · [한국어](README.ko.md)
+<p><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-launch-zh-dark.svg"><img height="40" src="images/go-launch-zh-light.svg" alt="打开网页桌面"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-site-zh-dark.svg"><img height="40" src="images/go-site-zh-light.svg" alt="个人官网"></picture></a></p>
 
-[RustWindows11](#rustwindows11) · [Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-zh-on-dark.svg"><img height="30" src="images/lang-zh-on-light.svg" alt="中文"></picture>&nbsp;<a href="README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-en-off-dark.svg"><img height="30" src="images/lang-en-off-light.svg" alt="English"></picture></a>&nbsp;<a href="README.ko.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-ko-off-dark.svg"><img height="30" src="images/lang-ko-off-light.svg" alt="한국어"></picture></a></p>
 
-<a id="rustwindows11"></a>
+<br><a id="rustwindows11"></a>
 
-<h2><a href="https://j0912hq7-labs.github.io/RustWindows11/">RustWindows11</a></h2>
+<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/windows-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/windows-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/windows-s-light.avif"><source media="(max-width: 600px)" srcset="images/windows-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/windows-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/windows-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/windows-light.avif"><img width="100%" src="images/windows-light.webp" alt="金属湖边的一扇窗，里面是 SV09 桌面的实拍：开始菜单打开，正在搜索画图"></picture></a></p>
 
-RustWindows11 将 Windows Server 预览版转为桌面系统，使用 Rust 实现的 Arke 和 Argus 接管开始菜单、任务栏、文件管理器和任务管理器。内核、驱动和系统设置仍沿用 Windows。
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/windows-zh-dark.svg"><img width="846" src="images/windows-zh-light.svg" alt="RustWindows11 · 用 Rust 重写 Windows 桌面"></picture></h3>
 
-在浏览器里打开开始菜单和任务栏。先在宽屏上打开两个窗口，再按住 <kbd>Alt</kbd> 按 <kbd>Q</kbd>，松开 <kbd>Alt</kbd> 切过去，或把窗口拖到屏幕边缘分屏。快拉、慢拉和转向会改变金属回流的样子。文件操作只影响网页里的演示文件。
+把 Windows Server 预览版转成桌面系统。用 Rust 写的 Arke 接管开始菜单、任务栏和文件管理，Argus 接管任务管理器；内核、驱动和系统设置仍沿用 Windows。
 
-我把八个常用程序放进了开始菜单。可以先打开 Arke 和 Argus，再试记事本、Windows PowerShell、命令提示符、事件查看器、画图和截图工具。右键点击开始菜单里的应用可以固定到任务栏，右键点击桌面空白处可以新建文件夹。
+在浏览器里就能试。打开两个窗口，按住 <kbd>Alt</kbd> 按 <kbd>Q</kbd> 切换，或者把窗口拖到屏幕边缘分屏；拖得快慢不同，金属壁纸流回来的样子也不同。文件操作只影响网页里的演示文件。
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/">项目官网</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11">源码</a></p>
+<p><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-windows-zh-dark.svg"><img height="40" src="images/go-windows-zh-light.svg" alt="打开网页桌面"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/RustWindows11/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-home-zh-dark.svg"><img height="40" src="images/go-home-zh-light.svg" alt="项目官网"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/RustWindows11"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop"><img src="https://raw.githubusercontent.com/j0912hq7-Labs/RustWindows11/main/docs/readme/sv09-motion.webp" width="846" alt="SV09 网页桌面中打开了任务切换界面，叠在窗口和液态金属壁纸上"></a><br><sub><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop">SV09 网页桌面实录 · 点击进入体验</a></sub></p>
+<br><a id="dove"></a>
 
-<details>
-<summary>展开查看 SV09 虚拟机实录</summary>
-<br>
-<p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/window-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/window-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/window-light.avif"><img src="readme/window-light.webp" width="90%" alt="金属窗框内播放原版 SV09 桌面实录，开始菜单在屏幕左下方展开"></picture></a></p>
-</details>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/dove-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/dove-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/dove-s-light.avif"><source media="(max-width: 600px)" srcset="images/dove-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/dove-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/dove-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/dove-light.avif"><img width="100%" src="images/dove-light.webp" alt="金属湖边的一扇窗，香槟色丝带扫过一整板巧克力，小块上亮出插件的效果画面"></picture></a></p>
 
-<a id="dove"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/dove-zh-dark.svg"><img width="846" src="images/dove-zh-light.svg" alt="Dove · 切点，化开了"></picture></h3>
 
-<h2><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/">Dove</a></h2>
+After Effects 的转场和运镜插件，121 个效果，计算核心用 Rust 写。点一张预设，效果就落在切点上，转场时前后两个镜头都继续播放。
 
-After Effects 的转场与运镜插件，内含 121 个效果，计算核心用 Rust 实现。点选预设即可将效果放在切点上，转场期间前后两个镜头继续播放。
+<p><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-dove-zh-dark.svg"><img height="40" src="images/go-dove-zh-light.svg" alt="掰一块看看"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/">查看效果</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust">源码</a></p>
+<br><a id="ninegates"></a>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/pan-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/pan-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/pan-light.avif"><img src="readme/pan-light.webp" width="90%" alt="香槟色丝带扫过巧克力板，小块上亮起在 After Effects 中渲染的效果画面"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/gates-lake-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/gates-lake-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/gates-lake-s-light.avif"><source media="(max-width: 600px)" srcset="images/gates-lake-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/gates-lake-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/gates-lake-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/gates-lake-light.avif"><img width="100%" src="images/gates-lake-light.webp" alt="金属湖边的一扇窗，镜头穿过一间间亮着灯的房间，从深蓝走向橙红，尽头是白光"></picture></a></p>
 
-<a id="ninegates"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/gates-zh-dark.svg"><img width="846" src="images/gates-zh-light.svg" alt="NineGates · 九道门，一支真人 MV"></picture></h3>
 
-<h2><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/">NineGates</a></h2>
+跑在 Tela 上的真人 MV 工作流，每一步都等你点头。9.0 起，你可以照平常那样跟它说话，它每记一笔都念给你听。
 
-基于 Tela 的真人 MV 工作流，每一步都等你点头。9.0 起，你可以照平常那样跟它说话，它每记一笔都念给你听。实测在 RTX 5080 上，4.46 秒镜头用 202 秒生成母版（7.1 时测的，9.0 没有换引擎和模型）。
+实测在 RTX 5080 上，4.46 秒的镜头用 202 秒出母版（7.1 时测的，9.0 没有换引擎和模型）。
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/">查看工作流</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela">源码</a></p>
+<p><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-gates-zh-dark.svg"><img height="40" src="images/go-gates-zh-light.svg" alt="走进九道门"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a></p>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/"><picture><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/gates.avif"><img src="readme/gates.webp" width="90%" alt="镜头穿过九间依次亮起的房间，从深蓝走到暖白，尽头立着一支麦克风"></picture></a></p>
+<br><a id="suno-producer"></a>
 
-<a id="suno-producer"></a>
+<p align="center"><a href="https://j0912hq7-labs.github.io/suno-producer/"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/suno-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/suno-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/suno-s-light.avif"><source media="(max-width: 600px)" srcset="images/suno-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/suno-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/suno-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/suno-light.avif"><img width="100%" src="images/suno-light.webp" alt="金属湖边的一扇窗，提示词排成一张唱片，散成一格格的词，再画成线稿，最后变成金属"></picture></a></p>
 
-<h2><a href="https://j0912hq7-labs.github.io/suno-producer/">suno-producer</a></h2>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/suno-zh-dark.svg"><img width="846" src="images/suno-zh-light.svg" alt="suno-producer · 几秒生成发行级的音乐"></picture></h3>
 
-为 Claude Code 制作的歌曲创作技能。写制作方案、歌词和提示词，交给 Suno 生成，再在本机混音和做母带。本地后期刚加入，欢迎一起打磨。
+Claude Code 的做歌 skill。先写方案、歌词和提示词，交给 Suno 生成，再在你自己的电脑上拆轨、修音、混音、做母带。
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/suno-producer/">查看制作流程</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/suno-producer">源码</a></p>
+后期刚整套换新，拆得更干净，扒谱更准。还在打磨，希望和大家一起完善。
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/suno-producer/"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/record-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/record-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/record-light.avif"><img src="readme/record-light.webp" width="90%" alt="金属唱片转动，化开后又凝回唱片"></picture></a></p>
+<p><a href="https://j0912hq7-labs.github.io/suno-producer/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-suno-zh-dark.svg"><img height="40" src="images/go-suno-zh-light.svg" alt="看它怎么做歌"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/suno-producer"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a></p>
 
-<a id="contact"></a>
+<br><a id="contact"></a>
 
-## 联系
+<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/#contact"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/card-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/card-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/card-s-light.avif"><source media="(max-width: 600px)" srcset="images/card-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/card-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/card-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/card-light.avif"><img width="100%" src="images/card-light.webp" alt="立在金属湖边的微信二维码"></picture></a></p>
 
-欢迎聊系统、剪辑、界面和音乐。微信 <b>IXX7oqIZ</b>，添加时请注明来自 GitHub。中文、英文、韩文都可以。
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/hello-zh-dark.svg"><img width="846" src="images/hello-zh-light.svg" alt="微信 · 来聊聊"></picture></h3>
 
-<p align="center"><img src="readme/qr.png" width="150" alt="微信二维码"></p>
+系统、剪辑、界面、音乐，都可以聊。加微信 <b>IXX7oqIZ</b> 时说一声从 GitHub 来的。中文、英文、韩文都行。
 
-<details>
-<summary>动画与实录说明</summary>
-<br>
-<p>金属字标、巧克力、九间房和唱片是为页面制作的三维动画。巧克力块上的效果小图在 AE 2027 中用插件渲染。折叠区域中的金属窗框内是 SV09 虚拟机实录。Suno 生成和本地后期分别计时。</p>
-<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="readme/name-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="readme/name-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="readme/name-light.avif"><img src="readme/name-light.webp" width="90%" alt="液态金属形成 j0912hq7 字标的原始动画"></picture></a></p>
-</details>
+<br><p><sub>页面里的金属、巧克力、九间房和唱片是为页面做的三维动画，不是插件的效果，也不是工作流拍出的画面。巧克力块上的小图是插件在 AE 2027 里渲染的。桌面窗口里是 SV09 桌面的实拍。“几秒”指 Suno 生成那一步，本地后期另外计时。</sub></p>
