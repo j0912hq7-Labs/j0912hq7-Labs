@@ -1,12 +1,14 @@
-<h3 align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/lake-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-light.avif"><source media="(max-width: 600px)" srcset="images/lake-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/lake-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/lake-light.avif"><img width="100%" src="images/lake-light.webp" alt="j0912hq7 的名字从一片金属湖里立起来，对岸亮着四扇窗：RustWindows11、Dove、NineGates、suno-producer"></picture></a></h3>
+<h3 align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/lake-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-light.avif"><source media="(max-width: 600px)" srcset="images/lake-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/lake-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/lake-light.avif"><img width="100%" src="images/lake-light.webp" alt="湖面上有五扇窗，分别通往 RustWindows11、Dove、NineGates、suno-producer 和 PixelBlock MV。"></picture></a></h3>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/hi-zh-dark.svg"><img width="846" src="images/hi-zh-light.svg" alt="你好 · 写桌面工具，也做影像"></picture></h3>
 
-我是在韩国生活的中国开发者。我用 Rust 写 Windows 桌面和剪辑插件，也做真人 MV 工作流和写歌工具。
+我是在韩国生活的中国开发者。用 Rust 写 Windows 桌面和剪辑插件，也做音乐工具，拍真人和像素 MV。
 
 <p><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-launch-zh-dark.svg"><img height="40" src="images/go-launch-zh-light.svg" alt="打开网页桌面"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-site-zh-dark.svg"><img height="40" src="images/go-site-zh-light.svg" alt="个人官网"></picture></a></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-zh-on-dark.svg"><img height="30" src="images/lang-zh-on-light.svg" alt="中文"></picture>&nbsp;<a href="README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-en-off-dark.svg"><img height="30" src="images/lang-en-off-light.svg" alt="English"></picture></a>&nbsp;<a href="README.ko.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-ko-off-dark.svg"><img height="30" src="images/lang-ko-off-light.svg" alt="한국어"></picture></a></p>
+
+<p><b>作品导航</b> &nbsp; <a href="#rustwindows11">RustWindows11</a>&nbsp; · &nbsp;<a href="#dove">Dove</a>&nbsp; · &nbsp;<a href="#ninegates">NineGates</a>&nbsp; · &nbsp;<a href="#suno-producer">suno-producer</a>&nbsp; · &nbsp;<a href="#pixel">PixelBlock MV</a></p>
 
 <br><a id="rustwindows11"></a>
 
@@ -54,6 +56,16 @@ Claude Code 的做歌 skill。先写方案、歌词和提示词，交给 Suno �
 
 <p><a href="https://j0912hq7-labs.github.io/suno-producer/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-suno-zh-dark.svg"><img height="40" src="images/go-suno-zh-light.svg" alt="看它怎么做歌"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/suno-producer"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a></p>
 
+<br><a id="pixel"></a>
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/PixelBlock-MV/"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/pixel-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/pixel-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/pixel-s-light.avif"><source media="(max-width: 600px)" srcset="images/pixel-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/pixel-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/pixel-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/pixel-light.avif"><img width="100%" src="images/pixel-light.webp" alt="海边的灯塔从三维方块切换成像素画，守灯人提着灯走入近景"></picture></a></p>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/pixel-zh-dark.svg"><img width="846" src="images/pixel-zh-light.svg" alt="像素风方块MV · 一首歌， 两个世界"></picture></h3>
+
+远看，方块搭起整座灯塔。走近，守灯人举起一盏像素小灯。PixelBlock MV 让两种画风跟着同一条歌词时间轴切换，横竖屏各有自己的机位。
+
+<p><a href="https://j0912hq7-labs.github.io/PixelBlock-MV/#film"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-pixel-zh-dark.svg"><img height="40" src="images/go-pixel-zh-light.svg" alt="看 12 秒样片"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/PixelBlock-MV"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a></p>
+
 <br><a id="contact"></a>
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/#contact"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/card-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/card-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/card-s-light.avif"><source media="(max-width: 600px)" srcset="images/card-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/card-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/card-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/card-light.avif"><img width="100%" src="images/card-light.webp" alt="立在金属湖边的微信二维码"></picture></a></p>
@@ -62,4 +74,4 @@ Claude Code 的做歌 skill。先写方案、歌词和提示词，交给 Suno �
 
 系统、剪辑、界面、音乐，都可以聊。加微信 <b>IXX7oqIZ</b> 时说一声从 GitHub 来的。中文、英文、韩文都行。
 
-<br><p><sub>页面里的金属、巧克力、九间房和唱片是为页面做的三维动画，不是插件的效果，也不是工作流拍出的画面。巧克力块上的小图是插件在 AE 2027 里渲染的。桌面窗口里是 SV09 桌面的实拍。“几秒”指 Suno 生成那一步，本地后期另外计时。</sub></p>
+<br><p><sub>灯塔一段由 PixelBlock MV 的示例工程在本机渲染。 页面里的金属、巧克力、九间房和唱片是为页面做的三维动画，不是插件的效果，也不是工作流拍出的画面。巧克力块上的小图是插件在 AE 2027 里渲染的。桌面窗口里是 SV09 桌面的实拍。“几秒”指 Suno 生成那一步，本地后期另外计时。</sub></p>

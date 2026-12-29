@@ -1,12 +1,14 @@
-<h3 align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/lake-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-light.avif"><source media="(max-width: 600px)" srcset="images/lake-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/lake-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/lake-light.avif"><img width="100%" src="images/lake-light.webp" alt="액체 금속 호수에서 j0912hq7이라는 이름이 솟아오르고, 건너편 물가에 RustWindows11, Dove, NineGates, suno-producer 네 개의 창이 켜져 있습니다"></picture></a></h3>
+<h3 align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/lake-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-light.avif"><source media="(max-width: 600px)" srcset="images/lake-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/lake-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/lake-light.avif"><img width="100%" src="images/lake-light.webp" alt="금속 호수 위의 창 다섯 개가 RustWindows11, Dove, NineGates, suno-producer, PixelBlock MV로 이어집니다."></picture></a></h3>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/hi-ko-dark.svg"><img width="846" src="images/hi-ko-light.svg" alt="안녕하세요 · 데스크톱 도구와 움직이는 영상"></picture></h3>
 
-한국에 사는 중국인 개발자입니다. Rust로 Windows 데스크톱과 편집 플러그인을 만들고, 실사 MV 워크플로와 작곡 스킬도 만들고 있습니다.
+한국에 사는 중국인 개발자입니다. Rust로 Windows 데스크톱과 편집 플러그인을 만듭니다. 작곡 도구를 만들고 실사와 픽셀 아트로 뮤직비디오도 제작합니다.
 
 <p><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-launch-ko-dark.svg"><img height="40" src="images/go-launch-ko-light.svg" alt="웹 데스크톱 열기"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-site-ko-dark.svg"><img height="40" src="images/go-site-ko-light.svg" alt="개인 사이트"></picture></a></p>
 
 <p><a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-zh-off-dark.svg"><img height="30" src="images/lang-zh-off-light.svg" alt="中文"></picture></a>&nbsp;<a href="README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-en-off-dark.svg"><img height="30" src="images/lang-en-off-light.svg" alt="English"></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-ko-on-dark.svg"><img height="30" src="images/lang-ko-on-light.svg" alt="한국어"></picture></p>
+
+<p><b>프로젝트</b> &nbsp; <a href="#rustwindows11">RustWindows11</a>&nbsp; · &nbsp;<a href="#dove">Dove</a>&nbsp; · &nbsp;<a href="#ninegates">NineGates</a>&nbsp; · &nbsp;<a href="#suno-producer">suno-producer</a>&nbsp; · &nbsp;<a href="#pixel">PixelBlock MV</a></p>
 
 <br><a id="rustwindows11"></a>
 
@@ -54,6 +56,16 @@ RTX 5080에서 4.46초 컷을 202초 만에 마스터로 뽑았습니다(7.1에�
 
 <p><a href="https://j0912hq7-labs.github.io/suno-producer/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-suno-ko-dark.svg"><img height="40" src="images/go-suno-ko-light.svg" alt="노래 만드는 과정 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/suno-producer"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a></p>
 
+<br><a id="pixel"></a>
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/PixelBlock-MV/ko.html"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/pixel-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/pixel-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/pixel-s-light.avif"><source media="(max-width: 600px)" srcset="images/pixel-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/pixel-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/pixel-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/pixel-light.avif"><img width="100%" src="images/pixel-light.webp" alt="블록으로 쌓은 등대가 픽셀 아트로 바뀌고 등대지기가 등불을 듭니다."></picture></a></p>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/pixel-ko-dark.svg"><img width="846" src="images/pixel-ko-light.svg" alt="PixelBlock MV · 노래 한 곡, 두 개의 세계"></picture></h3>
+
+멀리서는 블록으로 쌓은 등대가 보이고, 가까이 다가가면 픽셀로 그린 등대지기가 등불을 듭니다. 하나의 가사 타임라인에 맞춰 두 세계를 오가며 가로와 세로 화면의 구도를 따로 잡습니다.
+
+<p><a href="https://j0912hq7-labs.github.io/PixelBlock-MV/ko.html#film"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-pixel-ko-dark.svg"><img height="40" src="images/go-pixel-ko-light.svg" alt="12초 영상 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/PixelBlock-MV"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a></p>
+
 <br><a id="contact"></a>
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html#contact"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/card-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/card-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/card-s-light.avif"><source media="(max-width: 600px)" srcset="images/card-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/card-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/card-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/card-light.avif"><img width="100%" src="images/card-light.webp" alt="금속 호숫가에 선 WeChat QR 코드"></picture></a></p>
@@ -62,4 +74,4 @@ RTX 5080에서 4.46초 컷을 202초 만에 마스터로 뽑았습니다(7.1에�
 
 시스템, 편집, 인터페이스, 음악 모두 좋습니다. WeChat <b>IXX7oqIZ</b>를 추가할 때 GitHub에서 왔다고 적어 주세요. 한국어, 중국어, 영어 다 됩니다.
 
-<br><p><sub>페이지의 금속, 초콜릿, 아홉 개의 방, 음반은 페이지를 위해 만든 3D 애니메이션이며, 플러그인의 효과도 워크플로로 찍은 화면도 아닙니다. 초콜릿 조각 위의 작은 그림은 AE 2027에서 플러그인으로 렌더링했습니다. 데스크톱 창 안은 SV09 데스크톱을 실제로 녹화한 화면입니다. ‘몇 초’는 Suno가 생성하는 단계를 말하며 로컬 후반 작업은 따로 걸립니다.</sub></p>
+<br><p><sub>등대 장면은 PixelBlock MV 예제 프로젝트를 로컬에서 렌더링한 영상입니다. 페이지의 금속, 초콜릿, 아홉 개의 방, 음반은 페이지를 위해 만든 3D 애니메이션이며, 플러그인의 효과도 워크플로로 찍은 화면도 아닙니다. 초콜릿 조각 위의 작은 그림은 AE 2027에서 플러그인으로 렌더링했습니다. 데스크톱 창 안은 SV09 데스크톱을 실제로 녹화한 화면입니다. ‘몇 초’는 Suno가 생성하는 단계를 말하며 로컬 후반 작업은 따로 걸립니다.</sub></p>
