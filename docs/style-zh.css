@@ -22,7 +22,7 @@ p{text-wrap:pretty}a{color:inherit;text-decoration:none}button{font:inherit;colo
 .nav button{width:44px;height:44px;margin-right:-15px;display:grid;place-items:center}.nav svg{width:13px;height:13px;fill:currentColor}.nav .pl,.paused .nav .pa{display:none}.paused .nav .pl{display:block}
 
 .btn{display:inline-flex;align-items:center;min-height:3.15em;padding:0 1.75em;border-radius:99px;font-weight:700;color:#0b0d10;background:linear-gradient(180deg,#fff,#d3d9e0 56%,#eef1f5);transition:transform .5s var(--ease),filter .3s;white-space:nowrap}.btn:hover{filter:brightness(1.08)}
-.btn.two{position:relative;color:var(--ink);background:none;padding:0 3px;margin:0 7px 0 0;font-weight:400}.btn.two::after{content:"";position:absolute;inset:auto 3px 11px;height:1.5px;background:var(--hot);transform-origin:left;transition:transform .5s var(--ease)}.btn.two:hover::after{transform:scaleX(.35)}
+.btn.two{position:relative;color:var(--ink);background:none;padding:0 3px;margin:0 7px 0 -3px;font-weight:400}.btn.two::after{content:"";position:absolute;inset:auto 3px 11px;height:1.5px;background:var(--hot);transform-origin:left;transition:transform .5s var(--ease)}.btn.two:hover::after{transform:scaleX(.35)}
 .go{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:clamp(20px,3.6vh,40px)}
 
 /* every stop is one screen. The pictures sit where the lake will put its windows, so the page is whole without the lake */
