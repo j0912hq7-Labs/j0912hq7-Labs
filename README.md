@@ -20,7 +20,7 @@
 
 在浏览器里就能试。打开两个窗口，按住 <kbd>Alt</kbd> 按 <kbd>Q</kbd> 切换，或者把窗口拖到屏幕边缘分屏；拖得快慢不同，金属壁纸流回来的样子也不同。文件操作只影响网页里的演示文件。
 
-<p><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-windows-zh-dark.svg"><img height="40" src="images/go-windows-zh-light.svg" alt="打开网页桌面"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/RustWindows11/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-home-zh-dark.svg"><img height="40" src="images/go-home-zh-light.svg" alt="项目官网"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/RustWindows11"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a></p>
+<p><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-windows-zh-dark.svg"><img height="40" src="images/go-windows-zh-light.svg" alt="打开网页桌面"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/RustWindows11/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-home-zh-dark.svg"><img height="40" src="images/go-home-zh-light.svg" alt="项目官网"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/RustWindows11"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" title="RustWindows11 · MIT 仅适用于我的原创部分">MIT 仅适用于我的原创部分</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" title="RustWindows11 · 第三方内容沿用原许可">第三方内容沿用原许可</a></sub></p>
 
 <br><a id="dove"></a>
 
@@ -30,7 +30,7 @@
 
 After Effects 的转场和运镜插件，121 个效果，计算核心用 Rust 写。点一张预设，效果就落在切点上，转场时前后两个镜头都继续播放。
 
-<p><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-dove-zh-dark.svg"><img height="40" src="images/go-dove-zh-light.svg" alt="掰一块看看"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a></p>
+<p><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-dove-zh-dark.svg"><img height="40" src="images/go-dove-zh-light.svg" alt="掰一块看看"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust/blob/main/LICENSE" title="Dove · MIT 仅适用于我的原创部分">MIT 仅适用于我的原创部分</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust/blob/main/NOTICE.md" title="Dove · 第三方内容沿用原许可">第三方内容沿用原许可</a></sub></p>
 
 <br><a id="ninegates"></a>
 
@@ -42,7 +42,7 @@ After Effects 的转场和运镜插件，121 个效果，计算核心用 Rust �
 
 实测在 RTX 5080 上，4.46 秒的镜头用 202 秒出母版（7.1 时测的，9.0 没有换引擎和模型）。
 
-<p><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-gates-zh-dark.svg"><img height="40" src="images/go-gates-zh-light.svg" alt="走进九道门"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a></p>
+<p><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-gates-zh-dark.svg"><img height="40" src="images/go-gates-zh-light.svg" alt="走进九道门"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela/blob/main/LICENSE" title="NineGates · MIT 仅适用于我的原创部分">MIT 仅适用于我的原创部分</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela/blob/main/NOTICE.md" title="NineGates · 第三方内容沿用原许可">第三方内容沿用原许可</a></sub></p>
 
 <br><a id="suno-producer"></a>
 
@@ -54,7 +54,7 @@ Claude Code 的做歌 skill。先写方案、歌词和提示词，交给 Suno �
 
 后期刚整套换新，拆得更干净，扒谱更准。还在打磨，希望和大家一起完善。
 
-<p><a href="https://j0912hq7-labs.github.io/suno-producer/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-suno-zh-dark.svg"><img height="40" src="images/go-suno-zh-light.svg" alt="看它怎么做歌"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/suno-producer"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a></p>
+<p><a href="https://j0912hq7-labs.github.io/suno-producer/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-suno-zh-dark.svg"><img height="40" src="images/go-suno-zh-light.svg" alt="看它怎么做歌"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/suno-producer"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/suno-producer/blob/main/LICENSE" title="suno-producer · MIT 仅适用于我的原创部分">MIT 仅适用于我的原创部分</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/suno-producer/blob/main/NOTICE.md" title="suno-producer · 第三方内容沿用原许可">第三方内容沿用原许可</a></sub></p>
 
 <br><a id="pixel"></a>
 
@@ -64,7 +64,7 @@ Claude Code 的做歌 skill。先写方案、歌词和提示词，交给 Suno �
 
 远看，方块搭起整座灯塔。走近，守灯人举起一盏像素小灯。PixelBlock MV 让两种画风跟着同一条歌词时间轴切换，横竖屏各有自己的机位。
 
-<p><a href="https://j0912hq7-labs.github.io/PixelBlock-MV/#film"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-pixel-zh-dark.svg"><img height="40" src="images/go-pixel-zh-light.svg" alt="看 12 秒样片"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/PixelBlock-MV"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a></p>
+<p><a href="https://j0912hq7-labs.github.io/PixelBlock-MV/#film"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-pixel-zh-dark.svg"><img height="40" src="images/go-pixel-zh-light.svg" alt="看 12 秒样片"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/PixelBlock-MV"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/PixelBlock-MV/blob/main/LICENSE" title="PixelBlock MV · MIT 仅适用于我的原创部分">MIT 仅适用于我的原创部分</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/PixelBlock-MV/blob/main/NOTICE.md" title="PixelBlock MV · 第三方内容沿用原许可">第三方内容沿用原许可</a></sub></p>
 
 <br><a id="contact"></a>
 

@@ -20,7 +20,7 @@ Windows Server 프리뷰를 데스크톱 시스템으로 바꿉니다. Rust로 �
 
 브라우저에서 바로 써 볼 수 있습니다. 창 두 개를 열고 <kbd>Alt</kbd>를 누른 채 <kbd>Q</kbd>를 눌러 전환하거나, 창을 화면 끝으로 끌어 분할해 보세요. 끄는 속도에 따라 금속 배경이 돌아오는 모습도 달라집니다. 파일 조작은 웹 데모 안에서만 적용됩니다.
 
-<p><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-windows-ko-dark.svg"><img height="40" src="images/go-windows-ko-light.svg" alt="웹 데스크톱 열기"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-home-ko-dark.svg"><img height="40" src="images/go-home-ko-light.svg" alt="프로젝트 사이트"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/RustWindows11"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a></p>
+<p><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-windows-ko-dark.svg"><img height="40" src="images/go-windows-ko-light.svg" alt="웹 데스크톱 열기"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-home-ko-dark.svg"><img height="40" src="images/go-home-ko-light.svg" alt="프로젝트 사이트"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/RustWindows11"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" title="RustWindows11 · 제가 직접 만든 부분에만 MIT가 적용됩니다">제가 직접 만든 부분에만 MIT가 적용됩니다</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" title="RustWindows11 · 제3자 자료는 기존 라이선스를 따릅니다">제3자 자료는 기존 라이선스를 따릅니다</a></sub></p>
 
 <br><a id="dove"></a>
 
@@ -30,7 +30,7 @@ Windows Server 프리뷰를 데스크톱 시스템으로 바꿉니다. Rust로 �
 
 After Effects용 전환·카메라 무브 플러그인입니다. 효과는 121개, 계산 코어는 Rust로 만들었습니다. 프리셋을 누르면 컷 지점에 효과가 들어가고, 전환 중에도 앞뒤 장면이 계속 재생됩니다.
 
-<p><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-dove-ko-dark.svg"><img height="40" src="images/go-dove-ko-light.svg" alt="한 조각 떼어 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a></p>
+<p><a href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-dove-ko-dark.svg"><img height="40" src="images/go-dove-ko-light.svg" alt="한 조각 떼어 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust/blob/main/LICENSE" title="Dove · 제가 직접 만든 부분에만 MIT가 적용됩니다">제가 직접 만든 부분에만 MIT가 적용됩니다</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust/blob/main/NOTICE.md" title="Dove · 제3자 자료는 기존 라이선스를 따릅니다">제3자 자료는 기존 라이선스를 따릅니다</a></sub></p>
 
 <br><a id="ninegates"></a>
 
@@ -42,7 +42,7 @@ Tela에서 돌아가는 실사 MV 워크플로이고, 단계마다 당신의 승
 
 RTX 5080에서 4.46초 컷을 202초 만에 마스터로 뽑았습니다(7.1에서 측정, 9.0은 엔진과 모델이 같습니다).
 
-<p><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-gates-ko-dark.svg"><img height="40" src="images/go-gates-ko-light.svg" alt="아홉 개의 문 지나가기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a></p>
+<p><a href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-gates-ko-dark.svg"><img height="40" src="images/go-gates-ko-light.svg" alt="아홉 개의 문 지나가기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela/blob/main/LICENSE" title="NineGates · 제가 직접 만든 부분에만 MIT가 적용됩니다">제가 직접 만든 부분에만 MIT가 적용됩니다</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela/blob/main/NOTICE.md" title="NineGates · 제3자 자료는 기존 라이선스를 따릅니다">제3자 자료는 기존 라이선스를 따릅니다</a></sub></p>
 
 <br><a id="suno-producer"></a>
 
@@ -54,7 +54,7 @@ RTX 5080에서 4.46초 컷을 202초 만에 마스터로 뽑았습니다(7.1에�
 
 후반 작업을 통째로 바꿔 스템은 더 깨끗하고 채보는 더 정확해졌습니다. 아직 다듬는 중이니 함께 만들어 가면 좋겠습니다.
 
-<p><a href="https://j0912hq7-labs.github.io/suno-producer/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-suno-ko-dark.svg"><img height="40" src="images/go-suno-ko-light.svg" alt="노래 만드는 과정 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/suno-producer"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a></p>
+<p><a href="https://j0912hq7-labs.github.io/suno-producer/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-suno-ko-dark.svg"><img height="40" src="images/go-suno-ko-light.svg" alt="노래 만드는 과정 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/suno-producer"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/suno-producer/blob/main/LICENSE" title="suno-producer · 제가 직접 만든 부분에만 MIT가 적용됩니다">제가 직접 만든 부분에만 MIT가 적용됩니다</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/suno-producer/blob/main/NOTICE.md" title="suno-producer · 제3자 자료는 기존 라이선스를 따릅니다">제3자 자료는 기존 라이선스를 따릅니다</a></sub></p>
 
 <br><a id="pixel"></a>
 
@@ -64,7 +64,7 @@ RTX 5080에서 4.46초 컷을 202초 만에 마스터로 뽑았습니다(7.1에�
 
 멀리서는 블록으로 쌓은 등대가 보이고, 가까이 다가가면 픽셀로 그린 등대지기가 등불을 듭니다. 하나의 가사 타임라인에 맞춰 두 세계를 오가며 가로와 세로 화면의 구도를 따로 잡습니다.
 
-<p><a href="https://j0912hq7-labs.github.io/PixelBlock-MV/ko.html#film"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-pixel-ko-dark.svg"><img height="40" src="images/go-pixel-ko-light.svg" alt="12초 영상 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/PixelBlock-MV"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a></p>
+<p><a href="https://j0912hq7-labs.github.io/PixelBlock-MV/ko.html#film"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-pixel-ko-dark.svg"><img height="40" src="images/go-pixel-ko-light.svg" alt="12초 영상 보기"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/PixelBlock-MV"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/PixelBlock-MV/blob/main/LICENSE" title="PixelBlock MV · 제가 직접 만든 부분에만 MIT가 적용됩니다">제가 직접 만든 부분에만 MIT가 적용됩니다</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/PixelBlock-MV/blob/main/NOTICE.md" title="PixelBlock MV · 제3자 자료는 기존 라이선스를 따릅니다">제3자 자료는 기존 라이선스를 따릅니다</a></sub></p>
 
 <br><a id="contact"></a>
 
