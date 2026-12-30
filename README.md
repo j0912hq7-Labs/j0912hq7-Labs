@@ -1,38 +1,41 @@
-<h3 align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/lake-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-light.avif"><source media="(max-width: 600px)" srcset="images/lake-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/lake-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/lake-light.avif"><img width="100%" src="images/lake-light.webp" alt="湖面上有五扇窗，分别通往 RustWindows11、Dove、NineGates、suno-producer 和 PixelBlock MV。"></picture></a></h3>
+<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><img width="100%" src="images/studio-profile-zh.webp" alt="j0912hq7 Labs · 我写代码，也做影像。"></a></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/hi-zh-dark.svg"><img width="846" src="images/hi-zh-light.svg" alt="你好 · 写桌面工具，也做影像"></picture></h3>
+[个人官网](https://j0912hq7-labs.github.io/j0912hq7-Labs/) · **中文** · [English](README.en.md) · [한국어](README.ko.md) · [金属湖展廊](https://j0912hq7-labs.github.io/j0912hq7-Labs/#gallery)
 
-我是在韩国生活的中国开发者。用 Rust 写 Windows 桌面和剪辑插件，也做音乐工具，拍真人和像素 MV。
+你好，我是 **j0912hq7**，一名在韩国生活的中国开发者。我给 Agent 定规则，用 Rust 重写 Windows 桌面组件，也为剪辑和音乐制作开发工具。
 
-<p><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-launch-zh-dark.svg"><img height="40" src="images/go-launch-zh-light.svg" alt="打开网页桌面"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-site-zh-dark.svg"><img height="40" src="images/go-site-zh-light.svg" alt="个人官网"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/"><img width="49%" src="images/studio-apex-zh.webp" alt="极限调度 Apex Dispatch"></a> <a href="https://j0912hq7-labs.github.io/RustWindows11/"><img width="49%" src="images/studio-rust-zh.webp" alt="RustWindows11"></a></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-zh-on-dark.svg"><img height="30" src="images/lang-zh-on-light.svg" alt="中文"></picture>&nbsp;<a href="README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-en-off-dark.svg"><img height="30" src="images/lang-en-off-light.svg" alt="English"></picture></a>&nbsp;<a href="README.ko.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-ko-off-dark.svg"><img height="30" src="images/lang-ko-off-light.svg" alt="한국어"></picture></a></p>
+<a id="apex-dispatch"></a>
 
-<p><b>作品导航</b> &nbsp; <a href="#apex-dispatch">Apex Dispatch</a>&nbsp; · &nbsp;<a href="#rustwindows11">RustWindows11</a>&nbsp; · &nbsp;<a href="#dove">Dove</a>&nbsp; · &nbsp;<a href="#ninegates">NineGates</a>&nbsp; · &nbsp;<a href="#suno-producer">suno-producer</a>&nbsp; · &nbsp;<a href="#pixel">PixelBlock MV</a></p>
+## 极限调度 Apex Dispatch
 
-<br><a id="apex-dispatch"></a>
+只要现有客户端能读取 `AGENTS.md`，把规则写进项目就能开始，无需另装 Apex。**一个模型、一个 Agent** 负责执行和验证，省下重复调用的算力。
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/"><img width="100%" src="https://j0912hq7-labs.github.io/Apex-Dispatch/cover.png" alt="极限调度 · Apex Dispatch · 金属质感的字母 A 立在黑色舞台上，四颗彩色的球从四周靠近。"></a></p>
+需要多模型复核时，再接入 Magpie。每项任务的示例上限为 **GPT-6.3 最多 2 轮、Grok 最多 1 轮、Opus 5.6 最多 1 轮**。Markdown 提供工作规则。安装版默认按消息复核，不会自动按任务累计这些次数。
 
-<h3>极限调度 · Apex Dispatch &nbsp;·&nbsp; Windows x64</h3>
+[AGENTS.md 配置示例](https://j0912hq7-labs.github.io/Apex-Dispatch/#markdown) · [项目官网](https://j0912hq7-labs.github.io/Apex-Dispatch/) · [GitHub 仓库](https://github.com/j0912hq7-Labs/Apex-Dispatch) · [Windows 发布页](https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest)
 
-**你的模型作答，别家模型把关。** 最强的 Agent 约束：每条消息先分难度，再请 1 到 4 家别的模型看一眼。主答永远是你在客户端里选的那个，装好就自动触发。
+## RustWindows11
 
-**省算力，配上 Magpie 满血。** 闲聊只请一家，难题才请三四家，别家只收到重写过的一小段问题。只用你已经登录的订阅。不想装程序，就把一段话发给智能体，让它自己配好。
+RustWindows11 在 Windows Server 预览版上运行用 Rust 编写的桌面组件。Arke 提供开始菜单、任务栏和文件管理，Argus 提供任务管理器。内核、驱动和系统设置由 Windows 提供。
 
-<p><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/"><b>项目官网</b></a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest">下载 Windows x64 版</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch">GitHub 仓库</a></p>
+网页演示模拟桌面交互。可以按 <kbd>Alt</kbd> + <kbd>Q</kbd> 切换窗口，也可以把窗口拖到屏幕边缘分屏，看看金属壁纸如何随拖动速度变化。文件操作只作用于演示文件。
 
-<br><a id="rustwindows11"></a>
+[打开网页演示](https://j0912hq7-labs.github.io/RustWindows11/#desktop) · [项目官网](https://j0912hq7-labs.github.io/RustWindows11/) · [GitHub 仓库](https://github.com/j0912hq7-Labs/RustWindows11)
+
+<details>
+<summary>看 SV09 桌面实录</summary>
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/windows-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/windows-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/windows-s-light.avif"><source media="(max-width: 600px)" srcset="images/windows-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/windows-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/windows-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/windows-light.avif"><img width="100%" src="images/windows-light.webp" alt="金属湖边的一扇窗，里面是 SV09 桌面的实拍：开始菜单打开，正在搜索画图"></picture></a></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/windows-zh-dark.svg"><img width="846" src="images/windows-zh-light.svg" alt="RustWindows11 · 用 Rust 重写 Windows 桌面"></picture></h3>
+</details>
 
-把 Windows Server 预览版转成桌面系统。用 Rust 写的 Arke 接管开始菜单、任务栏和文件管理，Argus 接管任务管理器；内核、驱动和系统设置仍沿用 Windows。
+<p><sub><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" title="RustWindows11 · MIT 仅适用于我的原创部分">MIT 仅适用于我的原创部分</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" title="RustWindows11 · 第三方内容沿用原许可">第三方内容沿用原许可</a></sub></p>
 
-在浏览器里就能试。打开两个窗口，按住 <kbd>Alt</kbd> 按 <kbd>Q</kbd> 切换，或者把窗口拖到屏幕边缘分屏；拖得快慢不同，金属壁纸流回来的样子也不同。文件操作只影响网页里的演示文件。
+## 更多作品
 
-<p><a href="https://j0912hq7-labs.github.io/RustWindows11/#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-windows-zh-dark.svg"><img height="40" src="images/go-windows-zh-light.svg" alt="打开网页桌面"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/RustWindows11/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-home-zh-dark.svg"><img height="40" src="images/go-home-zh-light.svg" alt="项目官网"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/RustWindows11"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-zh-dark.svg"><img height="40" src="images/go-repo-zh-light.svg" alt="GitHub 仓库"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" title="RustWindows11 · MIT 仅适用于我的原创部分">MIT 仅适用于我的原创部分</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" title="RustWindows11 · 第三方内容沿用原许可">第三方内容沿用原许可</a></sub></p>
+[Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer) · [PixelBlock MV](#pixel)
 
 <br><a id="dove"></a>
 

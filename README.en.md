@@ -1,38 +1,39 @@
-<h3 align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/lake-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-light.avif"><source media="(max-width: 600px)" srcset="images/lake-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/lake-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/lake-light.avif"><img width="100%" src="images/lake-light.webp" alt="Five windows on a metal lake lead to RustWindows11, Dove, NineGates, suno-producer and PixelBlock MV."></picture></a></h3>
+<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><img width="100%" src="images/studio-profile-en.webp" alt="j0912hq7 Labs · I write code. I make films."></a></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/hi-en-dark.svg"><img width="846" src="images/hi-en-light.svg" alt="Hello · Desktop tools. Moving images."></picture></h3>
+[Portfolio](https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html) · [中文](README.md) · **English** · [한국어](README.ko.md) · [Lake gallery](https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html#gallery)
 
-I’m a Chinese developer living in Korea. I write desktop tools and editing plugins in Rust. I also make tools for writing songs and directing live-action and pixel art videos.
+Hi, I’m **j0912hq7**, a Chinese developer based in Korea. I write rules for AI agents, rebuild Windows desktop components in Rust, and make tools for video editors and music producers.
 
-<p><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-launch-en-dark.svg"><img height="40" src="images/go-launch-en-light.svg" alt="Open the web desktop"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-site-en-dark.svg"><img height="40" src="images/go-site-en-light.svg" alt="My site"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/en.html"><img width="49%" src="images/studio-apex-en.webp" alt="Apex Dispatch"></a> <a href="https://j0912hq7-labs.github.io/RustWindows11/en.html"><img width="49%" src="images/studio-rust-en.webp" alt="RustWindows11"></a></p>
 
-<p><a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-zh-off-dark.svg"><img height="30" src="images/lang-zh-off-light.svg" alt="中文"></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-en-on-dark.svg"><img height="30" src="images/lang-en-on-light.svg" alt="English"></picture>&nbsp;<a href="README.ko.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-ko-off-dark.svg"><img height="30" src="images/lang-ko-off-light.svg" alt="한국어"></picture></a></p>
+## Apex Dispatch
 
-<p><b>Projects</b> &nbsp; <a href="#apex-dispatch">Apex Dispatch</a>&nbsp; · &nbsp;<a href="#rustwindows11">RustWindows11</a>&nbsp; · &nbsp;<a href="#dove">Dove</a>&nbsp; · &nbsp;<a href="#ninegates">NineGates</a>&nbsp; · &nbsp;<a href="#suno-producer">suno-producer</a>&nbsp; · &nbsp;<a href="#pixel">PixelBlock MV</a></p>
+If your client reads `AGENTS.md`, add the rules to your project. You don’t need a separate Apex app. **One model and one agent** handle execution and verification, avoiding redundant calls.
 
-<br><a id="apex-dispatch"></a>
+Add Magpie for optional reviews. The example sets per-task ceilings of **two passes for GPT-6.3, one for Grok and one for Opus 5.6**. Markdown guides your agent. The installed runtime reviews eligible messages individually by default and does not enforce those totals across a task.
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/en.html"><img width="100%" src="https://j0912hq7-labs.github.io/Apex-Dispatch/cover.png" alt="Apex Dispatch · A metal letter A on a black stage with four coloured spheres closing in."></a></p>
+[AGENTS.md example](https://j0912hq7-labs.github.io/Apex-Dispatch/en.html#markdown) · [Project site](https://j0912hq7-labs.github.io/Apex-Dispatch/en.html) · [GitHub](https://github.com/j0912hq7-Labs/Apex-Dispatch) · [Windows releases](https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest)
 
-<h3>Apex Dispatch &nbsp;·&nbsp; Windows x64</h3>
+## RustWindows11
 
-**Your model answers. Others check.** The strictest rules for your agent: every message is graded, then one to four models from other vendors take a look. The model you picked in your client always answers, and it all starts by itself.
+RustWindows11 runs desktop components written in Rust on a Windows Server preview. Arke provides the Start menu, taskbar, and file management. Argus provides Task Manager. Windows provides the kernel, drivers, and system settings.
 
-**Saves compute. Full power with Magpie.** Small talk asks one vendor, hard problems ask three or four, and they only get one short rewritten question. It uses subscriptions you are already signed in to. No installer? Send one prompt and your agent sets it up.
+The browser demo simulates the desktop. Press <kbd>Alt</kbd> + <kbd>Q</kbd> to switch windows, or drag a window to the edge to snap it and see how the metal wallpaper responds to your drag speed. File operations only affect demo files.
 
-<p><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/en.html"><b>Project site</b></a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest">Download for Windows x64</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch">GitHub</a></p>
+[Open the browser demo](https://j0912hq7-labs.github.io/RustWindows11/en.html#desktop) · [Project site](https://j0912hq7-labs.github.io/RustWindows11/en.html) · [GitHub](https://github.com/j0912hq7-Labs/RustWindows11)
 
-<br><a id="rustwindows11"></a>
+<details>
+<summary>Watch the recorded SV09 desktop</summary>
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html#desktop"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/windows-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/windows-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/windows-s-light.avif"><source media="(max-width: 600px)" srcset="images/windows-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/windows-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/windows-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/windows-light.avif"><img width="100%" src="images/windows-light.webp" alt="A window by a lake of metal, showing real footage of the SV09 desktop: the Start menu is open and searching for Paint"></picture></a></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/windows-en-dark.svg"><img width="846" src="images/windows-en-light.svg" alt="RustWindows11 · A Windows desktop rewritten in Rust"></picture></h3>
+</details>
 
-It turns a Windows Server preview into a desktop system. Arke, written in Rust, runs Start, the taskbar and file management, and Argus replaces Task Manager. The kernel, drivers and Settings are still Windows.
+<p><sub><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" title="RustWindows11 · MIT covers only my original work">MIT covers only my original work</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" title="RustWindows11 · Third-party materials keep their original licences">Third-party materials keep their original licences</a></sub></p>
 
-You can try it in your browser. Open two windows and hold <kbd>Alt</kbd> while you press <kbd>Q</kbd> to switch, or drag a window to the edge of the screen to snap it. Drag faster or slower and the metal wallpaper flows back differently. File operations stay inside the web demo.
+## More projects
 
-<p><a href="https://j0912hq7-labs.github.io/RustWindows11/en.html#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-windows-en-dark.svg"><img height="40" src="images/go-windows-en-light.svg" alt="Open the web desktop"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/RustWindows11/en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-home-en-dark.svg"><img height="40" src="images/go-home-en-light.svg" alt="Project site"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/RustWindows11"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-en-dark.svg"><img height="40" src="images/go-repo-en-light.svg" alt="GitHub repo"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" title="RustWindows11 · MIT covers only my original work">MIT covers only my original work</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" title="RustWindows11 · Third-party materials keep their original licences">Third-party materials keep their original licences</a></sub></p>
+[Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer) · [PixelBlock MV](#pixel)
 
 <br><a id="dove"></a>
 

@@ -1,4 +1,4 @@
-/* One lake of living metal, a name standing in it, and five lit windows at its shore. WebGL2, no libraries.
+/* One lake of living metal, a name standing in it, and six lit windows at its shore. WebGL2, no libraries.
    height  the lake as one texture: long swell, ripples, the letters of the name, the wet line at the foot of a window
    spikes  every spike is a spring; they are added to that texture one by one, so they can stand anywhere
    metal   the texture ray-marched; it mirrors the studio, itself, and the moving pictures in the windows
@@ -6,7 +6,7 @@
    out     tone, glow, grain */
 (() => {
 'use strict';
-const GAP = 2.05, HW = .80, HH = .45, CARD = .43, FILMS = 5, N = FILMS + 1, TAU = Math.PI * 2, half = (i) => i < FILMS ? HW : CARD;
+const GAP = 2.05, HW = .80, HH = .45, CARD = .43, FILMS = 6, N = FILMS + 1, TAU = Math.PI * 2, half = (i) => i < FILMS ? HW : CARD;
 const windowSamplers = Array.from({length: N}, (_, i) => 'uW' + i);
 const windowUnits = Object.fromEntries(windowSamplers.map((name, i) => [name, i + 1]));
 const VS = `#version 300 es

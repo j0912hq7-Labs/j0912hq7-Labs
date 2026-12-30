@@ -2,77 +2,129 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>j0912hq7 · 프로젝트 포트폴리오</title><meta name="description" content="한국에 사는 중국인 개발자 j0912hq7의 작업 모음입니다. Windows 데스크톱, After Effects 플러그인, 작곡 도구, 실사 및 픽셀 뮤직비디오를 소개합니다.">
+<title>j0912hq7 Labs · 소프트웨어와 영상</title>
+<meta name="description" content="한국에 사는 중국인 개발자 j0912hq7입니다. 에이전트 작업 규칙을 정하는 Apex Dispatch와 RustWindows11, 영상 편집 플러그인, 음악 도구, 뮤직비디오를 소개합니다.">
 <link rel="canonical" href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><link rel="alternate" hreflang="zh-CN" href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><link rel="alternate" hreflang="en" href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><link rel="alternate" hreflang="ko" href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html">
-<meta property="og:title" content="j0912hq7"><meta property="og:description" content="한국에 사는 중국인 개발자 j0912hq7의 작업 모음입니다. Windows 데스크톱, After Effects 플러그인, 작곡 도구, 실사 및 픽셀 뮤직비디오를 소개합니다."><meta property="og:type" content="website"><meta property="og:url" content="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><meta property="og:image" content="https://j0912hq7-labs.github.io/j0912hq7-Labs/film/social.jpg?v=pb1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="j0912hq7 Labs · 소프트웨어와 영상"><meta property="og:description" content="한국에 사는 중국인 개발자 j0912hq7입니다. 에이전트 작업 규칙을 정하는 Apex Dispatch와 RustWindows11, 영상 편집 플러그인, 음악 도구, 뮤직비디오를 소개합니다."><meta property="og:type" content="website"><meta property="og:url" content="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><meta property="og:image" content="https://j0912hq7-labs.github.io/j0912hq7-Labs/film/social.jpg?v=studio"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000"><link rel="icon" href="favicon.svg?v=e985e945" type="image/svg+xml">
 <link rel="preload" as="font" type="font/woff2" href="fonts/geist-700.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/ko-700.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/sig.woff2" crossorigin><link rel="stylesheet" href="style-ko.css?v=a7630504"><link rel="stylesheet" href="licensing.css?v=06487b92">
-<style>
-.hero .open .go{display:grid;gap:9px}
-.hero .open .go>.btn{justify-content:center}
-.apx-pill{display:flex;align-items:stretch;background:linear-gradient(115deg,#112d27,#0b1416 75%);border:1px solid #528d7d;border-radius:99px;color:#c6ffec;font-size:clamp(14px,1vw,16px);line-height:1.2}
-.apx-site,.apx-more,.apx-close,.apx-links a{display:flex;align-items:center;justify-content:center;min-height:44px}
-.apx-site{gap:9px;flex:auto;padding-inline:15px;font-weight:700;letter-spacing:-.015em;white-space:nowrap}
-.apx-site svg{color:#87f4ce;flex:none}
-.apx-short,.apx-more,#apx-preview{display:none}
-.apx-site:hover,.apx-more:hover{color:white}
-.apx-pill:focus-within,.apx-pill:hover{border-color:#91f4d2}
-@supports selector(:popover-open){
- .apx-more{display:flex;min-width:44px;position:relative;color:#91f4d2}
- .apx-more::before{content:"";position:absolute;left:0;height:48%;width:1px;background:#528d7d}
- #apx-preview:popover-open{display:block}
-}
-#apx-preview{position:fixed;inset:0;margin:auto;padding:0;width:min(560px,calc(100vw - 32px));max-height:88vh;max-height:88dvh;overflow:auto;overscroll-behavior:contain;border:1px solid #3b514c;border-radius:22px;color:#f2f7f5;background:#0a1010;box-shadow:0 28px 100px #000a;line-height:1.55;font-size:16px}
-#apx-preview::backdrop{background:rgb(0 0 0 / .65)}
-#apx-preview img{width:100%;height:auto;max-height:33vh;object-fit:contain;background:#000}
-.apx-close{position:absolute;right:10px;top:10px;width:44px;background:#0c1717e6;border:1px solid #ffffff45;border-radius:50%;color:#fff}
-.apx-copy{padding:clamp(18px,4vw,28px)}
-.apx-copy h2{font-size:clamp(22px,5vw,30px);line-height:1.15}
-.apx-copy p{margin-top:12px;color:#c6d0d0}
-.apx-links{display:flex;gap:6px 20px;align-items:center;flex-wrap:wrap;margin-top:18px;color:#98f0d1;font-size:14px;font-weight:700}
-.apx-links a:first-child{border-radius:99px;background:#98f0d1;color:#081c16;padding-inline:18px}
-.apx-links a:hover{text-decoration:underline;text-underline-offset:4px}
-@media(max-width:760px) and (max-aspect-ratio:13/10),(max-aspect-ratio:1/1){
- .hero .open .go{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-}
-@media(max-width:470px){
- .hero .open .go{gap:8px}
- .hero .open .go>.btn{padding-inline:12px;min-height:44px;font-size:clamp(13px,3.6vw,16px)}
- .apx-site{padding-inline:10px;font-size:13px}
- .apx-site svg{display:none}
-}
-@media(max-width:374px){
- .apx-full{display:none}.apx-short{display:inline}
-}
-@media(max-height:480px) and (max-aspect-ratio:13/10),(max-height:400px) and (max-width:720px){
- .hero .open .go{display:grid;gap:5px}
- .hero .open .go>.btn,.apx-site,.apx-more{min-height:36px;font-size:13px}
- .apx-site{padding-inline:8px}
-}
-@media(max-width:520px) and (max-height:740px){
- #apx-preview{max-height:94dvh;line-height:1.42;font-size:15px}
- #apx-preview img{max-height:23dvh}
- .apx-copy{padding:14px 16px}
- .apx-copy p{margin-top:9px}
- .apx-links{margin-top:12px;column-gap:14px;row-gap:2px;font-size:13px}
- .apx-links a:first-child{padding-inline:14px}
-}
-@media(max-height:560px){
- #apx-preview{max-height:94dvh;font-size:14px;line-height:1.4}
- #apx-preview img{display:none}
- .apx-copy{padding:16px}
- .apx-copy h2{padding-right:40px}
- .apx-close{top:7px;right:8px}
- .apx-links{margin-top:10px}
-}
-</style>
+<link rel="stylesheet" href="portfolio.css?v=studio">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <canvas id="lake" aria-hidden="true"></canvas>
-<header class="nav"><a class="me" href="https://github.com/j0912hq7-Labs" aria-label="j0912hq7 · GitHub">j0912hq7</a><a href="#contact">연락처</a><a href="./" lang="zh-CN">中文</a><a href="en.html" lang="en">EN</a><a href="ko.html" lang="ko" aria-current=page>한국어</a><button type="button" data-pause="애니메이션 멈추기" data-play="애니메이션 재생" aria-label="애니메이션 멈추기"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pa" d="M3 2h3.6v12H3zM9.4 2H13v12H9.4z"/><path class="pl" d="M4 1.6 14 8 4 14.4z"/></svg></button></header>
+<header class="nav studio-nav">
+  <a class="me" href="#top"><img src="favicon.svg" width="29" height="29" alt="">j0912hq7 <span>Labs</span></a>
+  <a href="#work" class="nav-work">대표 프로젝트</a>
+  <a href="#gallery" class="nav-gallery">호수 갤러리</a>
+  <a href="#contact" class="nav-contact">연락처</a>
+  <a href="https://github.com/j0912hq7-Labs" class="nav-github">GitHub <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
+  <a href="index.html" lang="zh-CN">中文</a><a href="en.html" lang="en">EN</a><a href="ko.html" lang="ko" aria-current=page>한국어</a>
+<button type="button" data-pause="애니메이션 멈추기" data-play="애니메이션 재생" aria-label="애니메이션 멈추기"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pa" d="M3 2h3.6v12H3zM9.4 2H13v12H9.4z"/><path class="pl" d="M4 1.6 14 8 4 14.4z"/></svg></button>
+</header>
 <main id="main">
-<section class="s hero" id="top"><div class="pin"><nav class="row" aria-label="프로젝트"><a href="#windows" aria-label="RustWindows11"><b><span class="long-name">RustWindows11</span><span class="short-name">Win11</span></b><span class="w"><img src="film/w1.webp" alt="" width="1280" height="720"></span></a><a href="#dove" aria-label="Dove"><b><span class="long-name">Dove</span><span class="short-name">Dove</span></b><span class="w"><img src="film/w2.webp" alt="" width="1280" height="720"></span></a><a href="#mv" aria-label="NineGates"><b><span class="long-name">NineGates</span><span class="short-name">9 Gates</span></b><span class="w"><img src="film/w3.webp" alt="" width="1280" height="720"></span></a><a href="#suno" aria-label="suno-producer"><b><span class="long-name">suno-producer</span><span class="short-name">Suno</span></b><span class="w"><img src="film/w4.webp" alt="" width="1280" height="720"></span></a><a href="#pixel" aria-label="PixelBlock MV"><b><span class="long-name">PixelBlock MV</span><span class="short-name">Pixel MV</span></b><span class="w"><img src="film/w5.webp" alt="" width="1280" height="720"></span></a></nav><p class="sig"><span translate="no"><i>j0912</i><i>hq7</i></span></p><div class="open"><h1><span class="ln">데스크톱 도구와</span><span class="ln">움직이는 영상.</span></h1><p class="lede">한국에 사는 개발자 j0912hq7입니다. Rust로 데스크톱과 편집 도구를 만들고, 음악과 뮤직비디오 작업도 합니다.</p><div class="go"><a class="btn" href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop">웹 데스크톱 열기</a><div class="apx-pill"><a class="apx-site" href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html" aria-label="Apex Dispatch · 프로젝트 소개"><svg width="21" height="18" viewBox="0 0 48 40" fill="none" aria-hidden="true"><path fill="#84F1C4" d="M1 37 19 3h9L10 37Z"/><path fill="#E9F0EE" d="m26 15 5-9 16 31H37ZM23 23l5 9H18Z"/></svg><span class="apx-full">Apex Dispatch</span><span class="apx-short">Apex</span></a><button type="button" class="apx-more" popovertarget="apx-preview" aria-label="Apex Dispatch 미리 보기" title="Apex Dispatch 미리 보기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div></div></div></div></section>
+<section class="studio" id="top">
+  <div class="studio-inner">
+    <div class="studio-intro">
+      <div class="studio-copy">
+        <p class="studio-eyebrow">안녕하세요, j0912hq7입니다</p>
+        <h1>코드를 쓰고 <span>영상을 만듭니다.</span></h1>
+        <p class="studio-lede">한국에 사는 중국인 개발자입니다. AI 에이전트의 작업 규칙을 설계하고 Rust로 Windows 데스크톱 구성 요소를 다시 만듭니다. 영상 편집과 음악 제작을 위한 도구도 개발합니다.</p>
+        <div class="studio-actions">
+          <a class="studio-link studio-primary" href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html"><svg viewBox="0 0 48 40" fill="currentColor" aria-hidden="true"><path d="M1 37 19 3h9L10 37Zm25-22 5-9 16 31H37ZM23 23l5 9H18Z"/></svg>Apex Dispatch <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
+          <a class="studio-link" href="https://j0912hq7-labs.github.io/RustWindows11/ko.html"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M1.5 3.5 9 2.5v7H1.5zm9-1.2 8-1v8.2h-8zm-9 8.7H9v6.8l-7.5-.95zm9 0h8v8l-8-1z"/></svg>RustWindows11 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
+        </div>
+      </div>
+      <div class="studio-art" aria-hidden="true">
+        <img src="film/monogram.webp" alt="" width="1600" height="1100" fetchpriority="high">
+        <canvas width="800" height="550"></canvas>
+      </div>
+    </div>
+    <section class="work-block" id="work" aria-labelledby="selection">
+      <div class="work-heading">
+        <h2 id="selection">대표 프로젝트</h2>
+        <a href="#gallery">호수 갤러리 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></a>
+      </div>
+      <div class="project-grid">
+        <article class="feature-project project-apex" id="apex-dispatch">
+          <a class="project-media" href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html" aria-label="Apex Dispatch · 프로젝트 사이트">
+            <img src="film/apex.webp" width="1600" height="900" alt="">
+            <div class="project-caption">
+              <p class="project-type">에이전트 워크플로</p>
+              <h3>Apex<br>Dispatch</h3>
+            </div>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg>
+          </a>
+          <div class="project-body">
+            <p>사용 중인 클라이언트가 <code>AGENTS.md</code>를 읽을 수 있다면 별도 설치 없이 프로젝트에 규칙만 추가하세요. 에이전트 하나가 모델 하나로 실행부터 검증까지 맡아 중복 호출을 줄입니다. 다른 모델의 검토가 필요할 때는 Magpie를 연결하세요.</p>
+            <div class="project-actions">
+              <a href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html#markdown">AGENTS.md 예시 보기 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
+              <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch">GitHub 저장소 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="feature-project project-win" id="rustwindows11">
+          <a class="project-media" href="https://j0912hq7-labs.github.io/RustWindows11/ko.html" aria-label="RustWindows11 · 프로젝트 사이트">
+            <img src="film/w1.webp" width="1280" height="720" alt="">
+            <div class="project-caption">
+              <p class="project-type">Windows 데스크톱</p>
+              <h3>Rust<wbr>Windows<wbr>11</h3>
+            </div>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg>
+          </a>
+          <div class="project-body">
+            <p>Rust로 만든 Arke는 시작 메뉴와 작업 표시줄, 파일 관리를 맡고 Argus는 작업 관리자 역할을 합니다. 웹 데모에서 창을 끌어 화면을 나누거나 <kbd>Alt</kbd> + <kbd>Q</kbd>로 창을 전환해 보세요.</p>
+            <div class="project-actions">
+              <a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop">웹 데스크톱 체험 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
+              <a href="https://github.com/j0912hq7-Labs/RustWindows11">GitHub 저장소 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <nav class="archive-links" aria-label="다른 프로젝트">
+        <b>다른 프로젝트</b>
+        <a class="contact-link" href="#contact">연락처 ↓</a>
+        <div class="archive-strip">
+          <a href="#dove"><img src="film/w2.webp" alt="" width="1280" height="720" loading="lazy"><span class="archive-name">Dove <svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></span></a>
+          <a href="#mv"><img src="film/w3.webp" alt="" width="1280" height="720" loading="lazy"><span class="archive-name">NineGates <svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></span></a>
+          <a href="#suno"><img src="film/w4.webp" alt="" width="1280" height="720" loading="lazy"><span class="archive-name">suno-producer <svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></span></a>
+          <a href="#pixel"><img src="film/w5.webp" alt="" width="1280" height="720" loading="lazy"><span class="archive-name">PixelBlock MV <svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></span></a>
+        </div>
+      </nav>
+    </section>
+  </div>
+</section>
+<section class="s hero" id="gallery">
+  <div class="pin">
+    <nav class="row" aria-label="프로젝트"><a href="#apex" aria-label="Apex Dispatch"><b><span class="long-name">Apex Dispatch</span><span class="short-name">Apex</span></b><span class="w"><img src="film/apex-scene.webp" alt="" width="1280" height="720"></span></a>
+    <a href="#windows" aria-label="RustWindows11"><b><span class="long-name">RustWindows11</span><span class="short-name">Win11</span></b><span class="w" data-film="1"><img src="film/w1.webp" alt="" width="1280" height="720"></span></a>
+    <a href="#dove" aria-label="Dove"><b><span class="long-name">Dove</span><span class="short-name">Dove</span></b><span class="w" data-film="2"><img src="film/w2.webp" alt="" width="1280" height="720"></span></a>
+    <a href="#mv" aria-label="NineGates"><b><span class="long-name">NineGates</span><span class="short-name">9 Gates</span></b><span class="w" data-film="3"><img src="film/w3.webp" alt="" width="1280" height="720"></span></a>
+    <a href="#suno" aria-label="suno-producer"><b><span class="long-name">suno-producer</span><span class="short-name">Suno</span></b><span class="w" data-film="4"><img src="film/w4.webp" alt="" width="1280" height="720"></span></a>
+    <a href="#pixel" aria-label="PixelBlock MV"><b><span class="long-name">PixelBlock MV</span><span class="short-name">Pixel MV</span></b><span class="w" data-film="5"><img src="film/w5.webp" alt="" width="1280" height="720"></span></a></nav>
+    <p class="sig"><span translate="no"><i>j0912</i><i>hq7</i></span></p>
+    <div class="open">
+      <h2 class="ln">호수 갤러리</h2>
+      <p class="lede">호숫가의 창을 선택하거나 아래로 스크롤해서 여섯 프로젝트가 어떻게 작동하는지 살펴보세요.</p>
+      <div class="go"><a class="btn" href="#top">처음으로 ↑</a></div>
+    </div>
+  </div>
+</section>
+<section class="s p l apex" id="apex">
+  <div class="pin">
+    <div class="say">
+      <p class="brow">Apex Dispatch</p>
+      <h2><span class="ln">에이전트 하나로</span><span class="ln">처음부터 끝까지.</span></h2>
+      <p class="cap">AGENTS.md에 목표와 작업 범위, 완료 기준을 적으세요. 이 파일을 읽는 클라이언트가 있다면 별도의 Apex 앱은 필요 없습니다. 다른 모델의 검토가 필요할 때는 Magpie를 연결할 수 있습니다. 실제 호출은 권한을 받은 도구가 실행합니다.</p>
+      <div class="go">
+        <a class="btn" href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html">프로젝트 사이트</a>
+        <a class="btn two" href="https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest">Windows 릴리스</a>
+        <a class="btn two" href="https://github.com/j0912hq7-Labs/Apex-Dispatch">GitHub 저장소</a>
+      </div>
+    </div>
+    <a class="w" href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html#markdown" tabindex="-1"><img src="film/apex-scene.webp" alt="구릿빛이 감도는 은색 금속 A 로고" width="1280" height="720" loading="lazy"></a>
+  </div>
+</section>
 <section class="s p r win" id="windows"><div class="pin"><div class="say"><p class="brow">RustWindows11</p><h2><span class="ln">Rust로 다시 쓴</span><span class="ln">Windows 데스크톱</span></h2><p class="cap">Windows Server를 바탕으로 구축했습니다. Arke는 데스크톱, 작업 표시줄과 파일 탐색기를, Argus는 작업 관리자를 담당합니다. 브라우저에서 SV09를 체험하세요.</p><div class="go"><a class="btn" href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop">웹 데스크톱 열기</a><a class="btn two" href="https://j0912hq7-labs.github.io/RustWindows11/ko.html">프로젝트 사이트</a><a class="btn two" href="https://github.com/j0912hq7-Labs/RustWindows11">GitHub 저장소</a></div><p class="license"><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" aria-label="RustWindows11 · 제가 직접 만든 부분에만 MIT가 적용됩니다">제가 직접 만든 부분에만 MIT가 적용됩니다</a> <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" aria-label="RustWindows11 · 제3자 자료는 기존 라이선스를 따릅니다">제3자 자료는 기존 라이선스를 따릅니다</a></p></div><a class="w" href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop" tabindex="-1"><img src="film/w1.webp" alt="SV09 데스크톱 녹화 화면. 시작 메뉴가 열려 있고 그림판을 검색하고 있습니다" width="1280" height="720" loading="lazy"></a></div></section>
 <section class="s p l dove" id="dove"><div class="pin"><div class="say"><p class="brow"><img src="film/dove-mark.svg" alt="" width="40" height="40"><img src="film/dove-script.svg" alt="Dove" width="77" height="32"></p><h2><span class="ln">컷이</span><span class="ln">녹는다</span></h2><p class="cap">After Effects용 전환·카메라 무브 플러그인. 효과 121개, 계산 코어는 Rust로 만들었습니다. 카드를 누르면 컷 지점에 효과가 적용되고, 전환 중에도 앞뒤 장면은 멈추지 않습니다.</p><div class="go"><a class="btn" href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html">한 조각 떼어 보기</a><a class="btn two" href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust">GitHub 저장소</a></div><p class="license"><a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust/blob/main/LICENSE" aria-label="Dove · 제가 직접 만든 부분에만 MIT가 적용됩니다">제가 직접 만든 부분에만 MIT가 적용됩니다</a> <a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust/blob/main/NOTICE.md" aria-label="Dove · 제3자 자료는 기존 라이선스를 따릅니다">제3자 자료는 기존 라이선스를 따릅니다</a></p></div><a class="w" href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/ko.html" tabindex="-1"><img src="film/w2.webp" alt="샴페인색 실크가 초콜릿 판을 쓸고 지나가면 조각마다 플러그인 효과 화면이 나타납니다" width="1280" height="720" loading="lazy"></a></div></section>
 <section class="s p r gates" id="mv"><div class="pin"><div class="say"><p class="brow">NineGates 9.0</p><h2><span class="ln">아홉 개의 문,</span><span class="ln">실사 MV 한 편</span></h2><p class="cap">Tela 위에서 돌아가는 실사 MV 워크플로입니다. 단계마다 당신의 승인을 기다립니다. 9.0부터는 평소처럼 말하면 되고, 기록할 때마다 다시 읽어 줍니다. <span class="nb">RTX 5080</span>에서 4.46초 컷을 202초에 마스터로 뽑습니다.</p><div class="go"><a class="btn" href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html">아홉 개의 문 지나가기</a><a class="btn two" href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela">GitHub 저장소</a></div><p class="license"><a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela/blob/main/LICENSE" aria-label="NineGates · 제가 직접 만든 부분에만 MIT가 적용됩니다">제가 직접 만든 부분에만 MIT가 적용됩니다</a> <a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela/blob/main/NOTICE.md" aria-label="NineGates · 제3자 자료는 기존 라이선스를 따릅니다">제3자 자료는 기존 라이선스를 따릅니다</a></p></div><a class="w" href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/ko.html" tabindex="-1"><img src="film/w3.webp" alt="카메라가 불 켜진 방을 하나씩 지나며 짙은 파랑에서 주황으로, 끝의 흰빛으로 나아갑니다" width="1280" height="720" loading="lazy"></a></div></section>
@@ -80,16 +132,8 @@
 <section class="s p r pixel" id="pixel"><div class="pin"><div class="say"><p class="brow"><img src="film/pixel.svg" alt="" width="36" height="36">PixelBlock MV</p><h2><span class="ln">노래 한 곡,</span><span class="ln">두 개의 세계</span></h2><p class="cap">멀리서는 블록으로 쌓은 등대가 보이고, 가까이 다가가면 픽셀로 그린 등대지기가 등불을 듭니다. 하나의 가사 타임라인에 맞춰 두 세계를 오가며 가로와 세로 화면의 구도를 따로 잡습니다.</p><div class="go"><a class="btn" href="https://j0912hq7-labs.github.io/PixelBlock-MV/ko.html#film">12초 영상 보기</a><a class="btn two" href="https://github.com/j0912hq7-Labs/PixelBlock-MV">GitHub 저장소</a></div><p class="license"><a href="https://github.com/j0912hq7-Labs/PixelBlock-MV/blob/main/LICENSE" aria-label="PixelBlock MV · 제가 직접 만든 부분에만 MIT가 적용됩니다">제가 직접 만든 부분에만 MIT가 적용됩니다</a> <a href="https://github.com/j0912hq7-Labs/PixelBlock-MV/blob/main/NOTICE.md" aria-label="PixelBlock MV · 제3자 자료는 기존 라이선스를 따릅니다">제3자 자료는 기존 라이선스를 따릅니다</a></p></div><a class="w" href="https://j0912hq7-labs.github.io/PixelBlock-MV/ko.html" tabindex="-1"><img src="film/w5.webp" alt="블록으로 쌓은 등대가 픽셀 아트로 바뀌고 등대지기가 등불을 듭니다." width="1280" height="720" loading="lazy"></a></div></section>
 <section class="s p l hello" id="contact"><div class="pin"><div class="say"><h2><span class="ln">편하게 말 걸어 주세요</span></h2><p class="cap">시스템, 편집, 인터페이스, 음악 모두 좋습니다. WeChat에 추가할 때 GitHub에서 왔다고 적어 주세요. 한국어, 중국어, 영어 다 됩니다.</p><div class="id"><b id="wx" translate="no">IXX7oqIZ</b><button class="btn" type="button" data-copy="wx" data-done="복사했습니다">WeChat ID 복사</button></div></div><figure class="w card"><img src="qr.png" alt="WeChat QR 코드" width="648" height="648"></figure></div></section>
 </main>
-<div id="apx-preview" popover="auto" role="dialog" aria-labelledby="apx-title">
- <button class="apx-close" type="button" popovertarget="apx-preview" popovertargetaction="hide" aria-label="미리 보기 닫기" autofocus><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
- <img src="https://j0912hq7-labs.github.io/Apex-Dispatch/cover.png" width="1600" height="800" loading="lazy" decoding="async" alt="검은 무대에 선 금속 A 주위로 색색의 구슬 네 개가 다가옵니다.">
- <div class="apx-copy"><h2 id="apx-title">Apex Dispatch</h2>
-  <p>답은 내 모델이, 검토는 다른 모델이. 가장 엄격한 에이전트 규칙입니다. 메시지마다 난이도를 매기고 다른 회사 모델 1~4개에게 먼저 보여 줍니다. 알아서 작동합니다.</p>
-  <p>가벼운 대화는 한 곳에만 물어 연산을 아낍니다. Magpie와 함께 쓰면 제 성능이 납니다. 한 단락만 보내면 에이전트가 직접 설정합니다.</p>
-  <div class="apx-links"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html">프로젝트 소개</a><a href="https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest">다운로드</a><a href="https://github.com/j0912hq7-Labs/Apex-Dispatch">GitHub 저장소</a></div>
- </div>
-</div>
 <footer class="foot"><p>등대 장면은 PixelBlock MV 예제 프로젝트를 로컬에서 렌더링한 영상입니다. 페이지의 금속, 초콜릿, 아홉 개의 방, 음반은 페이지를 위해 만든 3D 애니메이션이며, 플러그인의 효과도 워크플로로 찍은 화면도 아닙니다. 초콜릿 조각 위의 작은 그림은 AE 2027에서 플러그인으로 렌더링했습니다. 데스크톱 창 안은 SV09 데스크톱을 실제로 녹화한 화면입니다. NineGates의 속도는 7.1에서 측정했고, 9.0은 엔진과 모델이 같습니다. ‘몇 초’는 Suno가 생성하는 단계를 말하며 로컬 후반 작업은 따로 걸립니다.</p><p>한국에서 Rust를 씁니다<br><a href="https://github.com/j0912hq7-Labs">github.com/j0912hq7-Labs</a></p></footer>
-<script src="lake.js?v=27120466" defer></script><script src="home.js?v=318d9b84" defer></script>
+<script src="signature.js?v=1" defer></script>
+<script src="lake.js?v=6windows" defer></script><script src="home.js?v=studio" defer></script>
 </body>
 </html>

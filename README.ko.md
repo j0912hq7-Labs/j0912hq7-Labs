@@ -1,38 +1,39 @@
-<h3 align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/lake-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/lake-s-light.avif"><source media="(max-width: 600px)" srcset="images/lake-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/lake-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/lake-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/lake-light.avif"><img width="100%" src="images/lake-light.webp" alt="금속 호수 위의 창 다섯 개가 RustWindows11, Dove, NineGates, suno-producer, PixelBlock MV로 이어집니다."></picture></a></h3>
+<p align="center"><a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><img width="100%" src="images/studio-profile-ko.webp" alt="j0912hq7 Labs · 코드를 쓰고 영상을 만듭니다."></a></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/hi-ko-dark.svg"><img width="846" src="images/hi-ko-light.svg" alt="안녕하세요 · 데스크톱 도구와 움직이는 영상"></picture></h3>
+[개인 사이트](https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html) · [中文](README.md) · [English](README.en.md) · **한국어** · [호수 갤러리](https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html#gallery)
 
-한국에 사는 중국인 개발자입니다. Rust로 Windows 데스크톱과 편집 플러그인을 만듭니다. 작곡 도구를 만들고 실사와 픽셀 아트로 뮤직비디오도 제작합니다.
+안녕하세요. 한국에 사는 중국인 개발자 **j0912hq7**입니다. AI 에이전트의 작업 규칙을 설계하고 Rust로 Windows 데스크톱 구성 요소를 다시 만듭니다. 영상 편집과 음악 제작을 위한 도구도 개발합니다.
 
-<p><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-launch-ko-dark.svg"><img height="40" src="images/go-launch-ko-light.svg" alt="웹 데스크톱 열기"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-site-ko-dark.svg"><img height="40" src="images/go-site-ko-light.svg" alt="개인 사이트"></picture></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html"><img width="49%" src="images/studio-apex-ko.webp" alt="Apex Dispatch"></a> <a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html"><img width="49%" src="images/studio-rust-ko.webp" alt="RustWindows11"></a></p>
 
-<p><a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-zh-off-dark.svg"><img height="30" src="images/lang-zh-off-light.svg" alt="中文"></picture></a>&nbsp;<a href="README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-en-off-dark.svg"><img height="30" src="images/lang-en-off-light.svg" alt="English"></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-ko-on-dark.svg"><img height="30" src="images/lang-ko-on-light.svg" alt="한국어"></picture></p>
+## Apex Dispatch
 
-<p><b>프로젝트</b> &nbsp; <a href="#apex-dispatch">Apex Dispatch</a>&nbsp; · &nbsp;<a href="#rustwindows11">RustWindows11</a>&nbsp; · &nbsp;<a href="#dove">Dove</a>&nbsp; · &nbsp;<a href="#ninegates">NineGates</a>&nbsp; · &nbsp;<a href="#suno-producer">suno-producer</a>&nbsp; · &nbsp;<a href="#pixel">PixelBlock MV</a></p>
+사용 중인 클라이언트가 `AGENTS.md`를 읽는다면 Apex 앱을 따로 설치할 필요가 없습니다. 프로젝트에 규칙을 추가하면 **모델 하나와 에이전트 하나**가 실행과 검증을 맡아 중복 호출을 줄입니다.
 
-<br><a id="apex-dispatch"></a>
+다른 모델의 검토가 필요할 때 Magpie를 연결하세요. 작업당 상한 예시는 **GPT-6.3 최대 2회, Grok 최대 1회, Opus 5.6 최대 1회**입니다. Markdown은 지침을 제공합니다. 설치형 도구는 기본적으로 메시지마다 검토를 요청하며 작업별 누적 횟수를 자동으로 제한하지 않습니다.
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html"><img width="100%" src="https://j0912hq7-labs.github.io/Apex-Dispatch/cover.png" alt="Apex Dispatch · 검은 무대에 선 금속 A 주위로 색색의 구슬 네 개가 다가옵니다."></a></p>
+[AGENTS.md 설정 예시](https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html#markdown) · [프로젝트 소개](https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html) · [GitHub 저장소](https://github.com/j0912hq7-Labs/Apex-Dispatch) · [Windows 릴리스](https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest)
 
-<h3>Apex Dispatch &nbsp;·&nbsp; Windows x64</h3>
+## RustWindows11
 
-**답은 내 모델이, 검토는 다른 모델이.** 가장 엄격한 에이전트 규칙입니다. 메시지마다 난이도를 매기고 다른 회사 모델 1~4개에게 먼저 보여 줍니다. 답은 언제나 클라이언트에서 고른 모델이 하고, 설치하면 알아서 작동합니다.
+RustWindows11은 Rust로 작성한 데스크톱 구성 요소를 Windows Server 프리뷰에서 실행합니다. Arke는 시작 메뉴, 작업 표시줄, 파일 관리를 담당하고 Argus는 작업 관리자 역할을 합니다. 커널, 드라이버, 시스템 설정은 Windows에서 제공합니다.
 
-**연산은 아끼고, Magpie와 함께 제 성능으로.** 가벼운 대화는 한 곳, 어려운 문제만 서너 곳에 묻습니다. 다른 모델은 새로 쓴 짧은 질문만 받습니다. 이미 로그인한 구독만 씁니다. 설치가 번거로우면 한 단락을 보내 에이전트가 직접 설정하게 하세요.
+웹 데모는 데스크톱 동작을 시뮬레이션합니다. <kbd>Alt</kbd> + <kbd>Q</kbd>로 창을 전환하거나 창을 화면 가장자리로 끌어 분할해 보세요. 창을 끄는 속도에 따라 금속 배경의 움직임이 달라집니다. 파일 작업은 데모용 파일에만 적용됩니다.
 
-<p><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html"><b>프로젝트 소개</b></a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest">Windows x64용 다운로드</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch">GitHub 저장소</a></p>
+[웹 데모 열기](https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop) · [프로젝트 사이트](https://j0912hq7-labs.github.io/RustWindows11/ko.html) · [GitHub 저장소](https://github.com/j0912hq7-Labs/RustWindows11)
 
-<br><a id="rustwindows11"></a>
+<details>
+<summary>SV09 데스크톱 녹화 영상 보기</summary>
 
 <p align="center"><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop"><picture><source type="image/avif" media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/windows-s-dark.avif"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/windows-s-dark.webp"><source type="image/avif" media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="images/windows-s-light.avif"><source media="(max-width: 600px)" srcset="images/windows-s-light.webp"><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/windows-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="images/windows-dark.webp"><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="images/windows-light.avif"><img width="100%" src="images/windows-light.webp" alt="금속 호숫가에 선 창. 안에는 시작 메뉴를 열고 그림판을 검색하는 SV09 데스크톱 실제 화면이 나옵니다"></picture></a></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/windows-ko-dark.svg"><img width="846" src="images/windows-ko-light.svg" alt="RustWindows11 · Rust로 다시 쓴 Windows 데스크톱"></picture></h3>
+</details>
 
-Windows Server 프리뷰를 데스크톱 시스템으로 바꿉니다. Rust로 만든 Arke가 시작 메뉴, 작업 표시줄, 파일 관리를 맡고 Argus가 작업 관리자를 맡습니다. 커널, 드라이버, 설정은 Windows를 그대로 씁니다.
+<p><sub><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" title="RustWindows11 · 제가 직접 만든 부분에만 MIT가 적용됩니다">제가 직접 만든 부분에만 MIT가 적용됩니다</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" title="RustWindows11 · 제3자 자료는 기존 라이선스를 따릅니다">제3자 자료는 기존 라이선스를 따릅니다</a></sub></p>
 
-브라우저에서 바로 써 볼 수 있습니다. 창 두 개를 열고 <kbd>Alt</kbd>를 누른 채 <kbd>Q</kbd>를 눌러 전환하거나, 창을 화면 끝으로 끌어 분할해 보세요. 끄는 속도에 따라 금속 배경이 돌아오는 모습도 달라집니다. 파일 조작은 웹 데모 안에서만 적용됩니다.
+## 다른 프로젝트
 
-<p><a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html#desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-windows-ko-dark.svg"><img height="40" src="images/go-windows-ko-light.svg" alt="웹 데스크톱 열기"></picture></a>&nbsp;&nbsp;<a href="https://j0912hq7-labs.github.io/RustWindows11/ko.html"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-home-ko-dark.svg"><img height="40" src="images/go-home-ko-light.svg" alt="프로젝트 사이트"></picture></a>&nbsp;&nbsp;<a href="https://github.com/j0912hq7-Labs/RustWindows11"><picture><source media="(prefers-color-scheme: dark)" srcset="images/go-repo-ko-dark.svg"><img height="40" src="images/go-repo-ko-light.svg" alt="GitHub 저장소"></picture></a><br><sub><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" title="RustWindows11 · 제가 직접 만든 부분에만 MIT가 적용됩니다">제가 직접 만든 부분에만 MIT가 적용됩니다</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" title="RustWindows11 · 제3자 자료는 기존 라이선스를 따릅니다">제3자 자료는 기존 라이선스를 따릅니다</a></sub></p>
+[Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer) · [PixelBlock MV](#pixel)
 
 <br><a id="dove"></a>
 
