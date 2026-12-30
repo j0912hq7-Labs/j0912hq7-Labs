@@ -12,13 +12,13 @@ I’m a Chinese developer living in Korea. I write desktop tools and editing plu
 
 <br><a id="apex-dispatch"></a>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/en.html"><img width="100%" src="https://j0912hq7-labs.github.io/Apex-Dispatch/cover.png" alt="Apex Dispatch · A chrome letter A with a streak of mint green on black."></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/en.html"><img width="100%" src="https://j0912hq7-labs.github.io/Apex-Dispatch/cover.png" alt="Apex Dispatch · A metal letter A on a black stage with four coloured spheres closing in."></a></p>
 
 <h3>Apex Dispatch &nbsp;·&nbsp; Windows x64</h3>
 
-**More focus. Fewer calls.** Give your agent a clear definition of done in the client you already use. In one example, the local tool trims 42 identical log entries and one error down to three lines, keeping the error intact.
+**Your model answers. Others check.** The strictest rules for your agent: every message is graded, then one to four models from other vendors take a look. The model you picked in your client always answers, and it all starts by itself.
 
-**Pair it with Magpie for the full experience.** Six task types, one first choice per turn. Translate with a lightweight model and turn up reasoning for a cross-service failure. Routing needs no classifier call. Online models may receive the full context and incur charges.
+**Saves compute. Full power with Magpie.** Small talk asks one vendor, hard problems ask three or four, and they only get one short rewritten question. It uses subscriptions you are already signed in to. No installer? Send one prompt and your agent sets it up.
 
 <p><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/en.html"><b>Project site</b></a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest">Download for Windows x64</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch">GitHub</a></p>
 

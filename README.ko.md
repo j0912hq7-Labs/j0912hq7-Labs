@@ -12,13 +12,13 @@
 
 <br><a id="apex-dispatch"></a>
 
-<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html"><img width="100%" src="https://j0912hq7-labs.github.io/Apex-Dispatch/cover.png" alt="Apex Dispatch · 검은 바탕에 크롬빛 은색 A와 민트색 빛줄기가 보입니다."></a></p>
+<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html"><img width="100%" src="https://j0912hq7-labs.github.io/Apex-Dispatch/cover.png" alt="Apex Dispatch · 검은 무대에 선 금속 A 주위로 색색의 구슬 네 개가 다가옵니다."></a></p>
 
 <h3>Apex Dispatch &nbsp;·&nbsp; Windows x64</h3>
 
-**중복은 줄이고 해결에 집중하세요.** 쓰던 클라이언트에서 에이전트의 목표와 완료 기준부터 정하세요. 로컬 도구로 같은 로그 42줄과 오류 한 줄을 세 줄로 줄여도 마지막 오류는 원문 그대로 남습니다.
+**답은 내 모델이, 검토는 다른 모델이.** 가장 엄격한 에이전트 규칙입니다. 메시지마다 난이도를 매기고 다른 회사 모델 1~4개에게 먼저 보여 줍니다. 답은 언제나 클라이언트에서 고른 모델이 하고, 설치하면 알아서 작동합니다.
 
-**Magpie와 함께 모든 기능을 활용하세요.** 여섯 가지 작업 유형에 맞춰 매번 모델 하나를 먼저 고릅니다. 번역은 가벼운 모델로, 여러 서비스에 걸친 장애 분석은 높은 추론 강도로 처리하세요. 분류를 위한 모델 호출은 없습니다. 온라인 모델에 대화 전체가 전송되고 비용이 발생할 수 있습니다.
+**연산은 아끼고, Magpie와 함께 제 성능으로.** 가벼운 대화는 한 곳, 어려운 문제만 서너 곳에 묻습니다. 다른 모델은 새로 쓴 짧은 질문만 받습니다. 이미 로그인한 구독만 씁니다. 설치가 번거로우면 한 단락을 보내 에이전트가 직접 설정하게 하세요.
 
 <p><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html"><b>프로젝트 소개</b></a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest">Windows x64용 다운로드</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch">GitHub 저장소</a></p>
 
