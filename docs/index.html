@@ -7,13 +7,72 @@
 <meta property="og:title" content="j0912hq7"><meta property="og:description" content="在韩国生活的中国开发者。这里有我写的 Windows 桌面、After Effects 插件、写歌工具，以及真人和像素方块 MV 的制作项目。"><meta property="og:type" content="website"><meta property="og:url" content="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><meta property="og:image" content="https://j0912hq7-labs.github.io/j0912hq7-Labs/film/social.jpg?v=pb1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000"><link rel="icon" href="favicon.svg?v=e985e945" type="image/svg+xml">
 <link rel="preload" as="font" type="font/woff2" href="fonts/geist-700.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/zh-700.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/sig.woff2" crossorigin><link rel="stylesheet" href="style-zh.css?v=b8a827a5"><link rel="stylesheet" href="licensing.css?v=06487b92">
+<style>
+.hero .open .go{display:grid;gap:9px}
+.hero .open .go>.btn{justify-content:center}
+.apx-pill{display:flex;align-items:stretch;background:linear-gradient(115deg,#112d27,#0b1416 75%);border:1px solid #528d7d;border-radius:99px;color:#c6ffec;font-size:clamp(14px,1vw,16px);line-height:1.2}
+.apx-site,.apx-more,.apx-close,.apx-links a{display:flex;align-items:center;justify-content:center;min-height:44px}
+.apx-site{gap:9px;flex:auto;padding-inline:15px;font-weight:700;letter-spacing:-.015em;white-space:nowrap}
+.apx-site svg{color:#87f4ce;flex:none}
+.apx-short,.apx-more,#apx-preview{display:none}
+.apx-site:hover,.apx-more:hover{color:white}
+.apx-pill:focus-within,.apx-pill:hover{border-color:#91f4d2}
+@supports selector(:popover-open){
+ .apx-more{display:flex;min-width:44px;position:relative;color:#91f4d2}
+ .apx-more::before{content:"";position:absolute;left:0;height:48%;width:1px;background:#528d7d}
+ #apx-preview:popover-open{display:block}
+}
+#apx-preview{position:fixed;inset:0;margin:auto;padding:0;width:min(560px,calc(100vw - 32px));max-height:88vh;max-height:88dvh;overflow:auto;overscroll-behavior:contain;border:1px solid #3b514c;border-radius:22px;color:#f2f7f5;background:#0a1010;box-shadow:0 28px 100px #000a;line-height:1.55;font-size:16px}
+#apx-preview::backdrop{background:rgb(0 0 0 / .65)}
+#apx-preview img{width:100%;height:auto;max-height:33vh;object-fit:contain;background:#000}
+.apx-close{position:absolute;right:10px;top:10px;width:44px;background:#0c1717e6;border:1px solid #ffffff45;border-radius:50%;color:#fff}
+.apx-copy{padding:clamp(18px,4vw,28px)}
+.apx-copy h2{font-size:clamp(22px,5vw,30px);line-height:1.15}
+.apx-copy p{margin-top:12px;color:#c6d0d0}
+.apx-links{display:flex;gap:6px 20px;align-items:center;flex-wrap:wrap;margin-top:18px;color:#98f0d1;font-size:14px;font-weight:700}
+.apx-links a:first-child{border-radius:99px;background:#98f0d1;color:#081c16;padding-inline:18px}
+.apx-links a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px) and (max-aspect-ratio:13/10),(max-aspect-ratio:1/1){
+ .hero .open .go{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+}
+@media(max-width:470px){
+ .hero .open .go{gap:8px}
+ .hero .open .go>.btn{padding-inline:12px;min-height:44px;font-size:clamp(13px,3.6vw,16px)}
+ .apx-site{padding-inline:10px;font-size:13px}
+ .apx-site svg{display:none}
+}
+@media(max-width:374px){
+ .apx-full{display:none}.apx-short{display:inline}
+}
+@media(max-height:480px) and (max-aspect-ratio:13/10),(max-height:400px) and (max-width:720px){
+ .hero .open .go{display:grid;gap:5px}
+ .hero .open .go>.btn,.apx-site,.apx-more{min-height:36px;font-size:13px}
+ .apx-site{padding-inline:8px}
+}
+@media(max-width:520px) and (max-height:740px){
+ #apx-preview{max-height:94dvh;line-height:1.42;font-size:15px}
+ #apx-preview img{max-height:23dvh}
+ .apx-copy{padding:14px 16px}
+ .apx-copy p{margin-top:9px}
+ .apx-links{margin-top:12px;column-gap:14px;row-gap:2px;font-size:13px}
+ .apx-links a:first-child{padding-inline:14px}
+}
+@media(max-height:560px){
+ #apx-preview{max-height:94dvh;font-size:14px;line-height:1.4}
+ #apx-preview img{display:none}
+ .apx-copy{padding:16px}
+ .apx-copy h2{padding-right:40px}
+ .apx-close{top:7px;right:8px}
+ .apx-links{margin-top:10px}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
 <canvas id="lake" aria-hidden="true"></canvas>
 <header class="nav"><a class="me" href="https://github.com/j0912hq7-Labs" aria-label="j0912hq7 · GitHub">j0912hq7</a><a href="#contact">联系</a><a href="./" lang="zh-CN" aria-current=page>中文</a><a href="en.html" lang="en">EN</a><a href="ko.html" lang="ko">한국어</a><button type="button" data-pause="暂停动画" data-play="播放动画" aria-label="暂停动画"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pa" d="M3 2h3.6v12H3zM9.4 2H13v12H9.4z"/><path class="pl" d="M4 1.6 14 8 4 14.4z"/></svg></button></header>
 <main id="main">
-<section class="s hero" id="top"><div class="pin"><nav class="row" aria-label="项目"><a href="#windows" aria-label="RustWindows11"><b><span class="long-name">RustWindows11</span><span class="short-name">Win11</span></b><span class="w"><img src="film/w1.webp" alt="" width="1280" height="720"></span></a><a href="#dove" aria-label="Dove"><b><span class="long-name">Dove</span><span class="short-name">Dove</span></b><span class="w"><img src="film/w2.webp" alt="" width="1280" height="720"></span></a><a href="#mv" aria-label="NineGates"><b><span class="long-name">NineGates</span><span class="short-name">9 Gates</span></b><span class="w"><img src="film/w3.webp" alt="" width="1280" height="720"></span></a><a href="#suno" aria-label="suno-producer"><b><span class="long-name">suno-producer</span><span class="short-name">Suno</span></b><span class="w"><img src="film/w4.webp" alt="" width="1280" height="720"></span></a><a href="#pixel" aria-label="PixelBlock MV"><b><span class="long-name">PixelBlock MV</span><span class="short-name">Pixel MV</span></b><span class="w"><img src="film/w5.webp" alt="" width="1280" height="720"></span></a></nav><p class="sig"><span translate="no"><i>j0912</i><i>hq7</i></span></p><div class="open"><h1><span class="ln">写桌面工具，</span><span class="ln">也做影像。</span></h1><p class="lede">我是 j0912hq7，住在韩国。用 Rust 写桌面和剪辑插件，也做音乐工具，拍真人和像素 MV。</p><div class="go"><a class="btn" href="https://j0912hq7-labs.github.io/RustWindows11/#desktop">打开网页桌面</a></div></div></div></section>
+<section class="s hero" id="top"><div class="pin"><nav class="row" aria-label="项目"><a href="#windows" aria-label="RustWindows11"><b><span class="long-name">RustWindows11</span><span class="short-name">Win11</span></b><span class="w"><img src="film/w1.webp" alt="" width="1280" height="720"></span></a><a href="#dove" aria-label="Dove"><b><span class="long-name">Dove</span><span class="short-name">Dove</span></b><span class="w"><img src="film/w2.webp" alt="" width="1280" height="720"></span></a><a href="#mv" aria-label="NineGates"><b><span class="long-name">NineGates</span><span class="short-name">9 Gates</span></b><span class="w"><img src="film/w3.webp" alt="" width="1280" height="720"></span></a><a href="#suno" aria-label="suno-producer"><b><span class="long-name">suno-producer</span><span class="short-name">Suno</span></b><span class="w"><img src="film/w4.webp" alt="" width="1280" height="720"></span></a><a href="#pixel" aria-label="PixelBlock MV"><b><span class="long-name">PixelBlock MV</span><span class="short-name">Pixel MV</span></b><span class="w"><img src="film/w5.webp" alt="" width="1280" height="720"></span></a></nav><p class="sig"><span translate="no"><i>j0912</i><i>hq7</i></span></p><div class="open"><h1><span class="ln">写桌面工具，</span><span class="ln">也做影像。</span></h1><p class="lede">我是 j0912hq7，住在韩国。用 Rust 写桌面和剪辑插件，也做音乐工具，拍真人和像素 MV。</p><div class="go"><a class="btn" href="https://j0912hq7-labs.github.io/RustWindows11/#desktop">打开网页桌面</a><div class="apx-pill"><a class="apx-site" href="https://j0912hq7-labs.github.io/Apex-Dispatch/" aria-label="极限调度 · Apex Dispatch · 项目官网"><svg width="21" height="18" viewBox="0 0 48 40" fill="none" aria-hidden="true"><path fill="#84F1C4" d="M1 37 19 3h9L10 37Z"/><path fill="#E9F0EE" d="m26 15 5-9 16 31H37ZM23 23l5 9H18Z"/></svg><span class="apx-full">极限调度</span><span class="apx-short">极限调度</span></a><button type="button" class="apx-more" popovertarget="apx-preview" aria-label="预览极限调度" title="预览极限调度"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div></div></div></div></section>
 <section class="s p r win" id="windows"><div class="pin"><div class="say"><p class="brow">RustWindows11</p><h2><span class="ln">用 Rust 重写</span><span class="ln">Windows 桌面</span></h2><p class="cap">以 Windows Server 为底层，Arke 接管桌面、任务栏和文件管理，Argus 接管任务管理。在浏览器里就能试 SV09 的桌面。</p><div class="go"><a class="btn" href="https://j0912hq7-labs.github.io/RustWindows11/#desktop">打开网页桌面</a><a class="btn two" href="https://j0912hq7-labs.github.io/RustWindows11/">项目官网</a><a class="btn two" href="https://github.com/j0912hq7-Labs/RustWindows11">GitHub 仓库</a></div><p class="license"><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" aria-label="RustWindows11 · MIT 仅适用于我的原创部分">MIT 仅适用于我的原创部分</a> <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" aria-label="RustWindows11 · 第三方内容沿用原许可">第三方内容沿用原许可</a></p></div><a class="w" href="https://j0912hq7-labs.github.io/RustWindows11/#desktop" tabindex="-1"><img src="film/w1.webp" alt="SV09 桌面实录：开始菜单打开，正在搜索画图" width="1280" height="720" loading="lazy"></a></div></section>
 <section class="s p l dove" id="dove"><div class="pin"><div class="say"><p class="brow"><img src="film/dove-mark.svg" alt="" width="40" height="40"><img src="film/dove-script.svg" alt="Dove" width="77" height="32"></p><h2><span class="ln">切点，</span><span class="ln">化开了</span></h2><p class="cap">给 After Effects 用的转场和运镜插件，121 个效果，计算核心用 Rust 写。点一张卡，效果就落在切点上，转场时前后两个镜头都不停。</p><div class="go"><a class="btn" href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/">掰一块看看</a><a class="btn two" href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust">GitHub 仓库</a></div><p class="license"><a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust/blob/main/LICENSE" aria-label="Dove · MIT 仅适用于我的原创部分">MIT 仅适用于我的原创部分</a> <a href="https://github.com/j0912hq7-Labs/Dove-After-Effects-in-Rust/blob/main/NOTICE.md" aria-label="Dove · 第三方内容沿用原许可">第三方内容沿用原许可</a></p></div><a class="w" href="https://j0912hq7-labs.github.io/Dove-After-Effects-in-Rust/" tabindex="-1"><img src="film/w2.webp" alt="香槟色丝带扫过一整板巧克力，小块上亮出插件的效果画面" width="1280" height="720" loading="lazy"></a></div></section>
 <section class="s p r gates" id="mv"><div class="pin"><div class="say"><p class="brow">九闸 NineGates 9.0</p><h2><span class="ln">九道门，</span><span class="ln">一支真人 MV</span></h2><p class="cap">跑在 Tela 上的真人 MV 工作流，每一步都等你点头。9.0 起，你可以照平常那样跟它说话，它每记一笔都念给你听。<span class="nb">RTX 5080</span> 上，4.46 秒的镜头 202 秒出母版。</p><div class="go"><a class="btn" href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/">走进九道门</a><a class="btn two" href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela">GitHub 仓库</a></div><p class="license"><a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela/blob/main/LICENSE" aria-label="NineGates · MIT 仅适用于我的原创部分">MIT 仅适用于我的原创部分</a> <a href="https://github.com/j0912hq7-Labs/NineGates-MV-Workflow-on-Tela/blob/main/NOTICE.md" aria-label="NineGates · 第三方内容沿用原许可">第三方内容沿用原许可</a></p></div><a class="w" href="https://j0912hq7-labs.github.io/NineGates-MV-Workflow-on-Tela/" tabindex="-1"><img src="film/w3.webp" alt="镜头穿过一间间亮着灯的房间，从深蓝走向橙红，尽头是白光" width="1280" height="720" loading="lazy"></a></div></section>
@@ -21,6 +80,15 @@
 <section class="s p r pixel" id="pixel"><div class="pin"><div class="say"><p class="brow"><img src="film/pixel.svg" alt="" width="36" height="36">像素风方块MV</p><h2><span class="ln">一首歌，</span><span class="ln">两个世界</span></h2><p class="cap">远看，方块搭起整座灯塔。走近，守灯人举起一盏像素小灯。PixelBlock MV 让两种画风跟着同一条歌词时间轴切换，横竖屏各有自己的机位。</p><div class="go"><a class="btn" href="https://j0912hq7-labs.github.io/PixelBlock-MV/#film">看 12 秒样片</a><a class="btn two" href="https://github.com/j0912hq7-Labs/PixelBlock-MV">GitHub 仓库</a></div><p class="license"><a href="https://github.com/j0912hq7-Labs/PixelBlock-MV/blob/main/LICENSE" aria-label="PixelBlock MV · MIT 仅适用于我的原创部分">MIT 仅适用于我的原创部分</a> <a href="https://github.com/j0912hq7-Labs/PixelBlock-MV/blob/main/NOTICE.md" aria-label="PixelBlock MV · 第三方内容沿用原许可">第三方内容沿用原许可</a></p></div><a class="w" href="https://j0912hq7-labs.github.io/PixelBlock-MV/" tabindex="-1"><img src="film/w5.webp" alt="海边的灯塔从三维方块切换成像素画，守灯人提着灯走入近景" width="1280" height="720" loading="lazy"></a></div></section>
 <section class="s p l hello" id="contact"><div class="pin"><div class="say"><h2><span class="ln">来聊聊</span></h2><p class="cap">系统、剪辑、界面、音乐，都可以聊。加微信时说一声从 GitHub 来的。中文、英文、韩文都行。</p><div class="id"><b id="wx" translate="no">IXX7oqIZ</b><button class="btn" type="button" data-copy="wx" data-done="已复制">复制微信号</button></div></div><figure class="w card"><img src="qr.png" alt="微信二维码" width="648" height="648"></figure></div></section>
 </main>
+<div id="apx-preview" popover="auto" role="dialog" aria-labelledby="apx-title">
+ <button class="apx-close" type="button" popovertarget="apx-preview" popovertargetaction="hide" aria-label="关闭预览" autofocus><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+ <img src="https://j0912hq7-labs.github.io/Apex-Dispatch/cover.png" width="1600" height="800" loading="lazy" decoding="async" alt="黑色底上，铬银色的字母 A 掠过一道薄荷绿光。">
+ <div class="apx-copy"><h2 id="apx-title">极限调度 · Apex Dispatch</h2>
+  <p>管住 Agent，省下算力。沿用原客户端，先定验收标准。42 行重复日志加 1 条报错，本机就能精简成 3 行，报错原样保留。</p>
+  <p>配上 Magpie，才是满血版。六类任务，每轮先选一个模型，分类零额外调用。在线模型可能接收完整上下文并计费。</p>
+  <div class="apx-links"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/">项目官网</a><a href="https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest">下载 Windows 版</a><a href="https://github.com/j0912hq7-Labs/Apex-Dispatch">GitHub 仓库</a></div>
+ </div>
+</div>
 <footer class="foot"><p>灯塔一段由 PixelBlock MV 的示例工程在本机渲染。 页面里的金属、巧克力、九间房和唱片是为页面做的三维动画，不是插件的效果，也不是工作流拍出的画面。巧克力块上的小图是插件在 AE 2027 里渲染的。桌面窗口里是 SV09 桌面的实拍。NineGates 的速度是 7.1 时测的，9.0 没有换引擎和模型。“几秒”指 Suno 生成那一步，本地后期另外计时。</p><p>在韩国，写 Rust<br><a href="https://github.com/j0912hq7-Labs">github.com/j0912hq7-Labs</a></p></footer>
 <script src="lake.js?v=27120466" defer></script><script src="home.js?v=318d9b84" defer></script>
 </body>
