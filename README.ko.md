@@ -8,7 +8,19 @@
 
 <p><a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-zh-off-dark.svg"><img height="30" src="images/lang-zh-off-light.svg" alt="中文"></picture></a>&nbsp;<a href="README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-en-off-dark.svg"><img height="30" src="images/lang-en-off-light.svg" alt="English"></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-ko-on-dark.svg"><img height="30" src="images/lang-ko-on-light.svg" alt="한국어"></picture></p>
 
-<p><b>프로젝트</b> &nbsp; <a href="#rustwindows11">RustWindows11</a>&nbsp; · &nbsp;<a href="#dove">Dove</a>&nbsp; · &nbsp;<a href="#ninegates">NineGates</a>&nbsp; · &nbsp;<a href="#suno-producer">suno-producer</a>&nbsp; · &nbsp;<a href="#pixel">PixelBlock MV</a></p>
+<p><b>프로젝트</b> &nbsp; <a href="#apex-dispatch">Apex Dispatch</a>&nbsp; · &nbsp;<a href="#rustwindows11">RustWindows11</a>&nbsp; · &nbsp;<a href="#dove">Dove</a>&nbsp; · &nbsp;<a href="#ninegates">NineGates</a>&nbsp; · &nbsp;<a href="#suno-producer">suno-producer</a>&nbsp; · &nbsp;<a href="#pixel">PixelBlock MV</a></p>
+
+<br><a id="apex-dispatch"></a>
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html"><img width="100%" src="https://j0912hq7-labs.github.io/Apex-Dispatch/cover.png" alt="Apex Dispatch · 검은 바탕에 크롬빛 은색 A와 민트색 빛줄기가 보입니다."></a></p>
+
+<h3>Apex Dispatch &nbsp;·&nbsp; Windows x64</h3>
+
+**중복은 줄이고 해결에 집중하세요.** 쓰던 클라이언트에서 에이전트의 목표와 완료 기준부터 정하세요. 로컬 도구로 같은 로그 42줄과 오류 한 줄을 세 줄로 줄여도 마지막 오류는 원문 그대로 남습니다.
+
+**Magpie와 함께 모든 기능을 활용하세요.** 여섯 가지 작업 유형에 맞춰 매번 모델 하나를 먼저 고릅니다. 번역은 가벼운 모델로, 여러 서비스에 걸친 장애 분석은 높은 추론 강도로 처리하세요. 분류를 위한 모델 호출은 없습니다. 온라인 모델에 대화 전체가 전송되고 비용이 발생할 수 있습니다.
+
+<p><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/ko.html"><b>프로젝트 소개</b></a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest">Windows x64용 다운로드</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch">GitHub 저장소</a></p>
 
 <br><a id="rustwindows11"></a>
 

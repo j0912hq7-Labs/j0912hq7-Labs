@@ -8,7 +8,19 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-zh-on-dark.svg"><img height="30" src="images/lang-zh-on-light.svg" alt="中文"></picture>&nbsp;<a href="README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-en-off-dark.svg"><img height="30" src="images/lang-en-off-light.svg" alt="English"></picture></a>&nbsp;<a href="README.ko.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-ko-off-dark.svg"><img height="30" src="images/lang-ko-off-light.svg" alt="한국어"></picture></a></p>
 
-<p><b>作品导航</b> &nbsp; <a href="#rustwindows11">RustWindows11</a>&nbsp; · &nbsp;<a href="#dove">Dove</a>&nbsp; · &nbsp;<a href="#ninegates">NineGates</a>&nbsp; · &nbsp;<a href="#suno-producer">suno-producer</a>&nbsp; · &nbsp;<a href="#pixel">PixelBlock MV</a></p>
+<p><b>作品导航</b> &nbsp; <a href="#apex-dispatch">Apex Dispatch</a>&nbsp; · &nbsp;<a href="#rustwindows11">RustWindows11</a>&nbsp; · &nbsp;<a href="#dove">Dove</a>&nbsp; · &nbsp;<a href="#ninegates">NineGates</a>&nbsp; · &nbsp;<a href="#suno-producer">suno-producer</a>&nbsp; · &nbsp;<a href="#pixel">PixelBlock MV</a></p>
+
+<br><a id="apex-dispatch"></a>
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/"><img width="100%" src="https://j0912hq7-labs.github.io/Apex-Dispatch/cover.png" alt="极限调度 · Apex Dispatch · 黑色底上，铬银色的字母 A 掠过一道薄荷绿光。"></a></p>
+
+<h3>极限调度 · Apex Dispatch &nbsp;·&nbsp; Windows x64</h3>
+
+**管住 Agent，省下算力。** 在原客户端里先定目标和验收标准，再决定要不要调用模型。比如 42 行重复日志加 1 条报错，极限调度在本机就能精简成 3 行，报错原样保留。
+
+**配上 Magpie，才是满血版。** 六类任务，每轮先选一个合适的模型。翻译用轻量模型，追查跨模块故障时再提高推理强度。分类本身不额外调用模型。在线模型可能接收完整上下文并计费。
+
+<p><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/"><b>项目官网</b></a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest">下载 Windows x64 版</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch">GitHub 仓库</a></p>
 
 <br><a id="rustwindows11"></a>
 

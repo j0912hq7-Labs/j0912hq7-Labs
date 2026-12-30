@@ -8,7 +8,19 @@ I’m a Chinese developer living in Korea. I write desktop tools and editing plu
 
 <p><a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-zh-off-dark.svg"><img height="30" src="images/lang-zh-off-light.svg" alt="中文"></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-en-on-dark.svg"><img height="30" src="images/lang-en-on-light.svg" alt="English"></picture>&nbsp;<a href="README.ko.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lang-ko-off-dark.svg"><img height="30" src="images/lang-ko-off-light.svg" alt="한국어"></picture></a></p>
 
-<p><b>Projects</b> &nbsp; <a href="#rustwindows11">RustWindows11</a>&nbsp; · &nbsp;<a href="#dove">Dove</a>&nbsp; · &nbsp;<a href="#ninegates">NineGates</a>&nbsp; · &nbsp;<a href="#suno-producer">suno-producer</a>&nbsp; · &nbsp;<a href="#pixel">PixelBlock MV</a></p>
+<p><b>Projects</b> &nbsp; <a href="#apex-dispatch">Apex Dispatch</a>&nbsp; · &nbsp;<a href="#rustwindows11">RustWindows11</a>&nbsp; · &nbsp;<a href="#dove">Dove</a>&nbsp; · &nbsp;<a href="#ninegates">NineGates</a>&nbsp; · &nbsp;<a href="#suno-producer">suno-producer</a>&nbsp; · &nbsp;<a href="#pixel">PixelBlock MV</a></p>
+
+<br><a id="apex-dispatch"></a>
+
+<p align="center"><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/en.html"><img width="100%" src="https://j0912hq7-labs.github.io/Apex-Dispatch/cover.png" alt="Apex Dispatch · A chrome letter A with a streak of mint green on black."></a></p>
+
+<h3>Apex Dispatch &nbsp;·&nbsp; Windows x64</h3>
+
+**More focus. Fewer calls.** Give your agent a clear definition of done in the client you already use. In one example, the local tool trims 42 identical log entries and one error down to three lines, keeping the error intact.
+
+**Pair it with Magpie for the full experience.** Six task types, one first choice per turn. Translate with a lightweight model and turn up reasoning for a cross-service failure. Routing needs no classifier call. Online models may receive the full context and incur charges.
+
+<p><a href="https://j0912hq7-labs.github.io/Apex-Dispatch/en.html"><b>Project site</b></a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch/releases/latest">Download for Windows x64</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/Apex-Dispatch">GitHub</a></p>
 
 <br><a id="rustwindows11"></a>
 
