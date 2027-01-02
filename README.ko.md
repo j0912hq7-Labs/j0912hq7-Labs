@@ -31,6 +31,30 @@ RustWindows11은 Rust로 작성한 데스크톱 구성 요소를 Windows Server 
 
 <p><sub><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" title="RustWindows11 · 제가 직접 만든 부분에만 MIT가 적용됩니다">제가 직접 만든 부분에만 MIT가 적용됩니다</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" title="RustWindows11 · 제3자 자료는 기존 라이선스를 따릅니다">제3자 자료는 기존 라이선스를 따릅니다</a></sub></p>
 
+## Smopuim 5.0.0 · Windows x64
+
+![Smopuim 5.0.0](assets/smopuim-5.png)
+
+오프라인 Windows 이미지의 기능과 서비스를 조정하고 드라이버와 업데이트를 추가하세요. 내보내기 전 읽기 전용 미리 보기로 검토할 수 있습니다.
+
+지원되는 오프라인 이미지에서 명령줄로 WinSxS 파일을 원래 위치에서 무손실 압축합니다. GUI 빌드와 내보내기는 이 단계를 건너뜁니다. 무손실은 파일 내용에만 해당합니다.
+
+[공식 사이트](https://j0912hq7-labs.github.io/Smopuim/ko.html) · [화면 다섯 장](https://j0912hq7-labs.github.io/Smopuim/ko.html#tour) · [소스 코드](https://github.com/j0912hq7-Labs/Smopuim) · [릴리스](https://github.com/j0912hq7-Labs/Smopuim/releases) · [알려진 문제와 검증 현황](https://github.com/j0912hq7-Labs/Smopuim/blob/HEAD/KNOWN_ISSUES.md) · [Smopuim을 함께 개선해요](https://github.com/j0912hq7-Labs/Smopuim/blob/HEAD/CONTRIBUTING.md)
+
+<details>
+<summary>실제 화면 5단계 둘러보기</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/smopuim-5.png">
+  <img src="assets/smopuim-tour.gif" alt="프리셋, 기능, 서비스, 통합, 내보내기 순서로 실제 화면 다섯 장이 표시됩니다.">
+</picture>
+
+이미지를 불러오기 전에 촬영한 실제 화면 다섯 장입니다. 실행 또는 압축 결과는 표시되지 않습니다.
+
+</details>
+
+[재생과 일시 정지가 가능한 가이드 열기](https://j0912hq7-labs.github.io/Smopuim/ko.html#tour)
+
 ## 다른 프로젝트
 
 [Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer) · [PixelBlock MV](#pixel)

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 48">
+  <defs>
+    <linearGradient id="metal" x2=".36" y2="1">
+      <stop stop-color="#fafdff"/><stop offset=".38" stop-color="#bac6d4"/><stop offset=".64" stop-color="#fff"/><stop offset="1" stop-color="#8c9fae"/>
+    </linearGradient>
+    <path id="bend" d="M38.7 3.2 33 13H15a2.7 2.7 0 0 0 0 5.4h10.6a12.3 12.3 0 0 1 0 24.6H1l6-9.8h18.6a2.5 2.5 0 0 0 0-5H15a12.5 12.5 0 0 1 0-25Z"/>
+  </defs>
+  <use href="#bend" fill="#5895cf" transform="translate(4 2.8)"/>
+  <use href="#bend" fill="#07111c" transform="translate(1.75 1.2)"/>
+  <use href="#bend" fill="url(#metal)"/>
+</svg>

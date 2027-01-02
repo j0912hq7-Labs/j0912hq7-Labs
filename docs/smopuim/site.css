@@ -1,0 +1,49 @@
+/* Only the Smopuim insertion and its wrapping row are affected. */
+.studio .studio-copy .studio-actions.sm5-actions { flex-wrap: wrap; row-gap: 10px; height: auto }
+.sm5-actions > .sm5-entry { white-space: nowrap; flex: 0 0 auto }
+.sm5-actions > .sm5-entry > img { position: static; width: 19px; height: 21px; object-fit: contain }
+#smopuim { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: center; column-gap: clamp(28px,4vw,74px); row-gap: 18px; margin-block: clamp(12px,2vw,34px); min-width: 0; scroll-margin-top: 85px }
+#smopuim .project-media { display: flex; align-items: center; position: relative; overflow: hidden; aspect-ratio: 16/8.4; min-width: 0; border-radius: 7px; background: radial-gradient(ellipse at 76% 51%,#1b3451 0,#0a1420 39%,#07090d 83%); color: #f2f5f8; isolation: isolate; text-decoration: none }
+#smopuim .project-media::before { content: ""; position: absolute; left: 47%; right: 2%; bottom: 6%; height: 1px; background: linear-gradient(90deg,transparent,#87d4ff93,transparent); transform: rotate(-2deg) }
+#smopuim .project-media > img { position: absolute; inset: 2% 1% auto auto; width: 51%; height: 96%; object-fit: contain; opacity: 1; transform: none; pointer-events: none }
+#smopuim .project-media > svg { position: absolute; right: 4%; top: 7%; width: 19px; height: 19px; color: #e0edf8 }
+#smopuim .project-caption { position: relative; z-index: 1; inset: auto; margin: 0; width: 49%; padding: 0 0 0 6%; text-shadow: 0 1px 9px #03081084 }
+#smopuim .project-type { color: #aedbff; font-weight: 540; font-size: clamp(13px,1.05vw,17px); line-height: 1.4 }
+#smopuim .project-caption h3 { color: #f2f5f8; font-size: clamp(25px,3.15vw,54px); line-height: 1.14; letter-spacing: -.055em; margin: .22em 0 0; white-space: nowrap; font-weight: 730 }
+#smopuim .project-caption h3 span { display: block; font-size: .5em; letter-spacing: -.028em; color: #c8d9e9; margin-top: .28em }
+#smopuim .project-body { min-width: 0; padding: 0; margin: 0 }
+#smopuim .project-body p { line-height: 1.76; color: #bdc7d4; text-wrap: pretty; margin: 0; font-size: clamp(15px,1.1vw,18px) }
+#smopuim .project-body .sm5-scope { margin-top: .72em; font-size: .96em; color: #b9c7d9 }
+#smopuim .project-actions { display: flex; flex-wrap: wrap; align-items: center; row-gap: 4px; column-gap: 22px; margin-top: 13px }
+#smopuim .project-actions a { display: inline-flex; align-items: center; min-height: 42px; gap: 6px; color: #dce6f2; font-size: 15px; text-decoration: none }
+#smopuim .project-actions a:first-child { color: #adddff; font-weight: 660 }
+#smopuim .project-actions svg { width: 16px; height: 16px; flex: none }
+#smopuim .project-actions a:hover, #smopuim summary:hover, #smopuim .sm5-tools button:hover { color: #fff; text-decoration: underline; text-underline-offset: .25em }
+#smopuim .sm5-mini { grid-column: 1/-1; color: #bdccdc; font-size: 15px; line-height: 1.5 }
+#smopuim summary { cursor: pointer; width: fit-content; min-height: 42px; padding: 10px 0; color: #bcd1e6 }
+#smopuim .sm5-strip { display: block; width: min(100%,641px); aspect-ratio: 641/416; overflow: hidden; border-radius: 5px; margin: 14px auto 0 }
+#smopuim .sm5-strip img { display: block; width: 100%; height: auto; object-fit: fill; max-width: none; max-height: none; transform: translateY(var(--sm5-shift,0%)) }
+#smopuim .sm5-tools { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 9px; min-height: 44px; flex-wrap: wrap }
+#smopuim .sm5-tools[hidden] { display: none !important }
+#smopuim .sm5-tools button { appearance: none; cursor: pointer; color: #bbe0ff; background: none; border: 0; padding: 9px 5px; min-height: 44px; font: inherit }
+#smopuim .sm5-step { font-variant-numeric: tabular-nums; min-width: 9em; text-align: center }
+#smopuim :focus-visible, .sm5-actions .sm5-entry:focus-visible { outline: 3px solid #a5dbff; outline-offset: 4px }
+@media (max-width: 800px) {
+  #smopuim { grid-template-columns: minmax(0,1fr); gap: 12px }
+  #smopuim .project-media { aspect-ratio: 16/7.6 }
+  #smopuim .project-caption h3 { font-size: clamp(24px,7.15vw,45px) }
+  #smopuim .project-caption { width: 51% }
+  #smopuim .project-body { padding-top: 5px }
+  #smopuim .project-actions { margin-top: 7px; gap: 2px 18px }
+  #smopuim .sm5-tools { gap: 7px }
+  .studio .studio-copy .studio-actions.sm5-actions { row-gap: 3px }
+}
+@media (max-width: 420px) {
+  #smopuim .project-caption h3 { font-size: clamp(22px,6.8vw,29px) }
+  #smopuim .project-media > svg { width: 16px; height: 16px }
+  #smopuim .project-actions a { font-size: 14px }
+  #smopuim .sm5-tools { font-size: 13px }
+}
+@media (forced-colors: active) {
+  #smopuim .project-media { border: 1px solid CanvasText }
+}

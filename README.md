@@ -33,6 +33,30 @@ RustWindows11 在 Windows Server 预览版上运行用 Rust 编写的桌面组�
 
 <p><sub><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" title="RustWindows11 · MIT 仅适用于我的原创部分">MIT 仅适用于我的原创部分</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" title="RustWindows11 · 第三方内容沿用原许可">第三方内容沿用原许可</a></sub></p>
 
+## Smopuim 5.0.0 · Windows x64
+
+![Smopuim 5.0.0](assets/smopuim-5.png)
+
+定制 Windows 离线映像，调整功能和服务，集成驱动与更新，导出前先做只读预演。
+
+在受支持的离线映像上，命令行可以原地无损压缩 WinSxS 文件。图形界面构建导出会跳过这一步。无损仅指文件内容。
+
+[官网](https://j0912hq7-labs.github.io/Smopuim/) · [五张实拍](https://j0912hq7-labs.github.io/Smopuim/#tour) · [源码](https://github.com/j0912hq7-Labs/Smopuim) · [版本与附件](https://github.com/j0912hq7-Labs/Smopuim/releases) · [已知问题与验证进度](https://github.com/j0912hq7-Labs/Smopuim/blob/HEAD/KNOWN_ISSUES.md) · [一起完善 Smopuim](https://github.com/j0912hq7-Labs/Smopuim/blob/HEAD/CONTRIBUTING.md)
+
+<details>
+<summary>实拍界面导览 · 展开或收起动图</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/smopuim-5.png">
+  <img src="assets/smopuim-tour.gif" alt="预设、功能、服务、集成和导出五张真实界面按顺序演示，窗口外是步骤指示。">
+</picture>
+
+动图由五张界面实拍组成，截图时尚未载入映像。图中没有执行或压缩结果。
+
+</details>
+
+[打开可暂停的交互导览](https://j0912hq7-labs.github.io/Smopuim/#tour)
+
 ## 更多作品
 
 [Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer) · [PixelBlock MV](#pixel)

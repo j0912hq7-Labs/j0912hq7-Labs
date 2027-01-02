@@ -31,6 +31,30 @@ The browser demo simulates the desktop. Press <kbd>Alt</kbd> + <kbd>Q</kbd> to s
 
 <p><sub><a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/LICENSE" title="RustWindows11 · MIT covers only my original work">MIT covers only my original work</a> &nbsp;·&nbsp; <a href="https://github.com/j0912hq7-Labs/RustWindows11/blob/main/NOTICE.md" title="RustWindows11 · Third-party materials keep their original licences">Third-party materials keep their original licences</a></sub></p>
 
+## Smopuim 5.0.0 · Windows x64
+
+![Smopuim 5.0.0](assets/smopuim-5.png)
+
+Customize an offline Windows image. Adjust features and services, add drivers and updates, and review a read-only dry run before export.
+
+The CLI can compress WinSxS files losslessly in place on supported offline images. GUI builds and exports skip this step. Lossless refers only to file contents.
+
+[Website](https://j0912hq7-labs.github.io/Smopuim/en.html) · [Five screenshots](https://j0912hq7-labs.github.io/Smopuim/en.html#tour) · [Source](https://github.com/j0912hq7-Labs/Smopuim) · [Releases](https://github.com/j0912hq7-Labs/Smopuim/releases) · [Known issues and test coverage](https://github.com/j0912hq7-Labs/Smopuim/blob/HEAD/KNOWN_ISSUES.md) · [Help improve Smopuim](https://github.com/j0912hq7-Labs/Smopuim/blob/HEAD/CONTRIBUTING.md)
+
+<details>
+<summary>Watch the five-step interface tour</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/smopuim-5.png">
+  <img src="assets/smopuim-tour.gif" alt="Five screenshots show presets, features, services, integration and export in order.">
+</picture>
+
+These five screenshots were taken before an image was loaded. They show no execution or compression results.
+
+</details>
+
+[Open the interactive tour with playback controls](https://j0912hq7-labs.github.io/Smopuim/en.html#tour)
+
 ## More projects
 
 [Dove](#dove) · [NineGates](#ninegates) · [suno-producer](#suno-producer) · [PixelBlock MV](#pixel)

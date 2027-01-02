@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>j0912hq7 Labs · 开发与影像作品集</title>
-<meta name="description" content="在韩国生活的中国开发者。用极限调度为 Agent 设定工作规则，用 Rust 重写 Windows 桌面组件，也做剪辑插件、音乐工具和 MV。">
+<meta name="description" content="在韩国生活的中国开发者。用极限调度为 Agent 设定工作规则，用 Rust 重写 Windows 桌面组件，也做剪辑插件、音乐工具和 MV。 Smopuim 5.0.0 定制 Windows 映像。命令行可在受支持的离线映像上原地无损压缩 WinSxS 文件，图形界面构建导出时跳过。">
 <link rel="canonical" href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><link rel="alternate" hreflang="zh-CN" href="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><link rel="alternate" hreflang="en" href="https://j0912hq7-labs.github.io/j0912hq7-Labs/en.html"><link rel="alternate" hreflang="ko" href="https://j0912hq7-labs.github.io/j0912hq7-Labs/ko.html">
-<meta property="og:title" content="j0912hq7 Labs · 开发与影像作品集"><meta property="og:description" content="在韩国生活的中国开发者。用极限调度为 Agent 设定工作规则，用 Rust 重写 Windows 桌面组件，也做剪辑插件、音乐工具和 MV。"><meta property="og:type" content="website"><meta property="og:url" content="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><meta property="og:image" content="https://j0912hq7-labs.github.io/j0912hq7-Labs/film/social.jpg?v=studio"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="j0912hq7 Labs · 开发与影像作品集"><meta property="og:description" content="在韩国生活的中国开发者。用极限调度为 Agent 设定工作规则，用 Rust 重写 Windows 桌面组件，也做剪辑插件、音乐工具和 MV。 Smopuim 5.0.0 定制 Windows 映像。命令行可在受支持的离线映像上原地无损压缩 WinSxS 文件，图形界面构建导出时跳过。"><meta property="og:type" content="website"><meta property="og:url" content="https://j0912hq7-labs.github.io/j0912hq7-Labs/"><meta property="og:image" content="https://j0912hq7-labs.github.io/j0912hq7-Labs/film/social.jpg?v=studio"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000"><link rel="icon" href="favicon.svg?v=e985e945" type="image/svg+xml">
 <link rel="preload" as="font" type="font/woff2" href="fonts/geist-700.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/zh-700.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/sig.woff2" crossorigin><link rel="stylesheet" href="style-zh.css?v=b8a827a5"><link rel="stylesheet" href="licensing.css?v=06487b92">
 <link rel="stylesheet" href="portfolio.css?v=studio">
+<link rel="stylesheet" href="smopuim/site.css">
+<script defer src="smopuim/guide.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -30,9 +32,10 @@
         <p class="studio-eyebrow">你好，我是 j0912hq7</p>
         <h1>我写代码， <span>也做影像。</span></h1>
         <p class="studio-lede">我是在韩国生活的中国开发者。我给 Agent 定规则，用 Rust 重写 Windows 桌面组件，也为剪辑和音乐制作开发工具。</p>
-        <div class="studio-actions">
+        <div class="studio-actions sm5-actions">
           <a class="studio-link studio-primary" href="https://j0912hq7-labs.github.io/Apex-Dispatch/"><svg viewBox="0 0 48 40" fill="currentColor" aria-hidden="true"><path d="M1 37 19 3h9L10 37Zm25-22 5-9 16 31H37ZM23 23l5 9H18Z"/></svg>极限调度 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
           <a class="studio-link" href="https://j0912hq7-labs.github.io/RustWindows11/"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M1.5 3.5 9 2.5v7H1.5zm9-1.2 8-1v8.2h-8zm-9 8.7H9v6.8l-7.5-.95zm9 0h8v8l-8-1z"/></svg>RustWindows11 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
+          <a class="studio-link sm5-entry" href="https://j0912hq7-labs.github.io/Smopuim/" aria-label="Smopuim 5.0.0 · 项目官网"><img src="smopuim/mark.svg" width="19" height="21" alt="">Smopuim 5.0.0 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
         </div>
       </div>
       <div class="studio-art" aria-hidden="true">
@@ -79,6 +82,36 @@
               <a href="https://github.com/j0912hq7-Labs/RustWindows11">GitHub 仓库 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
             </div>
           </div>
+        </article>
+        <article class="feature-project project-sm5" id="smopuim">
+          <a class="project-media" href="https://j0912hq7-labs.github.io/Smopuim/" aria-label="Smopuim 5.0.0 · 项目官网">
+            <img src="smopuim/s.png" width="720" height="720" loading="lazy" alt="">
+            <div class="project-caption">
+              <p class="project-type">Windows 定制</p>
+              <h3>Smopuim<span>5.0.0</span></h3>
+            </div>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg>
+          </a>
+          <div class="project-body">
+            <p>我用 Rust 做了 Smopuim 5.0.0。你可以在离线 Windows 映像中调整功能和服务，集成更新与驱动。先看只读预演，再按索引导出。</p>
+            <p class="sm5-scope">在受支持的离线映像上，命令行可以原地无损压缩 WinSxS 文件。图形界面构建导出会跳过这一步。无损仅指文件内容。</p>
+            <div class="project-actions">
+              <a href="https://j0912hq7-labs.github.io/Smopuim/#tour">看界面演示 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
+              <a href="https://github.com/j0912hq7-Labs/Smopuim">GitHub 仓库 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
+              <a href="https://github.com/j0912hq7-Labs/Smopuim/blob/HEAD/KNOWN_ISSUES.md">已知问题与验证进度 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></svg></a>
+            </div>
+          </div>
+          <details class="sm5-mini">
+            <summary>展开五张实拍预览</summary>
+            <a class="sm5-strip" href="https://j0912hq7-labs.github.io/Smopuim/#tour" aria-label="看界面演示">
+              <img src="smopuim/frames.png" width="641" height="2080" loading="lazy" alt="五张以管理员权限运行的中文界面实拍，截图时尚未加载映像。">
+            </a>
+            <div class="sm5-tools" hidden>
+              <button type="button" class="sm5-play" data-play="播放" data-stop="暂停">播放</button>
+              <span class="sm5-step" data-labels="预设|功能|服务|集成|导出">01 / 05 · 预设</span>
+              <button type="button" class="sm5-forward">下一张</button>
+            </div>
+          </details>
         </article>
       </div>
       <nav class="archive-links" aria-label="更多作品">
